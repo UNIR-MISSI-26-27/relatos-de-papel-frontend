@@ -5,8 +5,11 @@ import Footer from "./Footer.jsx";
 export default function MainLayout() {
   return (
     <div className="app-layout">
+      <a href="#main-content" className="sr-only">
+        Saltar al contenido principal
+      </a>
       <Navbar />
-      <main className="page-content page-shell">
+      <main id="main-content" className="page-content page-shell">
         <Outlet />
       </main>
       <Footer />

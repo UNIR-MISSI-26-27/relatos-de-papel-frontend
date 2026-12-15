@@ -4,7 +4,7 @@ La aplicación usa React, JavaScript con JSX, Vite y React Router DOM. Los datos
 
 ## Estructura y responsabilidades
 
-- `components/common`: Button, Input, Modal y Loader reutilizables.
+- `components/common`: Button, Input, Modal, Loader, Alert, Badge y SearchBar reutilizables.
 - `components/layout`: Navbar, Footer y MainLayout.
 - `components/books`, `components/cart`, `components/orders`: componentes por dominio (directorios disponibles para el desarrollo).
 - `contexts` y `hooks`: estado compartido accesible mediante `useAuth()` y `useCart()`.
@@ -74,6 +74,43 @@ El fixture canónico está en `src/data/orders.js`. No declares otro modelo en p
 **Perfil:** debe obtener el usuario con `useAuth()` y consultar `orderService.getByUserId(user.id)`. El servicio devuelve pedidos de ese usuario ordenados del más reciente al más antiguo; ProfilePage muestra como máximo los cinco primeros. No filtrar pedidos solo en la vista ni leer directamente el fixture.
 
 Ambos módulos deben usar `src/services/orderService.js`; el fixture corresponde a `src/data/orders.js`. Cambios al contrato requieren coordinación entre checkout, servicio y perfil. La implementación actual del servicio persiste pedidos localmente bajo `relatos-de-papel.orders`; esto es una simulación local, no persistencia remota.
+
+## Carrito publico y compra
+
+El carrito se consulta desde el boton de Navbar en el componente compartido `src/components/cart/CartDrawer.jsx`. Navbar muestra el panel en todas las rutas dentro de `MainLayout`, incluidas `/books` y `/books/:id`, y se puede abrir sin autenticacion. El panel permite cambiar cantidades, eliminar lineas, vaciar el carrito y consultar precios e importe total.
+
+`CartDrawer` usa exclusivamente `useCart()` (`CartContext`) para leer `items` y `totalPrice`, y para llamar `updateQuantity`, `removeFromCart` y `clearCart`. El estado y la persistencia siguen siendo responsabilidad de `CartContext`; no anadas un contexto ni almacenamiento alternativo.
+
+Los libros solo se anaden desde `BookPage.jsx`, usando `useCart().addToCart(book)`. `HomePage.jsx` muestra el catalogo y enlaza cada libro a su ficha, sin accion para anadir.
+
+El boton "Continuar con la compra" del panel navega a `/checkout`. Esta ruta permanece protegida por `ProtectedRoute`: un visitante se redirige a `/login` y, tras iniciar sesion, `LoginPage` recupera `location.state.from.pathname`. El carrito persiste en `localStorage` durante la navegacion y el login. `CheckoutPage` muestra el resumen protegido; el pago y la creacion de pedidos siguen pendientes.
+
+## Componente visual de búsqueda (`SearchBar`)
+
+`src/components/common/SearchBar.jsx` ofrece un campo de búsqueda puramente visual (sin lógica de filtrado ni acceso a datos), preparado para que el módulo de catálogo conecte su propia búsqueda.
+
+**Props disponibles:**
+
+- `value` (`string`, opcional): valor controlado del campo.
+- `onChange` (`function`, opcional): manejador de cambio del `<input>`.
+- `placeholder` (`string`, opcional): texto de ayuda (por defecto `"Buscar libros por título..."`).
+- `ariaLabel` (`string`, opcional): etiqueta accesible (por defecto `"Buscar libros"`).
+- `id`, `name`, `disabled`, `className` y resto de props nativas de `<input>`.
+
+**Ejemplo de uso en catálogo:**
+
+```jsx
+import { useState } from "react";
+import SearchBar from "../components/common/SearchBar.jsx";
+
+const [query, setQuery] = useState("");
+
+<SearchBar
+  value={query}
+  onChange={(event) => setQuery(event.target.value)}
+  placeholder="Buscar libros por título..."
+/>;
+```
 
 ## Rutas
 

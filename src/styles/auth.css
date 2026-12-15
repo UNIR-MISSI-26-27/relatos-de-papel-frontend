@@ -1,0 +1,55 @@
+/* ==========================================================================
+   LoginPage — Estilos específicos de autenticación
+   Fuente visual: design/stitch-code/f._inicio_de_sesi_n/code.html
+   ========================================================================== */
+
+.auth-page {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-block: var(--space-4);
+}
+
+.auth-card {
+  width: 100%;
+  max-width: var(--content-narrow-width);
+}
+
+.auth-demo-box {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  padding: var(--space-3);
+  border: var(--border-width) solid var(--color-outline-variant);
+  border-radius: var(--radius-default);
+  background-color: var(--color-surface-container-low);
+}
+
+.auth-demo-box__title {
+  margin: 0;
+  font-family: var(--font-label);
+  font-size: var(--text-label-md);
+  font-weight: 600;
+  color: var(--color-on-surface);
+}
+
+.auth-demo-box__creds {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: var(--text-mono-sm);
+  color: var(--color-on-surface-variant);
+}
+
+.auth-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+}
+
+@media (max-width: 768px) {
+  .auth-card {
+    padding: var(--space-5);
+  }
+}

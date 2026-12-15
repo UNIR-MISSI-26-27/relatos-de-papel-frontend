@@ -1,35 +1,266 @@
-* {
+/* ==========================================================================
+   Relatos de Papel — Estilos globales y utilidades de layout/tipografía
+   --------------------------------------------------------------------------
+   Estilos base no intrusivos + utilidades reutilizables por todos los
+   módulos de la aplicación.
+   ========================================================================== */
+
+*,
+*::before,
+*::after {
   box-sizing: border-box;
 }
+
+html,
 body {
   margin: 0;
+  padding: 0;
+}
+
+body {
   min-width: 320px;
   min-height: 100vh;
+  background-color: var(--color-background);
+  color: var(--color-on-background);
+  font-family: var(--font-body);
+  font-size: var(--text-body-md);
+  line-height: var(--lh-body-md);
 }
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
 a {
   color: inherit;
 }
+
 button,
-input {
+input,
+select,
+textarea {
   font: inherit;
+  color: inherit;
 }
+
 button {
   cursor: pointer;
 }
-#root {
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+/* --------------------------------------------------------------------------
+   Estructura principal de página (MainLayout)
+   -------------------------------------------------------------------------- */
+.app-layout {
   min-height: 100vh;
+  display: flex;
+  flex-direction: column;
 }
-.page-shell {
-  width: min(var(--content-width), calc(100% - 2rem));
-  margin: 0 auto;
+
+.page-shell,
+.container {
+  width: 100%;
+  max-width: var(--content-max-width);
+  margin-inline: auto;
+  padding-inline: var(--page-gutter);
 }
+
 .page-content {
-  flex: 1;
-  padding-block: 2rem 4rem;
+  flex: 1 0 auto;
+  padding-block: var(--space-8) var(--space-12);
 }
+
+/* Mantiene compatibilidad con las páginas provisionales de otros módulos */
 .placeholder {
-  padding: 2rem 0;
+  padding-block: var(--space-4);
 }
+
+.placeholder h1,
+.placeholder h2 {
+  font-family: var(--font-headline);
+  color: var(--color-on-surface);
+  margin-top: 0;
+}
+
 .placeholder p {
-  color: var(--color-muted);
+  color: var(--color-on-surface-variant);
+}
+
+/* --------------------------------------------------------------------------
+   Utilidades de tipografía (tokens Stitch)
+   -------------------------------------------------------------------------- */
+.text-display {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: var(--text-display-lg);
+  font-weight: 700;
+  line-height: var(--lh-display-lg);
+  letter-spacing: var(--ls-display-lg);
+  color: var(--color-on-surface);
+}
+
+.text-headline-lg {
+  margin: 0;
+  font-family: var(--font-headline);
+  font-size: var(--text-headline-lg);
+  font-weight: 700;
+  line-height: var(--lh-headline-lg);
+  letter-spacing: var(--ls-headline-lg);
+  color: var(--color-on-surface);
+}
+
+.text-headline-md {
+  margin: 0;
+  font-family: var(--font-headline);
+  font-size: var(--text-headline-md);
+  font-weight: 700;
+  line-height: var(--lh-headline-md);
+  color: var(--color-on-surface);
+}
+
+.text-title-lg {
+  margin: 0;
+  font-family: var(--font-headline);
+  font-size: var(--text-title-lg);
+  font-weight: 700;
+  line-height: var(--lh-title-lg);
+  color: var(--color-on-surface);
+}
+
+.text-title-md {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: var(--text-title-md);
+  font-weight: 600;
+  line-height: var(--lh-title-md);
+  color: var(--color-on-surface);
+}
+
+.text-body-lg {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: var(--text-body-lg);
+  font-weight: 400;
+  line-height: var(--lh-body-lg);
+}
+
+.text-body-md {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: var(--text-body-md);
+  font-weight: 400;
+  line-height: var(--lh-body-md);
+}
+
+.text-label-lg {
+  font-family: var(--font-label);
+  font-size: var(--text-label-lg);
+  font-weight: 600;
+  line-height: var(--lh-label-lg);
+}
+
+.text-label-md {
+  font-family: var(--font-label);
+  font-size: var(--text-label-md);
+  font-weight: 600;
+  line-height: var(--lh-label-md);
+}
+
+.text-label-sm {
+  font-family: var(--font-label);
+  font-size: var(--text-label-sm);
+  font-weight: 500;
+  line-height: var(--lh-label-sm);
+}
+
+.text-mono {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.text-muted {
+  color: var(--color-on-surface-variant);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* --------------------------------------------------------------------------
+   Utilidades de composición reutilizables
+   -------------------------------------------------------------------------- */
+.stack-xs {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.stack-sm {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.stack-md {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.stack-lg {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.stack-section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-12);
+}
+
+.cluster-sm {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.cluster-md {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+.section-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-4);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
 }
