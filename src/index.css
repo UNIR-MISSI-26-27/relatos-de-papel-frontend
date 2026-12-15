@@ -1,4 +1,6 @@
 @import "./styles/variables.css";
 @import "./styles/global.css";
 @import "./styles/components.css";
+@import "./styles/catalog.css";
+@import "./styles/book-page.css";
 @import "./styles/responsive.css";
