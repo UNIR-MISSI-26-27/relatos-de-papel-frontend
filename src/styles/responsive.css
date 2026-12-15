@@ -1,0 +1,10 @@
+@media (max-width: 600px) {
+  .site-header-inner {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+  .site-nav {
+    flex-wrap: wrap;
+    gap: 0.75rem;
+  }
+}

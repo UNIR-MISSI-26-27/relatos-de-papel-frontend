@@ -1,0 +1,35 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+a {
+  color: inherit;
+}
+button,
+input {
+  font: inherit;
+}
+button {
+  cursor: pointer;
+}
+#root {
+  min-height: 100vh;
+}
+.page-shell {
+  width: min(var(--content-width), calc(100% - 2rem));
+  margin: 0 auto;
+}
+.page-content {
+  flex: 1;
+  padding-block: 2rem 4rem;
+}
+.placeholder {
+  padding: 2rem 0;
+}
+.placeholder p {
+  color: var(--color-muted);
+}
