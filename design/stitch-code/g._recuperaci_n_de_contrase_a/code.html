@@ -1,0 +1,233 @@
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>G. Recuperación de contraseña — Relatos de Papel</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#166534',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#92400E',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#141010',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#292524',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#9B4500',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFDBCA',
+        'light-on-secondary-container': '#532200',
+        'light-tertiary': '#4B4644',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#F2F0F0',
+        'light-on-tertiary-container': '#303030',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FDF8F7',
+        'light-on-background': '#1C1B1B',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#DDD9D8',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F7F3F2',
+        'light-surface-container': '#F1EDEC',
+        'light-surface-container-high': '#ECE7E6',
+        'light-surface-container-highest': '#E6E1E1',
+        'light-on-surface': '#1C1B1B',
+        'light-surface-variant': '#EDE0DC',
+        'light-on-surface-variant': '#4E4543',
+        'light-outline': '#7F7572',
+        'light-outline-variant': '#D1C4C1',
+        'light-inverse-surface': '#313030',
+        'light-inverse-on-surface': '#F4F0EF',
+        'light-inverse-primary': '#CDC5C3',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#CDC5C3',
+        'dark-on-primary': '#342F2E',
+        'dark-primary-container': '#292524',
+        'dark-on-primary-container': '#FFFFFF',
+        'dark-secondary': '#FFB68E',
+        'dark-on-secondary': '#532200',
+        'dark-secondary-container': '#AB4C00',
+        'dark-on-secondary-container': '#FFE2D5',
+        'dark-tertiary': '#C7C6C6',
+        'dark-on-tertiary': '#303030',
+        'dark-tertiary-container': '#252626',
+        'dark-on-tertiary-container': '#E3E2E2',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#141313',
+        'dark-on-background': '#E6E1E1',
+        'dark-surface': '#141313',
+        'dark-surface-dim': '#141313',
+        'dark-surface-bright': '#3A3938',
+        'dark-surface-container-lowest': '#0F0E0E',
+        'dark-surface-container-low': '#1C1B1B',
+        'dark-surface-container': '#201F1F',
+        'dark-surface-container-high': '#2B2A29',
+        'dark-surface-container-highest': '#363434',
+        'dark-on-surface': '#E6E1E1',
+        'dark-surface-variant': '#4E4543',
+        'dark-on-surface-variant': '#D1C4C1',
+        'dark-outline': '#9A8E8B',
+        'dark-outline-variant': '#4E4543',
+        'dark-inverse-surface': '#E6E1E1',
+        'dark-inverse-on-surface': '#313030',
+        'dark-inverse-primary': '#635D5C',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Karla"', 'sans-serif'],
+        'headline': ['"Karla"', 'sans-serif'],
+        'title': ['"DM Sans"', 'sans-serif'],
+        'body': ['"DM Sans"', 'sans-serif'],
+        'label': ['"DM Sans"', 'sans-serif'],
+        'mono': ['"DM Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Karla:wght@600;700&amp;family=DM+Sans:wght@400;500;600;700&amp;family=DM+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="min-h-[1024px] flex flex-col bg-light-background text-light-on-background font-body" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Auth Shell Header -->
+  <header class="bg-light-surface border-b border-light-outline-variant">
+    <div class="max-w-[1200px] mx-auto px-gutter-md md:px-gutter-lg py-3 flex items-center justify-between gap-gutter-md">
+      <a href="../a-pagina-principal/PaginaPrincipal.html" class="flex items-center gap-gutter-sm text-light-on-surface hover:opacity-80">
+        <span class="w-8 h-8 rounded bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu_book</span>
+        </span>
+        <span class="font-headline text-title-lg text-light-on-surface">Relatos de Papel</span>
+      </a>
+      <a href="../f-inicio-sesion/InicioSesion.html" class="font-label text-label-md text-light-primary hover:underline">Volver a iniciar sesión</a>
+    </div>
+  </header>
+
+  <main class="flex-1 flex items-center justify-center px-gutter-md py-gutter-xl">
+    <section class="w-full max-w-md p-gutter-lg rounded border border-light-outline-variant bg-light-surface flex flex-col gap-gutter-md">
+      <header class="flex flex-col gap-gutter-xs border-b border-light-outline-variant pb-gutter-sm">
+        <h1 class="font-headline text-headline-lg text-light-on-surface">Recuperación de contraseña</h1>
+        <p class="font-body text-body-md text-light-on-surface-variant">Introduce el correo electrónico asociado a tu cuenta y te enviaremos un enlace para restablecer tu contraseña.</p>
+      </header>
+
+      <!-- Confirmation Alert -->
+      <div id="recovery-sent" role="status" class="hidden items-start gap-2 p-3 rounded border border-success bg-success-container text-on-success-container font-body text-body-md">
+        <span class="material-symbols-outlined text-[18px] shrink-0 mt-0.5" aria-hidden="true">mark_email_read</span>
+        <div>
+          <p class="font-label text-label-lg">Instrucciones enviadas</p>
+          <p class="font-body text-body-md">Hemos enviado un correo con los pasos para restablecer tu contraseña a <span id="sent-email" class="font-medium"></span>.</p>
+        </div>
+      </div>
+
+      <!-- Error Alert -->
+      <div id="recovery-error" role="alert" class="hidden items-center gap-2 p-3 rounded border border-light-error bg-light-error-container text-light-on-error-container font-body text-body-md">
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">error</span>
+        <span>Introduce una dirección de correo electrónico válida.</span>
+      </div>
+
+      <form id="recovery-form" novalidate class="flex flex-col gap-gutter-md">
+        <label class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-md text-light-on-surface">Correo electrónico</span>
+          <input id="rec-email" type="email" value="laura.martinez@correo.es" required placeholder="tu@correo.es" class="w-full rounded border border-light-outline bg-light-surface px-3 py-2 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+        </label>
+
+        <button type="submit" class="w-full py-2.5 px-gutter-md rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+          Solicitar recuperación
+        </button>
+      </form>
+
+      <div class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between font-body text-body-md text-light-on-surface-variant">
+        <a href="../f-inicio-sesion/InicioSesion.html" class="font-label text-label-md text-light-primary hover:underline">Volver a iniciar sesión</a>
+        <a href="../e-registro-usuario/RegistroUsuario.html" class="font-label text-label-md text-light-on-surface hover:underline">Crear cuenta</a>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    (function () {
+      const form = document.getElementById('recovery-form');
+      const sentBox = document.getElementById('recovery-sent');
+      const errBox = document.getElementById('recovery-error');
+      const sentEmail = document.getElementById('sent-email');
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        const email = document.getElementById('rec-email').value.trim();
+        if (!email || !email.includes('@')) {
+          errBox.classList.remove('hidden');
+          errBox.classList.add('flex');
+          sentBox.classList.add('hidden');
+          return;
+        }
+        errBox.classList.add('hidden');
+        sentEmail.textContent = email;
+        sentBox.classList.remove('hidden');
+        sentBox.classList.add('flex');
+      });
+    })();
+  </script>
+
+
+</body></html>

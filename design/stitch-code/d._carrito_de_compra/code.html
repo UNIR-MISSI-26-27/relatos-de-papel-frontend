@@ -1,0 +1,442 @@
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>D. Carrito de compra — Relatos de Papel</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#166534',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#92400E',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#141010',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#292524',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#9B4500',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFDBCA',
+        'light-on-secondary-container': '#532200',
+        'light-tertiary': '#4B4644',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#F2F0F0',
+        'light-on-tertiary-container': '#303030',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FDF8F7',
+        'light-on-background': '#1C1B1B',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#DDD9D8',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F7F3F2',
+        'light-surface-container': '#F1EDEC',
+        'light-surface-container-high': '#ECE7E6',
+        'light-surface-container-highest': '#E6E1E1',
+        'light-on-surface': '#1C1B1B',
+        'light-surface-variant': '#EDE0DC',
+        'light-on-surface-variant': '#4E4543',
+        'light-outline': '#7F7572',
+        'light-outline-variant': '#D1C4C1',
+        'light-inverse-surface': '#313030',
+        'light-inverse-on-surface': '#F4F0EF',
+        'light-inverse-primary': '#CDC5C3',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#CDC5C3',
+        'dark-on-primary': '#342F2E',
+        'dark-primary-container': '#292524',
+        'dark-on-primary-container': '#FFFFFF',
+        'dark-secondary': '#FFB68E',
+        'dark-on-secondary': '#532200',
+        'dark-secondary-container': '#AB4C00',
+        'dark-on-secondary-container': '#FFE2D5',
+        'dark-tertiary': '#C7C6C6',
+        'dark-on-tertiary': '#303030',
+        'dark-tertiary-container': '#252626',
+        'dark-on-tertiary-container': '#E3E2E2',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#141313',
+        'dark-on-background': '#E6E1E1',
+        'dark-surface': '#141313',
+        'dark-surface-dim': '#141313',
+        'dark-surface-bright': '#3A3938',
+        'dark-surface-container-lowest': '#0F0E0E',
+        'dark-surface-container-low': '#1C1B1B',
+        'dark-surface-container': '#201F1F',
+        'dark-surface-container-high': '#2B2A29',
+        'dark-surface-container-highest': '#363434',
+        'dark-on-surface': '#E6E1E1',
+        'dark-surface-variant': '#4E4543',
+        'dark-on-surface-variant': '#D1C4C1',
+        'dark-outline': '#9A8E8B',
+        'dark-outline-variant': '#4E4543',
+        'dark-inverse-surface': '#E6E1E1',
+        'dark-inverse-on-surface': '#313030',
+        'dark-inverse-primary': '#635D5C',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Karla"', 'sans-serif'],
+        'headline': ['"Karla"', 'sans-serif'],
+        'title': ['"DM Sans"', 'sans-serif'],
+        'body': ['"DM Sans"', 'sans-serif'],
+        'label': ['"DM Sans"', 'sans-serif'],
+        'mono': ['"DM Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Karla:wght@600;700&amp;family=DM+Sans:wght@400;500;600;700&amp;family=DM+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="min-h-[1024px] flex flex-col bg-light-background text-light-on-background font-body" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Shared App Shell: Header -->
+  <header class="bg-light-surface border-b border-light-outline-variant sticky top-0 z-30">
+    <div class="max-w-[1200px] mx-auto px-gutter-md md:px-gutter-lg py-3 flex flex-wrap items-center justify-between gap-gutter-md">
+      <a href="../a-pagina-principal/PaginaPrincipal.html" class="flex items-center gap-gutter-sm text-light-on-surface hover:opacity-80">
+        <span class="w-8 h-8 rounded bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu_book</span>
+        </span>
+        <span class="font-headline text-title-lg text-light-on-surface">Relatos de Papel</span>
+      </a>
+      <form action="../b-resultados-busqueda/ResultadosBusqueda.html" method="GET" class="order-3 md:order-2 w-full md:w-auto md:flex-1 md:max-w-md flex items-center gap-gutter-xs">
+        <div class="relative flex-1 flex items-center">
+          <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant absolute left-3 pointer-events-none" aria-hidden="true">search</span>
+          <input type="search" name="q" placeholder="Buscar por título, autor o ISBN..." aria-label="Buscar libros" class="w-full rounded border border-light-outline bg-light-surface pl-9 pr-3 py-2 font-body text-body-md text-light-on-surface">
+        </div>
+        <button type="submit" class="inline-flex items-center justify-center px-gutter-md py-2 rounded bg-light-primary text-light-on-primary font-label text-label-lg">Buscar</button>
+      </form>
+      <div class="order-2 md:order-3 flex items-center gap-gutter-sm">
+        <select aria-label="Selector de idioma" class="rounded border border-light-outline-variant bg-light-surface px-2 py-1.5 font-label text-label-md text-light-on-surface">
+          <option value="es" selected>ES</option>
+          <option value="en">EN</option>
+          <option value="fr">FR</option>
+        </select>
+        <a href="../f-inicio-sesion/InicioSesion.html" class="hidden sm:inline-flex items-center gap-1 px-3 py-1.5 rounded border border-light-outline-variant bg-light-surface text-light-on-surface font-label text-label-md">
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">person</span>
+          <span>Iniciar sesión</span>
+        </a>
+        <a href="../d-carrito-compra/CarritoCompra.html" aria-current="page" class="inline-flex items-center gap-gutter-xs px-3 py-1.5 rounded bg-light-primary text-light-on-primary font-label text-label-md">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">shopping_cart</span>
+          <span class="hidden sm:inline">Carrito</span>
+          <span id="header-badge" class="inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 rounded-full bg-light-secondary text-light-on-secondary font-mono text-mono-sm tabular-nums">2</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-[1200px] w-full mx-auto px-gutter-md md:px-gutter-lg py-gutter-lg flex flex-col gap-gutter-lg">
+
+    <div class="flex flex-wrap items-center justify-between gap-gutter-md pb-gutter-md border-b border-light-outline-variant">
+      <div>
+        <h1 class="font-headline text-headline-lg text-light-on-surface">Carrito de compra</h1>
+        <p class="font-body text-body-md text-light-on-surface-variant">Total de artículos: <span id="total-items-label" class="font-mono font-medium text-light-on-surface tabular-nums">2</span></p>
+      </div>
+      <div class="flex items-center gap-gutter-sm">
+        <label class="inline-flex items-center gap-2 font-label text-label-md text-light-on-surface bg-light-surface px-3 py-1.5 rounded border border-light-outline-variant">
+          <input type="checkbox" id="auth-sim-check" class="rounded border-light-outline text-light-primary">
+          <span>Simular sesión iniciada</span>
+        </label>
+        <a href="../a-pagina-principal/PaginaPrincipal.html" class="px-3 py-1.5 rounded border border-light-outline-variant bg-light-surface text-light-on-surface font-label text-label-md hover:bg-light-surface-container-low">Volver a la tienda</a>
+      </div>
+    </div>
+
+    <!-- Empty Cart State -->
+    <section id="empty-cart" class="hidden flex-col items-center text-center gap-gutter-md p-gutter-xl rounded border border-light-outline-variant bg-light-surface" role="status">
+      <span class="material-symbols-outlined text-[40px] text-light-on-surface-variant" aria-hidden="true">shopping_cart_off</span>
+      <div class="flex flex-col gap-gutter-xs max-w-md">
+        <h2 class="font-headline text-title-lg text-light-on-surface">Tu carrito está vacío</h2>
+        <p class="font-body text-body-md text-light-on-surface-variant">Aún no has añadido ningún libro físico o digital. Explora el catálogo para encontrar tu próxima lectura.</p>
+      </div>
+      <a href="../a-pagina-principal/PaginaPrincipal.html" class="px-gutter-md py-2.5 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container">Volver a la tienda</a>
+    </section>
+
+    <!-- Cart Content -->
+    <div id="cart-content" class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+
+      <!-- Items List -->
+      <section class="lg:col-span-8 flex flex-col gap-gutter-md">
+        <!-- Item 1: Physical -->
+        <article class="cart-item flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-md p-gutter-md rounded border border-light-outline-variant bg-light-surface" data-unit-price="19.95">
+          <div class="flex items-center gap-gutter-md">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDyiKiemROqYAwVNXUNN0OerasME-C08__ehXXabzlyAAqwu60Zdb_RFzdWP4v_gS8lz68GPy7ufvRXrFvWL-sNU5rd4QgF0OItQh2C8IwuAoHpTsmmG1d5hcVqcUh6LRsbteyX_21bWfAHFKKrnVUZdikKrGW30z7P9wLK8SBizy_pFqgOjJFwpIub8X0zE8LIljvz_l_O97LbK3KKOIm_FdViIGxcQvGbHtSMZPcGJqEPCdx6099xljKmjQ" alt="La Sombra del Viento" class="w-16 h-20 object-cover rounded-sm border border-light-outline-variant shrink-0">
+            <div class="flex flex-col gap-1">
+              <h2 class="font-headline text-title-md text-light-on-surface">La Sombra del Viento</h2>
+              <p class="font-body text-body-md text-light-on-surface-variant">Carlos Ruiz Zafón</p>
+              <span class="self-start px-2 py-0.5 rounded-full bg-light-surface-container text-light-on-surface font-label text-label-md border border-light-outline-variant">Físico · Envío estándar</span>
+            </div>
+          </div>
+          <div class="flex items-center gap-gutter-md self-end sm:self-center">
+            <div class="flex items-center border border-light-outline-variant rounded">
+              <button type="button" class="qty-minus px-2.5 py-1 text-light-on-surface hover:bg-light-surface-container-low" aria-label="Disminuir cantidad">−</button>
+              <span class="qty-val px-3 py-1 font-mono text-mono-md tabular-nums text-light-on-surface">1</span>
+              <button type="button" class="qty-plus px-2.5 py-1 text-light-on-surface hover:bg-light-surface-container-low" aria-label="Aumentar cantidad">+</button>
+            </div>
+            <span class="item-subtotal font-mono text-mono-md tabular-nums text-light-on-surface min-w-18 text-right">19,95 €</span>
+            <button type="button" class="remove-item p-1.5 rounded text-light-error hover:bg-light-error-container" aria-label="Eliminar La Sombra del Viento">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">delete</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- Item 2: Digital -->
+        <article class="cart-item flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-md p-gutter-md rounded border border-light-outline-variant bg-light-surface" data-unit-price="8.50">
+          <div class="flex items-center gap-gutter-md">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDgJbUsarXY5Z570iiQONvDarVdQKeoGeQKzEQKMjwCSRaDEM615mGCuwn6zL9bCz24Wnv4ttWoQnolvpQNSczt7LAe4jDyUbwUVM_Q2fC4KFov3kzAt1XDLzt5g9JyyZl0pqk-DZGMA0MXt4ZVD-lV0xJtwAmfgqTgmBuIxQGoWjjTdSzWOaJkzSWZqQxW-4I-YUvcxxOCyae4hHMabrkEBhaoWDuq1TAVNSks7_UbcwcOvsi3WfOVRqaItw" alt="La Ciudad de Vapor" class="w-16 h-20 object-cover rounded-sm border border-light-outline-variant shrink-0">
+            <div class="flex flex-col gap-1">
+              <h2 class="font-headline text-title-md text-light-on-surface">La Ciudad de Vapor</h2>
+              <p class="font-body text-body-md text-light-on-surface-variant">Carlos Ruiz Zafón</p>
+              <span class="self-start px-2 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md">Digital · Descarga inmediata</span>
+            </div>
+          </div>
+          <div class="flex items-center gap-gutter-md self-end sm:self-center">
+            <div class="flex items-center border border-light-outline-variant rounded">
+              <button type="button" class="qty-minus px-2.5 py-1 text-light-on-surface hover:bg-light-surface-container-low" aria-label="Disminuir cantidad">−</button>
+              <span class="qty-val px-3 py-1 font-mono text-mono-md tabular-nums text-light-on-surface">1</span>
+              <button type="button" class="qty-plus px-2.5 py-1 text-light-on-surface hover:bg-light-surface-container-low" aria-label="Aumentar cantidad">+</button>
+            </div>
+            <span class="item-subtotal font-mono text-mono-md tabular-nums text-light-on-surface min-w-18 text-right">8,50 €</span>
+            <button type="button" class="remove-item p-1.5 rounded text-light-error hover:bg-light-error-container" aria-label="Eliminar La Ciudad de Vapor">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">delete</span>
+            </button>
+          </div>
+        </article>
+      </section>
+
+      <!-- Order Summary & Coupon -->
+      <aside class="lg:col-span-4 p-gutter-md rounded border border-light-outline-variant bg-light-surface flex flex-col gap-gutter-md">
+        <h2 class="font-headline text-title-lg text-light-on-surface border-b border-light-outline-variant pb-gutter-sm">Resumen del carrito</h2>
+
+        <!-- Coupon Form -->
+        <div class="flex flex-col gap-gutter-xs">
+          <label for="coupon-input" class="font-label text-label-md text-light-on-surface">Código de descuento (prueba: <span class="font-mono">PAPEL10</span>)</label>
+          <div class="flex items-center gap-gutter-xs">
+            <input id="coupon-input" type="text" placeholder="Ej. PAPEL10" class="flex-1 rounded border border-light-outline bg-light-surface px-3 py-2 font-mono text-mono-md text-light-on-surface uppercase">
+            <button id="apply-coupon-btn" type="button" class="px-3 py-2 rounded border border-light-outline-variant bg-light-surface-container-low text-light-on-surface font-label text-label-md hover:bg-light-surface-container">Aplicar cupón</button>
+          </div>
+          <!-- Coupon Feedback -->
+          <div id="coupon-valid" role="status" class="hidden items-center gap-2 p-2.5 rounded border border-success bg-success-container text-on-success-container font-body text-body-md">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">check_circle</span>
+            <span>Cupón PAPEL10 aplicado (-10 %).</span>
+          </div>
+          <div id="coupon-invalid" role="alert" class="hidden items-center gap-2 p-2.5 rounded border border-light-error bg-light-error-container text-light-on-error-container font-body text-body-md">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">error</span>
+            <span>Cupón inválido o caducado. No se ha aplicado descuento.</span>
+          </div>
+        </div>
+
+        <!-- Totals -->
+        <div class="flex flex-col gap-gutter-xs pt-gutter-sm border-t border-light-outline-variant">
+          <div class="flex justify-between font-body text-body-md text-light-on-surface-variant">
+            <span>Subtotal (<span id="summary-count" class="tabular-nums">2</span> artículos)</span>
+            <span id="subtotal-val" class="font-mono tabular-nums text-light-on-surface">28,45 €</span>
+          </div>
+          <div id="discount-row" class="hidden justify-between font-body text-body-md text-success">
+            <span>Descuento (PAPEL10)</span>
+            <span id="discount-val" class="font-mono tabular-nums">-2,85 €</span>
+          </div>
+          <div class="flex justify-between font-body text-body-md text-light-on-surface-variant">
+            <span>Gastos de envío</span>
+            <span class="font-mono tabular-nums text-light-on-surface">Gratis</span>
+          </div>
+          <div class="flex justify-between items-baseline pt-gutter-sm border-t border-light-outline-variant">
+            <span class="font-headline text-title-lg text-light-on-surface">Total</span>
+            <span id="total-val" class="font-mono text-headline-md tabular-nums text-light-on-surface">28,45 €</span>
+          </div>
+        </div>
+
+        <!-- Auth Gate Notice (shown when user clicks continue without being logged in) -->
+        <div id="auth-gate-alert" role="alert" class="hidden flex-col gap-gutter-sm p-gutter-sm rounded border border-warning bg-warning-container text-on-warning-container">
+          <span class="font-label text-label-md">Debes iniciar sesión o registrarte para continuar con el pedido.</span>
+          <div class="flex gap-gutter-xs">
+            <a href="../f-inicio-sesion/InicioSesion.html?next=checkout" class="flex-1 text-center px-2.5 py-1.5 rounded bg-light-primary text-light-on-primary font-label text-label-md">Iniciar sesión</a>
+            <a href="../e-registro-usuario/RegistroUsuario.html?next=checkout" class="flex-1 text-center px-2.5 py-1.5 rounded border border-light-outline bg-light-surface text-light-on-surface font-label text-label-md">Registrarse</a>
+          </div>
+        </div>
+
+        <button id="continue-checkout-btn" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-3 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container">
+          <span>Continuar con la compra</span>
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+        </button>
+      </aside>
+
+    </div>
+  </main>
+
+  <footer class="bg-light-surface border-t border-light-outline-variant mt-auto">
+    <div class="max-w-[1200px] mx-auto px-gutter-md md:px-gutter-lg py-gutter-lg flex flex-wrap justify-between gap-gutter-md font-body text-body-md text-light-on-surface-variant">
+      <span>Relatos de Papel · Prototipo funcional</span>
+      <a href="../a-pagina-principal/PaginaPrincipal.html" class="hover:text-light-on-surface">Volver a la página principal</a>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      let discountRate = 0;
+      const subtotalEl = document.getElementById('subtotal-val');
+      const discountRow = document.getElementById('discount-row');
+      const discountEl = document.getElementById('discount-val');
+      const totalEl = document.getElementById('total-val');
+      const summaryCount = document.getElementById('summary-count');
+      const totalItemsLabel = document.getElementById('total-items-label');
+      const headerBadge = document.getElementById('header-badge');
+      const cartContent = document.getElementById('cart-content');
+      const emptyCart = document.getElementById('empty-cart');
+
+      function fmt(num) {
+        return num.toFixed(2).replace('.', ',') + ' €';
+      }
+
+      function recalc() {
+        const items = Array.from(document.querySelectorAll('.cart-item'));
+        let subtotal = 0;
+        let totalQty = 0;
+        items.forEach(item => {
+          const unit = parseFloat(item.dataset.unitPrice);
+          const qty = parseInt(item.querySelector('.qty-val').textContent, 10);
+          const lineTotal = unit * qty;
+          item.querySelector('.item-subtotal').textContent = fmt(lineTotal);
+          subtotal += lineTotal;
+          totalQty += qty;
+        });
+
+        summaryCount.textContent = String(totalQty);
+        totalItemsLabel.textContent = String(totalQty);
+        headerBadge.textContent = String(totalQty);
+
+        if (items.length === 0) {
+          cartContent.classList.add('hidden');
+          emptyCart.classList.remove('hidden');
+          emptyCart.classList.add('flex');
+          return;
+        }
+
+        subtotalEl.textContent = fmt(subtotal);
+        const disc = subtotal * discountRate;
+        if (discountRate > 0) {
+          discountRow.classList.remove('hidden');
+          discountRow.classList.add('flex');
+          discountEl.textContent = '-' + fmt(disc);
+        } else {
+          discountRow.classList.add('hidden');
+          discountRow.classList.remove('flex');
+        }
+        totalEl.textContent = fmt(subtotal - disc);
+      }
+
+      document.querySelectorAll('.cart-item').forEach(item => {
+        item.querySelector('.qty-plus').addEventListener('click', () => {
+          const q = item.querySelector('.qty-val');
+          q.textContent = String(parseInt(q.textContent, 10) + 1);
+          recalc();
+        });
+        item.querySelector('.qty-minus').addEventListener('click', () => {
+          const q = item.querySelector('.qty-val');
+          const cur = parseInt(q.textContent, 10);
+          if (cur > 1) {
+            q.textContent = String(cur - 1);
+            recalc();
+          }
+        });
+        item.querySelector('.remove-item').addEventListener('click', () => {
+          item.remove();
+          recalc();
+        });
+      });
+
+      document.getElementById('apply-coupon-btn').addEventListener('click', () => {
+        const code = document.getElementById('coupon-input').value.trim().toUpperCase();
+        const validBox = document.getElementById('coupon-valid');
+        const invalidBox = document.getElementById('coupon-invalid');
+        if (code === 'PAPEL10') {
+          discountRate = 0.10;
+          validBox.classList.remove('hidden');
+          validBox.classList.add('flex');
+          invalidBox.classList.add('hidden');
+        } else {
+          discountRate = 0;
+          invalidBox.classList.remove('hidden');
+          invalidBox.classList.add('flex');
+          validBox.classList.add('hidden');
+        }
+        recalc();
+      });
+
+      document.getElementById('continue-checkout-btn').addEventListener('click', () => {
+        const isLogged = document.getElementById('auth-sim-check').checked;
+        if (isLogged) {
+          window.location.href = '../h-procesamiento-pedido/ProcesamientoPedido.html';
+        } else {
+          const gate = document.getElementById('auth-gate-alert');
+          gate.classList.remove('hidden');
+          gate.classList.add('flex');
+        }
+      });
+    })();
+  </script>
+
+
+</body></html>

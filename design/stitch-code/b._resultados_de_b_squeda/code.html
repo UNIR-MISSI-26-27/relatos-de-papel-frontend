@@ -1,0 +1,540 @@
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>B. Resultados de búsqueda — Relatos de Papel</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#166534',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#92400E',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#141010',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#292524',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#9B4500',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFDBCA',
+        'light-on-secondary-container': '#532200',
+        'light-tertiary': '#4B4644',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#F2F0F0',
+        'light-on-tertiary-container': '#303030',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FDF8F7',
+        'light-on-background': '#1C1B1B',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#DDD9D8',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F7F3F2',
+        'light-surface-container': '#F1EDEC',
+        'light-surface-container-high': '#ECE7E6',
+        'light-surface-container-highest': '#E6E1E1',
+        'light-on-surface': '#1C1B1B',
+        'light-surface-variant': '#EDE0DC',
+        'light-on-surface-variant': '#4E4543',
+        'light-outline': '#7F7572',
+        'light-outline-variant': '#D1C4C1',
+        'light-inverse-surface': '#313030',
+        'light-inverse-on-surface': '#F4F0EF',
+        'light-inverse-primary': '#CDC5C3',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#CDC5C3',
+        'dark-on-primary': '#342F2E',
+        'dark-primary-container': '#292524',
+        'dark-on-primary-container': '#FFFFFF',
+        'dark-secondary': '#FFB68E',
+        'dark-on-secondary': '#532200',
+        'dark-secondary-container': '#AB4C00',
+        'dark-on-secondary-container': '#FFE2D5',
+        'dark-tertiary': '#C7C6C6',
+        'dark-on-tertiary': '#303030',
+        'dark-tertiary-container': '#252626',
+        'dark-on-tertiary-container': '#E3E2E2',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#141313',
+        'dark-on-background': '#E6E1E1',
+        'dark-surface': '#141313',
+        'dark-surface-dim': '#141313',
+        'dark-surface-bright': '#3A3938',
+        'dark-surface-container-lowest': '#0F0E0E',
+        'dark-surface-container-low': '#1C1B1B',
+        'dark-surface-container': '#201F1F',
+        'dark-surface-container-high': '#2B2A29',
+        'dark-surface-container-highest': '#363434',
+        'dark-on-surface': '#E6E1E1',
+        'dark-surface-variant': '#4E4543',
+        'dark-on-surface-variant': '#D1C4C1',
+        'dark-outline': '#9A8E8B',
+        'dark-outline-variant': '#4E4543',
+        'dark-inverse-surface': '#E6E1E1',
+        'dark-inverse-on-surface': '#313030',
+        'dark-inverse-primary': '#635D5C',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Karla"', 'sans-serif'],
+        'headline': ['"Karla"', 'sans-serif'],
+        'title': ['"DM Sans"', 'sans-serif'],
+        'body': ['"DM Sans"', 'sans-serif'],
+        'label': ['"DM Sans"', 'sans-serif'],
+        'mono': ['"DM Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Karla:wght@600;700&amp;family=DM+Sans:wght@400;500;600;700&amp;family=DM+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="min-h-[1024px] flex flex-col bg-light-background text-light-on-background font-body" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Shared App Shell: Header -->
+  <header class="bg-light-surface border-b border-light-outline-variant sticky top-0 z-30">
+    <div class="max-w-[1200px] mx-auto px-gutter-md md:px-gutter-lg py-3 flex flex-wrap items-center justify-between gap-gutter-md">
+      <a href="../a-pagina-principal/PaginaPrincipal.html" class="flex items-center gap-gutter-sm text-light-on-surface hover:opacity-80">
+        <span class="w-8 h-8 rounded bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu_book</span>
+        </span>
+        <span class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Relatos de Papel</span>
+      </a>
+
+      <form onsubmit="return false;" class="order-3 md:order-2 w-full md:w-auto md:flex-1 md:max-w-md flex items-center gap-gutter-xs">
+        <div class="relative flex-1 flex items-center">
+          <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant absolute left-3 pointer-events-none" aria-hidden="true">search</span>
+          <input id="search-input" type="search" value="Zafón" placeholder="Buscar por título, autor o ISBN..." aria-label="Término de búsqueda" class="w-full rounded border border-light-outline bg-light-surface pl-9 pr-3 py-2 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+        </div>
+        <button id="search-btn" type="button" class="inline-flex items-center justify-center px-gutter-md py-2 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container">
+          <span data-design-text-token="label-lg">Buscar</span>
+        </button>
+      </form>
+
+      <div class="order-2 md:order-3 flex items-center gap-gutter-sm">
+        <select aria-label="Selector de idioma" class="rounded border border-light-outline-variant bg-light-surface px-2 py-1.5 font-label text-label-md text-light-on-surface">
+          <option value="es" selected>ES</option>
+          <option value="en">EN</option>
+          <option value="fr">FR</option>
+        </select>
+        <a href="../f-inicio-sesion/InicioSesion.html" class="hidden sm:inline-flex items-center gap-1 px-3 py-1.5 rounded border border-light-outline-variant bg-light-surface text-light-on-surface font-label text-label-md hover:bg-light-surface-container-low">
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">person</span>
+          <span data-design-text-token="label-md">Iniciar sesión</span>
+        </a>
+        <a href="../e-registro-usuario/RegistroUsuario.html" class="hidden lg:inline-flex items-center px-3 py-1.5 rounded border border-light-outline-variant bg-light-surface-container-low text-light-on-surface font-label text-label-md hover:bg-light-surface-container">
+          <span data-design-text-token="label-md">Registrarse</span>
+        </a>
+        <a href="../d-carrito-compra/CarritoCompra.html" class="inline-flex items-center gap-gutter-xs px-3 py-1.5 rounded bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container" aria-label="Carrito de compra con 2 artículos">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">shopping_cart</span>
+          <span class="hidden sm:inline" data-design-text-token="label-md">Carrito</span>
+          <span class="inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 rounded-full bg-light-secondary text-light-on-secondary font-mono text-mono-sm tabular-nums">2</span>
+        </a>
+      </div>
+    </div>
+
+    <nav aria-label="Navegación principal" class="border-t border-light-outline-variant bg-light-surface-container-low">
+      <div class="max-w-[1200px] mx-auto px-gutter-md md:px-gutter-lg flex items-center gap-gutter-lg overflow-x-auto py-2.5">
+        <a href="../a-pagina-principal/PaginaPrincipal.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface whitespace-nowrap">Inicio</a>
+        <a href="../b-resultados-busqueda/ResultadosBusqueda.html" aria-current="page" class="font-label text-label-lg text-light-primary border-b-2 border-light-primary pb-0.5 whitespace-nowrap">Catálogo completo</a>
+        <a href="../b-resultados-busqueda/ResultadosBusqueda.html?cat=ficcion" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface whitespace-nowrap">Ficción</a>
+        <a href="../b-resultados-busqueda/ResultadosBusqueda.html?cat=tecnologia" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface whitespace-nowrap">Tecnología y Diseño</a>
+        <a href="../b-resultados-busqueda/ResultadosBusqueda.html?cat=ensayo" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface whitespace-nowrap">Ensayo</a>
+        <a href="../l-historial-pedidos/HistorialPedidos.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface whitespace-nowrap ml-auto">Mis pedidos</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main class="flex-1 max-w-[1200px] w-full mx-auto px-gutter-md md:px-gutter-lg py-gutter-lg flex flex-col gap-gutter-lg">
+
+    <!-- Page Title + Sort Bar -->
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md pb-gutter-md border-b border-light-outline-variant">
+      <div class="flex flex-col gap-gutter-xs">
+        <h1 class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Resultados de búsqueda</h1>
+        <p class="font-body text-body-md text-light-on-surface-variant" id="results-summary">Mostrando <span class="font-mono tabular-nums font-medium text-light-on-surface">6</span> libros disponibles para <span class="font-medium text-light-on-surface" id="term-label">«todos los títulos»</span></p>
+      </div>
+      <div class="flex flex-wrap items-center gap-gutter-sm">
+        <label for="sort-select" class="font-label text-label-md text-light-on-surface">Ordenar por:</label>
+        <select id="sort-select" class="rounded border border-light-outline bg-light-surface px-3 py-1.5 font-body text-body-md text-light-on-surface">
+          <option value="popularidad">Popularidad</option>
+          <option value="precio-asc">Precio: menor a mayor</option>
+          <option value="precio-desc">Precio: mayor a menor</option>
+          <option value="fecha">Fecha de lanzamiento</option>
+        </select>
+        <button id="toggle-empty-btn" type="button" class="px-3 py-1.5 rounded border border-light-outline-variant bg-light-surface-container-low text-light-on-surface font-label text-label-md hover:bg-light-surface-container">
+          Simular sin resultados
+        </button>
+      </div>
+    </div>
+
+    <!-- Layout: Sidebar Filters + Results Grid -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+
+      <!-- Filters Sidebar -->
+      <aside aria-label="Filtros de búsqueda" class="lg:col-span-3 p-gutter-md rounded border border-light-outline-variant bg-light-surface flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-sm">
+          <h2 class="font-headline text-title-lg text-light-on-surface">Filtros</h2>
+          <button id="reset-filters-btn" type="button" class="font-label text-label-md text-light-primary hover:underline">Limpiar</button>
+        </div>
+
+        <!-- Género -->
+        <div class="flex flex-col gap-gutter-xs">
+          <label for="filter-genre" class="font-label text-label-md text-light-on-surface">Género literario</label>
+          <select id="filter-genre" class="rounded border border-light-outline bg-light-surface px-2.5 py-1.5 font-body text-body-md text-light-on-surface">
+            <option value="todos">Todos los géneros</option>
+            <option value="Ficción">Ficción</option>
+            <option value="Tecnología">Tecnología</option>
+            <option value="Diseño UX/UI">Diseño UX/UI</option>
+            <option value="Ensayo">Ensayo</option>
+            <option value="Divulgación">Divulgación</option>
+            <option value="Relatos">Relatos</option>
+          </select>
+        </div>
+
+        <!-- Autor -->
+        <div class="flex flex-col gap-gutter-xs">
+          <label for="filter-author" class="font-label text-label-md text-light-on-surface">Autor</label>
+          <select id="filter-author" class="rounded border border-light-outline bg-light-surface px-2.5 py-1.5 font-body text-body-md text-light-on-surface">
+            <option value="todos">Todos los autores</option>
+            <option value="Carlos Ruiz Zafón">Carlos Ruiz Zafón</option>
+            <option value="Robert C. Martin">Robert C. Martin</option>
+            <option value="Don Norman">Don Norman</option>
+            <option value="Virginia Woolf">Virginia Woolf</option>
+            <option value="Carl Sagan">Carl Sagan</option>
+          </select>
+        </div>
+
+        <!-- Precio -->
+        <div class="flex flex-col gap-gutter-xs">
+          <label for="filter-price" class="font-label text-label-md text-light-on-surface">Rango de precio</label>
+          <select id="filter-price" class="rounded border border-light-outline bg-light-surface px-2.5 py-1.5 font-body text-body-md text-light-on-surface">
+            <option value="todos">Cualquier precio</option>
+            <option value="15">Hasta 15,00 €</option>
+            <option value="25">Hasta 25,00 €</option>
+            <option value="40">Hasta 40,00 €</option>
+          </select>
+        </div>
+
+        <!-- Popularidad -->
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-md text-light-on-surface">Popularidad mínima</span>
+          <label class="inline-flex items-center gap-2 font-body text-body-md text-light-on-surface">
+            <input type="checkbox" id="filter-popular" class="rounded border-light-outline text-light-primary focus:ring-light-primary">
+            <span>Solo más valorados (4,5★+)</span>
+          </label>
+        </div>
+      </aside>
+
+      <!-- Results Area -->
+      <section class="lg:col-span-9 flex flex-col gap-gutter-md">
+
+        <!-- Empty State (hidden by default, toggled via filter or button) -->
+        <div id="empty-state" class="hidden flex-col items-center text-center gap-gutter-md p-gutter-xl rounded border border-light-outline-variant bg-light-surface" role="status">
+          <span class="material-symbols-outlined text-[40px] text-light-on-surface-variant" aria-hidden="true">search_off</span>
+          <div class="flex flex-col gap-gutter-xs max-w-md">
+            <h2 class="font-headline text-title-lg text-light-on-surface">No se encontraron resultados</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant">No hay libros que coincidan con los criterios o el término de búsqueda seleccionado. Prueba con otro título o restablece los filtros.</p>
+          </div>
+          <button id="empty-reset-btn" type="button" class="px-gutter-md py-2 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container">
+            Mostrar todos los libros
+          </button>
+        </div>
+
+        <!-- Book List Grid -->
+        <div id="results-grid" class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-gutter-md items-stretch">
+
+          <!-- Card 1 -->
+          <article class="book-card h-full flex flex-col justify-between gap-gutter-md p-gutter-md rounded border border-light-outline-variant bg-light-surface" data-genre="Ficción" data-author="Carlos Ruiz Zafón" data-price="19.95" data-popular="5" data-date="2020">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="aspect-[3/4] w-full overflow-hidden rounded-sm border border-light-outline-variant bg-light-surface-container-low">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDyiKiemROqYAwVNXUNN0OerasME-C08__ehXXabzlyAAqwu60Zdb_RFzdWP4v_gS8lz68GPy7ufvRXrFvWL-sNU5rd4QgF0OItQh2C8IwuAoHpTsmmG1d5hcVqcUh6LRsbteyX_21bWfAHFKKrnVUZdikKrGW30z7P9wLK8SBizy_pFqgOjJFwpIub8X0zE8LIljvz_l_O97LbK3KKOIm_FdViIGxcQvGbHtSMZPcGJqEPCdx6099xljKmjQ" alt="Portada de La Sombra del Viento" class="w-full h-full object-cover">
+              </div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="px-2 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-md">En stock</span>
+                <span class="font-mono text-mono-sm text-light-on-surface-variant">★ 4,9</span>
+              </div>
+              <header class="flex flex-col gap-1">
+                <h3 class="font-headline text-title-lg text-light-on-surface">La Sombra del Viento</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant">Carlos Ruiz Zafón</p>
+              </header>
+            </div>
+            <footer class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant">
+              <span class="font-mono text-mono-md tabular-nums text-light-on-surface">19,95 €</span>
+              <a href="../c-detalle-libro/DetalleLibro.html?book=sombra" class="px-3 py-1.5 rounded bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container">Consultar detalle</a>
+            </footer>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="book-card h-full flex flex-col justify-between gap-gutter-md p-gutter-md rounded border border-light-outline-variant bg-light-surface" data-genre="Tecnología" data-author="Robert C. Martin" data-price="34.50" data-popular="4.8" data-date="2018">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="aspect-[3/4] w-full overflow-hidden rounded-sm border border-light-outline-variant bg-light-surface-container-low">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBB9qT0KeHGBenw99Una6dE1sbQxj5uRVXRnHU41NlBIByAfD5z7-SvTu0eJ6YJcox2o0YL21IebkSr_dksa-Pp_9JeI62sDUlr48UB7scIOGnhYrES7GQ1iOs6Jb2J-2OZ8gkJ22wBfnSYnnSj0YTA9kmv5jqQqkhGXYwAsPI8eISofx-uViqzulKrfbq6NpnKrmptBPDQBSjNpAQX6sTKXBWeBCkwt4g64R-fXwVSDdWtXb2JUeuhoNF6D5Xsyw" alt="Portada de Arquitectura Limpia" class="w-full h-full object-cover">
+              </div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="px-2 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-md">En stock</span>
+                <span class="font-mono text-mono-sm text-light-on-surface-variant">★ 4,8</span>
+              </div>
+              <header class="flex flex-col gap-1">
+                <h3 class="font-headline text-title-lg text-light-on-surface">Arquitectura Limpia</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant">Robert C. Martin</p>
+              </header>
+            </div>
+            <footer class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant">
+              <span class="font-mono text-mono-md tabular-nums text-light-on-surface">34,50 €</span>
+              <a href="../c-detalle-libro/DetalleLibro.html?book=arquitectura" class="px-3 py-1.5 rounded bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container">Consultar detalle</a>
+            </footer>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="book-card h-full flex flex-col justify-between gap-gutter-md p-gutter-md rounded border border-light-outline-variant bg-light-surface" data-genre="Relatos" data-author="Carlos Ruiz Zafón" data-price="8.50" data-popular="4.6" data-date="2024">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="aspect-[3/4] w-full overflow-hidden rounded-sm border border-light-outline-variant bg-light-surface-container-low">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDgJbUsarXY5Z570iiQONvDarVdQKeoGeQKzEQKMjwCSRaDEM615mGCuwn6zL9bCz24Wnv4ttWoQnolvpQNSczt7LAe4jDyUbwUVM_Q2fC4KFov3kzAt1XDLzt5g9JyyZl0pqk-DZGMA0MXt4ZVD-lV0xJtwAmfgqTgmBuIxQGoWjjTdSzWOaJkzSWZqQxW-4I-YUvcxxOCyae4hHMabrkEBhaoWDuq1TAVNSks7_UbcwcOvsi3WfOVRqaItw" alt="Portada de La Ciudad de Vapor" class="w-full h-full object-cover">
+              </div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="px-2 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md">Digital disponible</span>
+                <span class="font-mono text-mono-sm text-light-on-surface-variant">★ 4,6</span>
+              </div>
+              <header class="flex flex-col gap-1">
+                <h3 class="font-headline text-title-lg text-light-on-surface">La Ciudad de Vapor</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant">Carlos Ruiz Zafón</p>
+              </header>
+            </div>
+            <footer class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant">
+              <span class="font-mono text-mono-md tabular-nums text-light-on-surface">8,50 €</span>
+              <a href="../c-detalle-libro/DetalleLibro.html?book=vapor" class="px-3 py-1.5 rounded bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container">Consultar detalle</a>
+            </footer>
+          </article>
+
+          <!-- Card 4 -->
+          <article class="book-card h-full flex flex-col justify-between gap-gutter-md p-gutter-md rounded border border-light-outline-variant bg-light-surface" data-genre="Ensayo" data-author="Virginia Woolf" data-price="14.90" data-popular="4.7" data-date="2023">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="aspect-[3/4] w-full overflow-hidden rounded-sm border border-light-outline-variant bg-light-surface-container-low">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrD9Ej021dKWviZi569rb2LAjlzZyNnfeyO2cour0o27r0hZ71bO81lJh2DjoijvNwWPdlkntk1atzrPgpp6YE3yGXbdJdmzYn1vw_VgHxWuPrnVJ33BQ0iGZsXKb28RHsRHvvGC1feirbL_nQFwMOmUGbBCAis3NWUteEdbMnB3vLEOYpjt1TwLVh-hxjWxEmpZ2ncgl4R5dpefqSKR3uHQGSOALd03Cxzk1lfYmGdRZ7DGoVJ9Xz8se7TeH7BuW0az" alt="Portada de Una Habitación Propia" class="w-full h-full object-cover">
+              </div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="px-2 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-md">En stock</span>
+                <span class="font-mono text-mono-sm text-light-on-surface-variant">★ 4,7</span>
+              </div>
+              <header class="flex flex-col gap-1">
+                <h3 class="font-headline text-title-lg text-light-on-surface">Una Habitación Propia</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant">Virginia Woolf</p>
+              </header>
+            </div>
+            <footer class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant">
+              <span class="font-mono text-mono-md tabular-nums text-light-on-surface">14,90 €</span>
+              <a href="../c-detalle-libro/DetalleLibro.html?book=habitacion" class="px-3 py-1.5 rounded bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container">Consultar detalle</a>
+            </footer>
+          </article>
+
+          <!-- Card 5 (Out of stock) -->
+          <article class="book-card h-full flex flex-col justify-between gap-gutter-md p-gutter-md rounded border border-light-outline-variant bg-light-surface" data-genre="Diseño UX/UI" data-author="Don Norman" data-price="26.00" data-popular="4.9" data-date="2019">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="aspect-[3/4] w-full overflow-hidden rounded-sm border border-light-outline-variant bg-light-surface-container-low">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrB_4fbP52y-qnCBI_kw6EHs5H_02tFiK8SrSgFv42zGS-ZACxaT8OK3V3kZrO_AOWYzYb1Wy3j-QF9tvZXn4zNaysf2qUoZFNGjjP6rpUmAOVk5V9oekqI1TfTMd-c69-8HrgtMFmbYWz0lZFPJZ_snEcwhlz3ocfs0ZDhHUmHbl-ExSzhZR7roQUhEm4Omsryh-0U9xiV36ImllOLn7094ZMK1ZNxEEuc5oDUSujHDauTR_1BywMNZMG25XStXG2I" alt="Portada de El Diseño de los Objetos Cotidianos" class="w-full h-full object-cover">
+              </div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="px-2 py-0.5 rounded-full bg-light-error-container text-light-on-error-container font-label text-label-md">Agotado</span>
+                <span class="font-mono text-mono-sm text-light-on-surface-variant">★ 4,9</span>
+              </div>
+              <header class="flex flex-col gap-1">
+                <h3 class="font-headline text-title-lg text-light-on-surface">El Diseño de los Objetos Cotidianos</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant">Don Norman</p>
+              </header>
+            </div>
+            <footer class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant">
+              <span class="font-mono text-mono-md tabular-nums text-light-on-surface">26,00 €</span>
+              <a href="../c-detalle-libro/DetalleLibro.html?book=diseno" class="px-3 py-1.5 rounded border border-light-outline-variant bg-light-surface text-light-on-surface font-label text-label-md hover:bg-light-surface-container-low">Consultar detalle</a>
+            </footer>
+          </article>
+
+          <!-- Card 6 -->
+          <article class="book-card h-full flex flex-col justify-between gap-gutter-md p-gutter-md rounded border border-light-outline-variant bg-light-surface" data-genre="Divulgación" data-author="Carl Sagan" data-price="22.50" data-popular="4.9" data-date="2022">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="aspect-[3/4] w-full overflow-hidden rounded-sm border border-light-outline-variant bg-light-surface-container-low">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCoeovjzaBlLo3oKKviWEwN4sPPWuIItOvJSU9MpkKokiHc-clsDHpe6GneEOynsBUODyu3SVRb7KTD_Rk0BFKNGL_OX39Yrpc4QLO77NOPbu7NzvAqc2-LJXC1AtvdhAhUml_R1gC7S8Nt3OfcMcCRUf_yfVrbjZOI_9WWy-X61i_R7qK8ajpbArEl38TkxLhiy04Q0hBX8gIqvQoDENngLRq6H3C7TsxRunvLx60To-XJk-0" alt="Portada de Cosmos" class="w-full h-full object-cover">
+              </div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="px-2 py-0.5 rounded-full bg-warning-container text-on-warning-container font-label text-label-md">Últimas 3 uds.</span>
+                <span class="font-mono text-mono-sm text-light-on-surface-variant">★ 4,9</span>
+              </div>
+              <header class="flex flex-col gap-1">
+                <h3 class="font-headline text-title-lg text-light-on-surface">Cosmos</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant">Carl Sagan</p>
+              </header>
+            </div>
+            <footer class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant">
+              <span class="font-mono text-mono-md tabular-nums text-light-on-surface">22,50 €</span>
+              <a href="../c-detalle-libro/DetalleLibro.html?book=cosmos" class="px-3 py-1.5 rounded bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container">Consultar detalle</a>
+            </footer>
+          </article>
+
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Shared App Shell: Footer -->
+  <footer class="bg-light-surface border-t border-light-outline-variant mt-auto">
+    <div class="max-w-[1200px] mx-auto px-gutter-md md:px-gutter-lg py-gutter-lg grid grid-cols-1 md:grid-cols-3 gap-gutter-lg">
+      <div class="flex flex-col gap-gutter-xs">
+        <span class="font-headline text-title-md text-light-on-surface">Relatos de Papel</span>
+        <p class="font-body text-body-md text-light-on-surface-variant">Prototipo funcional de librería online (libros físicos y digitales) · Plataformas de Desarrollo de Software.</p>
+      </div>
+      <div class="flex flex-col gap-gutter-xs">
+        <span class="font-label text-label-md text-light-on-surface">Tienda</span>
+        <a href="../b-resultados-busqueda/ResultadosBusqueda.html" class="font-body text-body-md text-light-on-surface-variant hover:text-light-on-surface">Resultados de búsqueda</a>
+        <a href="../d-carrito-compra/CarritoCompra.html" class="font-body text-body-md text-light-on-surface-variant hover:text-light-on-surface">Carrito de compra</a>
+        <a href="../l-historial-pedidos/HistorialPedidos.html" class="font-body text-body-md text-light-on-surface-variant hover:text-light-on-surface">Historial de pedidos</a>
+      </div>
+      <div class="flex flex-col gap-gutter-xs">
+        <span class="font-label text-label-md text-light-on-surface">Cuenta</span>
+        <a href="../f-inicio-sesion/InicioSesion.html" class="font-body text-body-md text-light-on-surface-variant hover:text-light-on-surface">Iniciar sesión</a>
+        <a href="../e-registro-usuario/RegistroUsuario.html" class="font-body text-body-md text-light-on-surface-variant hover:text-light-on-surface">Registro de usuario</a>
+        <a href="../g-recuperacion-contrasena/RecuperacionContrasena.html" class="font-body text-body-md text-light-on-surface-variant hover:text-light-on-surface">Recuperar contraseña</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const grid = document.getElementById('results-grid');
+      const emptyState = document.getElementById('empty-state');
+      const cards = Array.from(document.querySelectorAll('.book-card'));
+      const genreSel = document.getElementById('filter-genre');
+      const authorSel = document.getElementById('filter-author');
+      const priceSel = document.getElementById('filter-price');
+      const popCheck = document.getElementById('filter-popular');
+      const sortSel = document.getElementById('sort-select');
+      const toggleEmptyBtn = document.getElementById('toggle-empty-btn');
+      const resetBtn = document.getElementById('reset-filters-btn');
+      const emptyResetBtn = document.getElementById('empty-reset-btn');
+      const summary = document.getElementById('results-summary');
+
+      function applyFilters(forceEmpty) {
+        if (forceEmpty) {
+          grid.classList.add('hidden');
+          emptyState.classList.remove('hidden');
+          emptyState.classList.add('flex');
+          summary.textContent = 'Mostrando 0 libros disponibles';
+          return;
+        }
+        const g = genreSel.value;
+        const a = authorSel.value;
+        const p = priceSel.value === 'todos' ? Infinity : parseFloat(priceSel.value);
+        const minPop = popCheck.checked ? 4.5 : 0;
+
+        let visible = 0;
+        cards.forEach(card => {
+          const matchG = g === 'todos' || card.dataset.genre === g;
+          const matchA = a === 'todos' || card.dataset.author === a;
+          const matchP = parseFloat(card.dataset.price) <= p;
+          const matchPop = parseFloat(card.dataset.popular) >= minPop;
+          if (matchG && matchA && matchP && matchPop) {
+            card.classList.remove('hidden');
+            visible++;
+          } else {
+            card.classList.add('hidden');
+          }
+        });
+
+        const sortBy = sortSel.value;
+        const sorted = [...cards].sort((x, y) => {
+          if (sortBy === 'precio-asc') return parseFloat(x.dataset.price) - parseFloat(y.dataset.price);
+          if (sortBy === 'precio-desc') return parseFloat(y.dataset.price) - parseFloat(x.dataset.price);
+          if (sortBy === 'fecha') return parseInt(y.dataset.date) - parseInt(x.dataset.date);
+          return parseFloat(y.dataset.popular) - parseFloat(x.dataset.popular);
+        });
+        sorted.forEach(c => grid.appendChild(c));
+
+        if (visible === 0) {
+          grid.classList.add('hidden');
+          emptyState.classList.remove('hidden');
+          emptyState.classList.add('flex');
+        } else {
+          grid.classList.remove('hidden');
+          emptyState.classList.add('hidden');
+          emptyState.classList.remove('flex');
+        }
+        summary.textContent = 'Mostrando ' + visible + ' libros disponibles';
+      }
+
+      function resetAll() {
+        genreSel.value = 'todos';
+        authorSel.value = 'todos';
+        priceSel.value = 'todos';
+        popCheck.checked = false;
+        applyFilters(false);
+      }
+
+      [genreSel, authorSel, priceSel, popCheck, sortSel].forEach(el => el.addEventListener('change', () => applyFilters(false)));
+      toggleEmptyBtn.addEventListener('click', () => applyFilters(true));
+      resetBtn.addEventListener('click', resetAll);
+      emptyResetBtn.addEventListener('click', resetAll);
+    })();
+  </script>
+
+
+</body></html>
