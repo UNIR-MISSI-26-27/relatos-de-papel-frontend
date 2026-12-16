@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { BookOpen, CircleCheck, Eye } from "lucide-react";
+import { BookOpen, CircleCheck, CircleX, Eye, Truck } from "lucide-react";
 import { Button, Modal } from "../common/index.js";
 
 const formatDate = new Intl.DateTimeFormat("es-ES", {
@@ -15,9 +15,16 @@ const formatPrice = new Intl.NumberFormat("es-ES", {
 export default function OrderItem({ order }) {
   const [detailOpen, setDetailOpen] = useState(false);
   const number = order.id.replace(/^order-/, "");
-  const status = order.status === "completed" ? "Completado" : order.status;
+  const isCancelled = order.status === "cancelled";
+  const statusLabels = {
+    completed: "Completado",
+    cancelled: "Cancelado",
+    "out-for-delivery": "En reparto",
+  };
+  const status = statusLabels[order.status] ?? order.status;
   const quantity = order.items.reduce((count, item) => count + item.quantity, 0);
   const date = formatDate.format(new Date(order.date));
+  const { delivery } = order;
 
   return (
     <li className="order-card">
@@ -25,6 +32,12 @@ export default function OrderItem({ order }) {
         <h3 className="order-card__status">
           {order.status === "completed" && (
             <CircleCheck size={19} aria-hidden="true" />
+          )}
+          {isCancelled && (
+            <CircleX className="order-card__cancelled-icon" size={19} aria-hidden="true" />
+          )}
+          {order.status === "out-for-delivery" && (
+            <Truck className="order-card__delivery-icon" size={19} aria-hidden="true" />
           )}
           {status}
         </h3>
@@ -74,10 +87,31 @@ export default function OrderItem({ order }) {
             </li>
           ))}
         </ul>
+        {order.discount > 0 && (
+          <p className="order-detail__discount">
+            <span>Descuento</span>
+            <strong>{formatPrice.format(-order.discount)}</strong>
+          </p>
+        )}
         <p className="order-detail__total">
           <span>Total del pedido</span>
           <strong>{formatPrice.format(order.total)}</strong>
         </p>
+        {isCancelled && (
+          <p className="order-detail__meta">No se realizó ningún cargo.</p>
+        )}
+        <section className="order-detail__delivery">
+          <h3>Dirección de envío</h3>
+          {delivery ? (
+            <p>
+              {delivery.name}<br />
+              {delivery.address}<br />
+              {delivery.postalCode} {delivery.city}
+            </p>
+          ) : (
+            <p>No hay dirección guardada para este pedido.</p>
+          )}
+        </section>
       </Modal>
     </li>
   );

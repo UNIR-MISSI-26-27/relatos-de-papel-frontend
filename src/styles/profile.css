@@ -72,6 +72,14 @@
   color: var(--color-success);
 }
 
+.order-card__status .order-card__cancelled-icon {
+  color: var(--color-error);
+}
+
+.order-card__status .order-card__delivery-icon {
+  color: var(--color-warning);
+}
+
 .order-card__meta time,
 .order-card__meta p,
 .order-detail__meta {
@@ -114,11 +122,13 @@
 }
 
 .order-detail__meta,
+.order-detail__discount,
 .order-detail__total {
   margin: 0;
 }
 
 .order-detail__items li,
+.order-detail__discount,
 .order-detail__total {
   display: flex;
   align-items: baseline;
@@ -134,6 +144,23 @@
 .order-detail__total {
   padding-top: var(--space-3);
   border-top: var(--border-width) solid var(--color-outline-variant);
+}
+
+.order-detail__delivery {
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-default);
+  background: var(--color-surface-container-low);
+  overflow-wrap: anywhere;
+}
+
+.order-detail__delivery h3 {
+  margin: 0 0 var(--space-1);
+  font-size: 1rem;
+}
+
+.order-detail__delivery p {
+  margin: 0;
+  color: var(--color-on-surface-variant);
 }
 
 @media (min-width: 48rem) {

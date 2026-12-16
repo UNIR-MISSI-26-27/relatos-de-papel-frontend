@@ -1,7 +1,15 @@
+const sampleDelivery = {
+  name: "Destinatario de prueba",
+  address: "Calle de Ejemplo, 12",
+  postalCode: "28001",
+  city: "Madrid",
+};
+
 export const orders = [
   {
     id: "order-001",
     userId: "user-001",
+    delivery: sampleDelivery,
     date: "2026-12-01",
     items: [
       {
@@ -17,6 +25,7 @@ export const orders = [
   {
     id: "order-002",
     userId: "user-001",
+    delivery: sampleDelivery,
     date: "2026-12-03",
     items: [
       {
@@ -27,11 +36,12 @@ export const orders = [
       },
     ],
     total: 10.57,
-    status: "completed",
+    status: "cancelled",
   },
   {
     id: "order-003",
     userId: "user-001",
+    delivery: sampleDelivery,
     date: "2026-12-06",
     items: [
       {
@@ -53,6 +63,7 @@ export const orders = [
   {
     id: "order-004",
     userId: "user-001",
+    delivery: sampleDelivery,
     date: "2026-12-10",
     items: [
       {
@@ -68,6 +79,7 @@ export const orders = [
   {
     id: "order-005",
     userId: "user-001",
+    delivery: sampleDelivery,
     date: "2026-12-14",
     items: [
       {
@@ -84,6 +96,6 @@ export const orders = [
       },
     ],
     total: 43.52,
-    status: "completed",
+    status: "out-for-delivery",
   },
 ];
