@@ -1,13 +1,32 @@
 import { useState } from "react";
-import { BookOpen, ShoppingCart } from "lucide-react";
+import {
+  AlertCircle,
+  BookOpen,
+  CheckCircle2,
+  ShoppingCart,
+} from "lucide-react";
 import { Link } from "react-router-dom";
 import Button from "../common/Button.jsx";
 import { useCart } from "../../hooks/useCart.js";
 
 const formats = [
-  { value: "physical", label: "Físico" },
-  { value: "digital", label: "Digital" },
+  {
+    value: "physical",
+    label: "Libro físico (Tapa blanda)",
+    description: "Envío en 24-48h",
+  },
+  {
+    value: "digital",
+    label: "Libro digital (EPUB/PDF)",
+    description: "Acceso inmediato",
+  },
 ];
+
+const formatPrice = (price) =>
+  new Intl.NumberFormat("es-ES", {
+    style: "currency",
+    currency: "EUR",
+  }).format(price);
 
 function BookCover({ book }) {
   const [imageUnavailable, setImageUnavailable] = useState(!book.cover);
@@ -44,107 +63,171 @@ export default function BookDetail({ book }) {
   });
   const selectedFormat = selection.bookId === bookId ? selection.format : "";
   const addedToCart = selection.bookId === bookId && selection.added;
+  const physicalOutOfStock = selectedFormat === "physical" && book.stock <= 0;
+  const rating = book.rating.toLocaleString("es-ES", {
+    minimumFractionDigits: 1,
+    maximumFractionDigits: 1,
+  });
 
   const handleAddToCart = () => {
-    if (!selectedFormat) return;
+    if (!selectedFormat || physicalOutOfStock) return;
     addToCart(book, selectedFormat);
     setSelection({ bookId, format: selectedFormat, added: true });
   };
 
   return (
-    <article className="book-page">
-      <BookCover key={book.id} book={book} />
+    <div className="book-page">
+      <nav className="book-page__breadcrumb" aria-label="Ruta de navegación">
+        <Link to="/">Inicio</Link>
+        <span aria-hidden="true">/</span>
+        <Link to="/books">Catálogo</Link>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">{book.title}</span>
+      </nav>
 
-      <div className="book-page__details">
-        <Link className="book-page__back link link--muted" to="/books">
-          Volver al catálogo
-        </Link>
-        <span className="badge badge--neutral book-page__category">
-          {book.category}
-        </span>
-        <header className="book-page__heading">
-          <h1 className="text-headline-lg">{book.title}</h1>
-          <p className="text-body-lg text-muted">de {book.author}</p>
-        </header>
+      <section className="book-page__product" aria-labelledby="book-page-title">
+        <div className="book-page__media">
+          <BookCover key={book.id} book={book} />
+          <span className="book-page__isbn">ISBN: {book.ISBN}</span>
+        </div>
 
-        <p className="book-page__rating">
-          <span aria-hidden="true">★</span> {book.rating.toFixed(1)} / 5
-          <span className="text-muted">
-            {" "}
-            ({book.num_reviews.toLocaleString("es-ES")} opiniones)
-          </span>
-        </p>
-
-        <p className="book-page__description">{book.description}</p>
-
-        <dl className="book-page__specs">
-          <div>
-            <dt>ISBN</dt>
-            <dd>{book.ISBN}</dd>
+        <div className="book-page__details">
+          <div className="book-page__meta">
+            <span className="badge badge--neutral">{book.category}</span>
+            <span
+              className={`badge ${
+                book.stock > 0 ? "badge--success" : "badge--error"
+              }`}
+            >
+              {book.stock > 0
+                ? `En stock (${book.stock} ${
+                    book.stock === 1 ? "unidad" : "unidades"
+                  })`
+                : "Agotado (0 unidades)"}
+            </span>
           </div>
-          <div>
-            <dt>Publicado</dt>
-            <dd>{book.release_date}</dd>
-          </div>
-          <div>
-            <dt>Disponibilidad</dt>
-            <dd>
-              {book.stock > 0 ? `${book.stock} unidades` : "Sin existencias"}
-            </dd>
-          </div>
-        </dl>
 
-        <section className="book-page__purchase" aria-label="Opciones de compra">
-          <p className="book-page__price">{book.price.toFixed(2)} €</p>
+          <header className="book-page__heading">
+            <h1 className="text-headline-lg" id="book-page-title">
+              {book.title}
+            </h1>
+            <p className="text-body-lg text-muted">por {book.author}</p>
+          </header>
+
+          <div
+            className="book-page__rating"
+            aria-label={`Valoración: ${rating} de 5, ${book.num_reviews.toLocaleString("es-ES")} valoraciones`}
+          >
+            <span className="book-page__stars" aria-hidden="true">
+              {"★".repeat(Math.round(book.rating))}
+              {"☆".repeat(5 - Math.round(book.rating))}
+            </span>
+            <span className="book-page__rating-value">{rating}</span>
+            <span className="text-muted">
+              ({book.num_reviews.toLocaleString("es-ES")} valoraciones de
+              lectores)
+            </span>
+          </div>
+
+          <p className="book-page__description">{book.description}</p>
+
           <fieldset className="book-page__format-picker">
-            <legend>Elige el formato</legend>
+            <legend>Selecciona el formato:</legend>
             <div className="book-page__format-options">
-              {formats.map(({ value, label }) => {
+              {formats.map(({ value, label, description }) => {
                 const available = book.format?.includes(value) ?? false;
-                const unavailableMessage = available
-                  ? undefined
-                  : "No disponible";
 
                 return (
-                  <span
-                    className="book-page__format-option"
+                  <button
+                    type="button"
+                    className="book-page__format-button"
                     key={value}
-                    title={unavailableMessage}
+                    disabled={!available}
+                    title={available ? undefined : "No disponible"}
+                    aria-pressed={selectedFormat === value}
+                    onClick={() => {
+                      setSelection({ bookId, format: value, added: false });
+                    }}
                   >
-                    <button
-                      type="button"
-                      className="book-page__format-button"
-                      disabled={!available}
-                      aria-pressed={selectedFormat === value}
-                      onClick={() => {
-                        setSelection({ bookId, format: value, added: false });
-                      }}
-                    >
-                      {label}
-                    </button>
-                  </span>
+                    <span className="book-page__format-copy">
+                      <span className="book-page__format-label">{label}</span>
+                      <span className="book-page__format-description">
+                        {description}
+                      </span>
+                    </span>
+                    <span className="book-page__format-price">
+                      {formatPrice(book.price)}
+                    </span>
+                  </button>
                 );
               })}
             </div>
           </fieldset>
 
-          <Button
-            type="button"
-            className="book-page__add-button"
-            disabled={!selectedFormat}
-            onClick={handleAddToCart}
-          >
-            <ShoppingCart size={18} aria-hidden="true" />
-            Añadir al carrito
-          </Button>
-          {addedToCart && (
-            <p className="book-page__confirmation" role="status">
-              Libro añadido al carrito en formato{" "}
-              {selectedFormat === "physical" ? "físico" : "digital"}.
-            </p>
+          <div className="book-page__purchase">
+            <p className="book-page__price">{formatPrice(book.price)}</p>
+            <div className="book-page__purchase-actions">
+              <Button
+                type="button"
+                className="book-page__add-button"
+                disabled={!selectedFormat || physicalOutOfStock}
+                onClick={handleAddToCart}
+              >
+                <ShoppingCart size={18} aria-hidden="true" />
+                {physicalOutOfStock
+                  ? "Sin stock disponible"
+                  : "Añadir al carrito"}
+              </Button>
+              <Link
+                className="button button--secondary book-page__cart-link"
+                to="/checkout"
+              >
+                Continuar con la compra
+              </Link>
+            </div>
+          </div>
+
+          {physicalOutOfStock && (
+            <div
+              className="book-page__alert book-page__alert--error"
+              role="alert"
+            >
+              <AlertCircle size={20} aria-hidden="true" />
+              <div>
+                <strong>Producto temporalmente agotado</strong>
+                <p>
+                  No es posible añadir este ejemplar físico al carrito en este
+                  momento. Selecciona la edición digital si está disponible.
+                </p>
+              </div>
+            </div>
           )}
-        </section>
-      </div>
-    </article>
+
+          {addedToCart && (
+            <div
+              className="book-page__alert book-page__alert--success"
+              role="status"
+            >
+              <CheckCircle2 size={20} aria-hidden="true" />
+              <p>Libro añadido correctamente al carrito de compra.</p>
+              <Link to="/checkout">Continuar con la compra</Link>
+            </div>
+          )}
+        </div>
+      </section>
+
+      <section
+        className="book-page__reviews"
+        aria-labelledby="book-page-reviews-title"
+      >
+        <h2 className="text-headline-md" id="book-page-reviews-title">
+          Valoraciones y comentarios
+        </h2>
+        <p>
+          Las reseñas individuales aún no están disponibles. Consulta la
+          valoración general mientras tanto.
+        </p>
+      </section>
+    </div>
   );
 }
