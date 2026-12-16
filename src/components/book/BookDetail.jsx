@@ -6,7 +6,7 @@ import {
   ShoppingCart,
 } from "lucide-react";
 import { Link } from "react-router-dom";
-import Button from "../common/Button.jsx";
+import { Button } from "../common/index.js";
 import { useCart } from "../../hooks/useCart.js";
 
 const formats = [

@@ -8,7 +8,7 @@ import {
   PenTool,
   ScrollText,
 } from "lucide-react";
-import Badge from "../components/common/Badge.jsx";
+import { Badge } from "../components/common/index.js";
 import { useAuth } from "../hooks/useAuth.js";
 import "../styles/landing.css";
 
