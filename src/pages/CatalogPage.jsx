@@ -1,7 +1,6 @@
 import { useMemo, useRef, useState } from "react";
 import { Search } from "lucide-react";
-import Button from "../components/common/Button.jsx";
-import SearchBar from "../components/common/SearchBar.jsx";
+import { Button, SearchBar } from "../components/common/index.js";
 import BookResume from "../components/book/BookResume.jsx";
 import { books } from "../data/books.js";
 
@@ -13,7 +12,7 @@ const normalize = (value) =>
     .replace(/[\u0300-\u036f]/g, "")
     .toLocaleLowerCase("es");
 
-export default function HomePage() {
+export default function CatalogPage() {
   const [search, setSearch] = useState("");
   const [appliedSearch, setAppliedSearch] = useState("");
   const [category, setCategory] = useState("");
