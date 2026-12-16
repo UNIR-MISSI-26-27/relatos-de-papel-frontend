@@ -130,6 +130,44 @@
   gap: var(--space-4);
 }
 
+.catalog__pagination,
+.catalog__pagination-controls,
+.catalog__pagination-pages {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+}
+
+.catalog__pagination {
+  flex-direction: column;
+  padding-top: var(--space-2);
+}
+
+.catalog__pagination-controls {
+  flex-wrap: wrap;
+}
+
+.catalog__pagination-pages {
+  flex-wrap: wrap;
+}
+
+.catalog__pagination-ellipsis,
+.catalog__pagination-status {
+  color: var(--color-on-surface-variant);
+  font-size: var(--text-label-md);
+}
+
+.catalog__pagination-status {
+  white-space: nowrap;
+}
+
+.catalog__page-button--active {
+  border-color: var(--color-primary);
+  background-color: var(--color-primary);
+  color: var(--color-on-primary);
+}
+
 .catalog-book {
   min-width: 0;
   justify-content: space-between;

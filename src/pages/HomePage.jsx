@@ -1,21 +1,17 @@
-import { useMemo, useState } from "react";
-import { BookOpen, Search } from "lucide-react";
-import { Link } from "react-router-dom";
+import { useMemo, useRef, useState } from "react";
+import { Search } from "lucide-react";
 import Button from "../components/common/Button.jsx";
 import SearchBar from "../components/common/SearchBar.jsx";
+import BookResume from "../components/book/BookResume.jsx";
 import { books } from "../data/books.js";
+
+const BOOKS_PER_PAGE = 12;
 
 const normalize = (value) =>
   value
     .normalize("NFD")
     .replace(/[\u0300-\u036f]/g, "")
     .toLocaleLowerCase("es");
-
-const formatPrice = (price) =>
-  new Intl.NumberFormat("es-ES", {
-    style: "currency",
-    currency: "EUR",
-  }).format(price);
 
 export default function HomePage() {
   const [search, setSearch] = useState("");
@@ -27,6 +23,8 @@ export default function HomePage() {
   const [onlyInStock, setOnlyInStock] = useState(false);
   const [highRated, setHighRated] = useState(false);
   const [sortBy, setSortBy] = useState("rating");
+  const [currentPage, setCurrentPage] = useState(1);
+  const booksGridRef = useRef(null);
 
   const categories = useMemo(
     () =>
@@ -46,11 +44,7 @@ export default function HomePage() {
   const filteredBooks = useMemo(() => {
     const query = normalize(appliedSearch);
     const results = books.filter((book) => {
-      const matchesSearch =
-        !query ||
-        [book.title, book.author, book.category, book.ISBN]
-          .filter(Boolean)
-          .some((value) => normalize(value).includes(query));
+      const matchesSearch = !query || normalize(book.title).includes(query);
 
       return (
         matchesSearch &&
@@ -82,6 +76,57 @@ export default function HomePage() {
     sortBy,
   ]);
 
+  const pageCount = Math.ceil(filteredBooks.length / BOOKS_PER_PAGE);
+  const pageNumbers =
+    pageCount <= 7
+      ? Array.from({ length: pageCount }, (_, index) => index + 1)
+      : currentPage <= 4
+        ? [
+            ...Array.from({ length: 6 }, (_, index) => index + 1),
+            "...",
+            pageCount,
+          ]
+        : currentPage >= pageCount - 3
+          ? [
+              1,
+              "...",
+              ...Array.from({ length: 6 }, (_, index) => pageCount - 5 + index),
+            ]
+          : [
+              1,
+              "...",
+              ...Array.from(
+                { length: 5 },
+                (_, index) => currentPage - 2 + index,
+              ),
+              "...",
+              pageCount,
+            ];
+  const visibleBooks = filteredBooks.slice(
+    (currentPage - 1) * BOOKS_PER_PAGE,
+    currentPage * BOOKS_PER_PAGE,
+  );
+
+  const navigateToPage = (page) => {
+    setCurrentPage(page);
+
+    const booksGrid = booksGridRef.current;
+    if (!booksGrid) return;
+
+    const headerHeight =
+      document.querySelector(".site-header")?.getBoundingClientRect().height ??
+      0;
+    const top =
+      booksGrid.getBoundingClientRect().top + window.scrollY - headerHeight;
+
+    window.scrollTo({ top: Math.max(0, top), behavior: "smooth" });
+  };
+
+  const updateFilter = (setter, value) => {
+    setCurrentPage(1);
+    setter(value);
+  };
+
   const resetFilters = () => {
     setSearch("");
     setAppliedSearch("");
@@ -92,11 +137,13 @@ export default function HomePage() {
     setOnlyInStock(false);
     setHighRated(false);
     setSortBy("rating");
+    setCurrentPage(1);
   };
 
   const submitSearch = (event) => {
     event.preventDefault();
     setAppliedSearch(search.trim());
+    setCurrentPage(1);
   };
 
   return (
@@ -113,8 +160,8 @@ export default function HomePage() {
           className="catalog__search-bar"
           value={search}
           onChange={(event) => setSearch(event.target.value)}
-          placeholder="Buscar por título, autor, género o ISBN..."
-          ariaLabel="Buscar libros"
+          placeholder="Buscar por título..."
+          ariaLabel="Buscar libros por título"
         />
         <Button type="submit" className="catalog__search-button">
           <Search size={18} aria-hidden="true" />
@@ -123,7 +170,10 @@ export default function HomePage() {
       </form>
 
       <div className="catalog__layout">
-        <aside className="catalog__filters surface" aria-label="Filtros de búsqueda">
+        <aside
+          className="catalog__filters surface"
+          aria-label="Filtros de búsqueda"
+        >
           <div className="catalog__filters-header">
             <h2 className="text-title-lg">Filtros</h2>
             <button
@@ -140,7 +190,9 @@ export default function HomePage() {
             <select
               className="input"
               value={category}
-              onChange={(event) => setCategory(event.target.value)}
+              onChange={(event) =>
+                updateFilter(setCategory, event.target.value)
+              }
             >
               <option value="">Todos los géneros</option>
               {categories.map((item) => (
@@ -156,7 +208,7 @@ export default function HomePage() {
             <select
               className="input"
               value={author}
-              onChange={(event) => setAuthor(event.target.value)}
+              onChange={(event) => updateFilter(setAuthor, event.target.value)}
             >
               <option value="">Todos los autores</option>
               {authors.map((item) => (
@@ -181,7 +233,9 @@ export default function HomePage() {
                 step="0.01"
                 placeholder="Mín."
                 value={minPrice}
-                onChange={(event) => setMinPrice(event.target.value)}
+                onChange={(event) =>
+                  updateFilter(setMinPrice, event.target.value)
+                }
               />
               <label className="sr-only" htmlFor="catalog-max-price">
                 Precio máximo
@@ -194,7 +248,9 @@ export default function HomePage() {
                 step="0.01"
                 placeholder="Máx."
                 value={maxPrice}
-                onChange={(event) => setMaxPrice(event.target.value)}
+                onChange={(event) =>
+                  updateFilter(setMaxPrice, event.target.value)
+                }
               />
             </div>
           </fieldset>
@@ -204,7 +260,9 @@ export default function HomePage() {
               <input
                 type="checkbox"
                 checked={onlyInStock}
-                onChange={(event) => setOnlyInStock(event.target.checked)}
+                onChange={(event) =>
+                  updateFilter(setOnlyInStock, event.target.checked)
+                }
               />
               Solo disponibles
             </label>
@@ -212,7 +270,9 @@ export default function HomePage() {
               <input
                 type="checkbox"
                 checked={highRated}
-                onChange={(event) => setHighRated(event.target.checked)}
+                onChange={(event) =>
+                  updateFilter(setHighRated, event.target.checked)
+                }
               />
               Valoración de 4 o más
             </label>
@@ -223,7 +283,9 @@ export default function HomePage() {
           <div className="catalog__results-header">
             <p className="text-body-md" aria-live="polite">
               {filteredBooks.length}{" "}
-              {filteredBooks.length === 1 ? "libro encontrado" : "libros encontrados"}
+              {filteredBooks.length === 1
+                ? "libro encontrado"
+                : "libros encontrados"}
               {appliedSearch && (
                 <>
                   {" "}
@@ -236,7 +298,9 @@ export default function HomePage() {
               <select
                 className="input"
                 value={sortBy}
-                onChange={(event) => setSortBy(event.target.value)}
+                onChange={(event) =>
+                  updateFilter(setSortBy, event.target.value)
+                }
               >
                 <option value="rating">Mejor valorados</option>
                 <option value="price-asc">Precio: menor a mayor</option>
@@ -248,43 +312,75 @@ export default function HomePage() {
           </div>
 
           {filteredBooks.length > 0 ? (
-            <div className="catalog__grid">
-              {filteredBooks.map((book) => (
-                <article className="catalog-book card" key={book.id}>
-                  <div className="catalog-book__cover" aria-hidden="true">
-                    <BookOpen size={30} strokeWidth={1.5} />
-                  </div>
-                  <div className="catalog-book__meta">
-                    <span className="badge badge--neutral">{book.category}</span>
-                    <span
-                      className={`badge ${
-                        book.stock > 0 ? "badge--success" : "badge--error"
-                      }`}
+            <>
+              <div className="catalog__grid" ref={booksGridRef}>
+                {visibleBooks.map((book) => (
+                  <BookResume book={book} key={book.id} />
+                ))}
+              </div>
+              {pageCount > 1 && (
+                <nav
+                  className="catalog__pagination"
+                  aria-label="Paginación del catálogo"
+                >
+                  <div className="catalog__pagination-controls">
+                    <Button
+                      variant="secondary"
+                      size="sm"
+                      disabled={currentPage === 1}
+                      onClick={() => navigateToPage(currentPage - 1)}
                     >
-                      {book.stock > 0 ? "Disponible" : "Agotado"}
-                    </span>
-                  </div>
-                  <div className="catalog-book__details">
-                    <h2 className="text-title-lg">
-                      <Link to={`/books/${book.id}`}>{book.title}</Link>
-                    </h2>
-                    <p className="text-body-md text-muted">{book.author}</p>
-                    <p
-                      className="catalog-book__rating"
-                      aria-label={`Valoración: ${book.rating} de 5`}
+                      Anterior
+                    </Button>
+                    <div className="catalog__pagination-pages">
+                      {pageNumbers.map((page, index) =>
+                        page === "..." ? (
+                          <span
+                            key={`ellipsis-${index}`}
+                            className="catalog__pagination-ellipsis"
+                            aria-hidden="true"
+                          >
+                            ...
+                          </span>
+                        ) : (
+                          <Button
+                            key={page}
+                            variant="secondary"
+                            size="sm"
+                            className={
+                              page === currentPage
+                                ? "catalog__page-button--active"
+                                : ""
+                            }
+                            aria-label={`Página ${page}`}
+                            aria-current={
+                              page === currentPage ? "page" : undefined
+                            }
+                            onClick={() => navigateToPage(page)}
+                          >
+                            {page}
+                          </Button>
+                        ),
+                      )}
+                    </div>
+                    <Button
+                      variant="secondary"
+                      size="sm"
+                      disabled={currentPage === pageCount}
+                      onClick={() => navigateToPage(currentPage + 1)}
                     >
-                      <span aria-hidden="true">★</span> {book.rating.toFixed(1)}
-                    </p>
+                      Siguiente
+                    </Button>
                   </div>
-                  <footer className="catalog-book__footer">
-                    <strong>{formatPrice(book.price)}</strong>
-                    <Link className="link link--sm" to={`/books/${book.id}`}>
-                      Ver libro
-                    </Link>
-                  </footer>
-                </article>
-              ))}
-            </div>
+                  <span
+                    className="catalog__pagination-status"
+                    aria-live="polite"
+                  >
+                    Página {currentPage} de {pageCount}
+                  </span>
+                </nav>
+              )}
+            </>
           ) : (
             <div className="catalog__empty surface" role="status">
               <Search size={28} aria-hidden="true" />
