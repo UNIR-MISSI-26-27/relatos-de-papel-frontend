@@ -175,7 +175,9 @@
 
 .catalog-book__cover {
   display: grid;
+  width: min(100%, 8.75rem);
   aspect-ratio: 2 / 3;
+  align-self: center;
   overflow: hidden;
   place-items: center;
   border: var(--border-width) solid var(--color-outline-variant);

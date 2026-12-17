@@ -12,7 +12,7 @@ export const books = [
     description:
       "En una isla remota, una historia de novela contemporánea sigue a sus protagonistas ante un secreto guardado durante generaciones. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 10.57,
-    cover: "/images/books/portada-olivar.webp",
+    cover: DEFAULT_BOOK_COVER,
     category: "Novela contemporánea",
     ISBN: "978-84-0007-919-2",
     format: ["physical", "digital"],
@@ -44,7 +44,7 @@ export const books = [
     description:
       "En un reino dividido, una historia de ciencia ficción sigue a sus protagonistas ante un desafío contra el tiempo. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 21.62,
-    cover: "/images/books/portada-horizonte.webp",
+    cover: DEFAULT_BOOK_COVER,
     category: "Ciencia ficción",
     ISBN: "978-84-0023-757-8",
     format: ["digital"],
@@ -1404,7 +1404,7 @@ export const books = [
     description:
       "En una universidad, una historia de misterio sigue a sus protagonistas ante una decisión que pone a prueba su lealtad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 16.51,
-    cover: DEFAULT_BOOK_COVER,
+    cover: "/images/books/portada-olivar.webp",
     category: "Misterio",
     ISBN: "978-84-0696-872-8",
     format: ["physical", "digital"],
@@ -1660,7 +1660,7 @@ export const books = [
     description:
       "En una estación de tren, una historia de aventura sigue a sus protagonistas ante una alianza improbable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 22.25,
-    cover: DEFAULT_BOOK_COVER,
+    cover: "/images/books/portada-horizonte.webp",
     category: "Aventura",
     ISBN: "978-84-0823-576-7",
     format: ["physical"],
