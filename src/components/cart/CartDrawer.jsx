@@ -1,9 +1,32 @@
 import { Link } from "react-router-dom";
+import CartItem from "./CartItem.jsx";
 import { useCart } from "../../hooks/useCart.js";
+// INICIO DEMO_CARRITO
+import { Button } from "../common/index.js";
+import { books } from "../../data/books.js";
+// FIN DEMO_CARRITO
 
 export default function CartDrawer({ open, onClose }) {
-  const { items, totalPrice, updateQuantity, removeFromCart, clearCart } =
-    useCart();
+  const {
+    items,
+    totalPrice,
+    updateQuantity,
+    removeFromCart,
+    clearCart,
+    addToCart, // DEMO_CARRITO
+  } = useCart();
+
+  // INICIO DEMO_CARRITO
+  function fillDemoCart() {
+    const existingIds = new Set(items.map(({ book }) => book.id));
+    const missing = Math.max(0, 3 - existingIds.size);
+
+    books
+      .filter((book) => book.stock > 0 && !existingIds.has(book.id))
+      .slice(0, missing)
+      .forEach((book) => addToCart(book, book.format?.[0]));
+  }
+  // FIN DEMO_CARRITO
 
   if (!open) return null;
 
@@ -28,6 +51,19 @@ export default function CartDrawer({ open, onClose }) {
           </button>
         </header>
 
+        {/* INICIO DEMO_CARRITO */}
+        {import.meta.env.DEV && items.length < 3 && (
+          <Button
+            variant="secondary"
+            size="sm"
+            className="cart-drawer-demo"
+            onClick={fillDemoCart}
+          >
+            Añadir libros de prueba
+          </Button>
+        )}
+        {/* FIN DEMO_CARRITO */}
+
         {items.length === 0 ? (
           <p className="cart-drawer-empty">
             Tu carrito est&aacute; vac&iacute;o.
@@ -35,42 +71,15 @@ export default function CartDrawer({ open, onClose }) {
         ) : (
           <>
             <ul className="cart-drawer-items">
-              {items.map(({ book, quantity }) => (
-                <li className="cart-drawer-item" key={book.id}>
-                  <div className="cart-drawer-item-info">
-                    <h3>{book.title}</h3>
-                    <p>{book.price.toFixed(2)} &#8364; / unidad</p>
-                    <p>Importe: {(book.price * quantity).toFixed(2)} &#8364;</p>
-                  </div>
-                  <div className="cart-drawer-item-actions">
-                    <div
-                      className="cart-quantity-control"
-                      aria-label={`Cantidad de ${book.title}`}
-                    >
-                      <button
-                        type="button"
-                        aria-label={`Reducir cantidad de ${book.title}`}
-                        onClick={() => updateQuantity(book.id, quantity - 1)}
-                      >
-                        &minus;
-                      </button>
-                      <span>{quantity}</span>
-                      <button
-                        type="button"
-                        aria-label={`Aumentar cantidad de ${book.title}`}
-                        onClick={() => updateQuantity(book.id, quantity + 1)}
-                      >
-                        +
-                      </button>
-                    </div>
-                    <button
-                      type="button"
-                      onClick={() => removeFromCart(book.id)}
-                    >
-                      Eliminar
-                    </button>
-                  </div>
-                </li>
+              {items.map(({ book, format, quantity }) => (
+              <CartItem
+                key={`${book.id}-${format ?? "default"}`}
+                book={book}
+                format={format}
+                quantity={quantity}
+                updateQuantity={updateQuantity}
+                removeFromCart={removeFromCart}
+              />
               ))}
             </ul>
 
