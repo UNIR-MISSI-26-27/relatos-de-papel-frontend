@@ -60,4 +60,16 @@
   .site-action-label {
     display: none;
   }
+
+  .user-menu {
+    position: static;
+  }
+
+  .user-menu__dropdown {
+    top: calc(100% + var(--space-1));
+    left: var(--page-gutter);
+    right: var(--page-gutter);
+    min-width: 0;
+    max-width: none;
+  }
 }

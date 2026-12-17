@@ -1,3 +1,4 @@
+import { useState } from "react";
 import { BookOpen } from "lucide-react";
 import { Link } from "react-router-dom";
 
@@ -8,11 +9,26 @@ const formatPrice = (price) =>
   }).format(price);
 
 export default function BookResume({ book }) {
+  const [imageUnavailable, setImageUnavailable] = useState(!book.cover);
+
   return (
     <article className="catalog-book card">
-      <div className="catalog-book__cover" aria-hidden="true">
-        <BookOpen size={30} strokeWidth={1.5} />
-      </div>
+      <Link
+        to={`/books/${book.id}`}
+        className="catalog-book__cover"
+        aria-label={`Ver ficha de ${book.title}`}
+      >
+        {imageUnavailable ? (
+          <BookOpen size={30} strokeWidth={1.5} aria-hidden="true" />
+        ) : (
+          <img
+            src={book.cover}
+            alt={`Portada de ${book.title}`}
+            loading="lazy"
+            onError={() => setImageUnavailable(true)}
+          />
+        )}
+      </Link>
       <div className="catalog-book__meta">
         <span className="badge badge--neutral">{book.category}</span>
         <span

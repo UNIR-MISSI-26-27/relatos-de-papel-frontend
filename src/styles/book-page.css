@@ -56,7 +56,7 @@
 .book-page__cover-fallback {
   display: grid;
   width: 100%;
-  aspect-ratio: 3 / 4;
+  aspect-ratio: 2 / 3;
   place-items: center;
   object-fit: cover;
 }
