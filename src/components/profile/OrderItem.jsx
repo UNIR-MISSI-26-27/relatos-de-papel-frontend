@@ -34,7 +34,10 @@ export default function OrderItem({ order }) {
     "out-for-delivery": "En reparto",
   };
   const status = statusLabels[order.status] ?? order.status;
-  const quantity = order.items.reduce((count, item) => count + item.quantity, 0);
+  const quantity = order.items.reduce(
+    (count, item) => count + item.quantity,
+    0,
+  );
   const date = formatDate.format(new Date(order.date));
   const { delivery } = order;
 
@@ -46,15 +49,25 @@ export default function OrderItem({ order }) {
             <CircleCheck size={19} aria-hidden="true" />
           )}
           {isCancelled && (
-            <CircleX className="order-card__cancelled-icon" size={19} aria-hidden="true" />
+            <CircleX
+              className="order-card__cancelled-icon"
+              size={19}
+              aria-hidden="true"
+            />
           )}
           {order.status === "out-for-delivery" && (
-            <Truck className="order-card__delivery-icon" size={19} aria-hidden="true" />
+            <Truck
+              className="order-card__delivery-icon"
+              size={19}
+              aria-hidden="true"
+            />
           )}
           {status}
         </h3>
         <time dateTime={order.date}>{date}</time>
-        <p>Pedido #{number} · {quantity} {quantity === 1 ? "libro" : "libros"}</p>
+        <p>
+          Pedido #{number} · {quantity} {quantity === 1 ? "libro" : "libros"}
+        </p>
         <strong>{formatPrice.format(order.total)}</strong>
       </div>
 
@@ -90,7 +103,9 @@ export default function OrderItem({ order }) {
           </Button>
         }
       >
-        <p className="order-detail__meta">{date} · {status}</p>
+        <p className="order-detail__meta">
+          {date} · {status}
+        </p>
         <ul className="order-detail__items" aria-label="Libros del pedido">
           {order.items.map((item) => (
             <li key={`${item.bookId}-${item.format ?? "default"}`}>
@@ -116,8 +131,10 @@ export default function OrderItem({ order }) {
           <h3>Dirección de envío</h3>
           {delivery ? (
             <p>
-              {delivery.name}<br />
-              {delivery.address}<br />
+              {delivery.name}
+              <br />
+              {delivery.address}
+              <br />
               {delivery.postalCode} {delivery.city}
             </p>
           ) : (

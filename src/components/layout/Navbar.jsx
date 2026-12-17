@@ -2,7 +2,7 @@ import { useState } from "react";
 import { Link, NavLink } from "react-router-dom";
 import { BookOpen, LogOut, ShoppingCart, User } from "lucide-react";
 import CartDrawer from "../cart/CartDrawer.jsx";
-import { Badge, Button, SearchBar } from "../common/index.js";
+import { Badge } from "../common/index.js";
 import { useAuth } from "../../hooks/useAuth.js";
 import { useCart } from "../../hooks/useCart.js";
 
@@ -29,17 +29,6 @@ export default function Navbar() {
             </span>
             <span className="site-brand__name">Relatos de Papel</span>
           </Link>
-
-          <div className="site-search" role="search" aria-label="Buscar libros">
-            <SearchBar
-              id="header-search-input"
-              className="site-search__field"
-              placeholder="Buscar libros por título..."
-            />
-            <Button type="button" variant="primary">
-              Buscar
-            </Button>
-          </div>
 
           <div className="site-actions">
             {isAuthenticated ? (
@@ -99,16 +88,6 @@ export default function Navbar() {
             <NavLink to="/books" className={getNavLinkClass}>
               Catálogo
             </NavLink>
-            {isAuthenticated && (
-              <NavLink
-                to="/profile"
-                className={({ isActive }) =>
-                  `${getNavLinkClass({ isActive })} site-nav-link--end`
-                }
-              >
-                Mi perfil
-              </NavLink>
-            )}
           </div>
         </nav>
       </header>
