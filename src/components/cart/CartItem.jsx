@@ -1,4 +1,5 @@
 import { BookOpen, Trash2 } from "lucide-react";
+import { Link } from "react-router-dom";
 import { Button } from "../common/index.js";
 
 const currency = new Intl.NumberFormat("es-ES", {
@@ -17,6 +18,7 @@ export default function CartItem({
   quantity,
   updateQuantity,
   removeFromCart,
+  onNavigate,
 }) {
   const formatLabel = FORMAT_LABELS[format] ?? null;
 
@@ -26,7 +28,11 @@ export default function CartItem({
         <BookOpen size={19} strokeWidth={1.5} />
       </div>
       <div className="cart-item__info">
-        <h3>{book.title}</h3>
+        <h3>
+          <Link to={`/books/${book.id}`} onClick={onNavigate}>
+            {book.title}
+          </Link>
+        </h3>
         <p>
           {book.author}
           {formatLabel ? ` · ${formatLabel}` : ""}

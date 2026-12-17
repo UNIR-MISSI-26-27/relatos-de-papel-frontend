@@ -903,6 +903,16 @@
   font: 700 var(--text-title-md) / var(--lh-title-md) var(--font-headline);
 }
 
+.cart-item__info h3 a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.cart-item__info h3 a:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 .cart-item__info p {
   margin: var(--space-1) 0 0;
   color: var(--color-on-surface-variant);

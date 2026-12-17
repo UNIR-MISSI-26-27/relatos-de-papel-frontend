@@ -79,6 +79,7 @@ export default function CartDrawer({ open, onClose }) {
                 quantity={quantity}
                 updateQuantity={updateQuantity}
                 removeFromCart={removeFromCart}
+                onNavigate={onClose}
               />
               ))}
             </ul>
