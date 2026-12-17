@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" width="600" height="900">
+  <defs>
+    <linearGradient id="twilight" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2c2452"/>
+      <stop offset="48%" stop-color="#6b5293"/>
+      <stop offset="82%" stop-color="#e5989b"/>
+      <stop offset="100%" stop-color="#f7c59f"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="900" fill="url(#twilight)"/>
+  <!-- Stars -->
+  <g fill="#fff7e6" opacity="0.85">
+    <circle cx="95" cy="110" r="2.5"/>
+    <circle cx="170" cy="75" r="2"/>
+    <circle cx="265" cy="135" r="3"/>
+    <circle cx="420" cy="90" r="2.5"/>
+    <circle cx="510" cy="145" r="2"/>
+    <circle cx="470" cy="235" r="2.5"/>
+    <circle cx="130" cy="230" r="2"/>
+    <circle cx="340" cy="65" r="2"/>
+  </g>
+  <!-- Crescent moon -->
+  <path d="M472 128 A44 44 0 1 1 426 172 A34 34 0 1 0 472 128 Z" fill="#fff1c1"/>
+  <!-- Floating umbrellas -->
+  <g transform="translate(185 260) rotate(-14)">
+    <path d="M-78 0 A78 62 0 0 1 78 0 Q52 -16 26 0 Q0 -16 -26 0 Q-52 -16 -78 0 Z" fill="#ff6b6b"/>
+    <path d="M0 -62 L0 68 Q0 82 14 82 Q24 82 24 72" fill="none" stroke="#fff7e6" stroke-width="3.5" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(390 345) rotate(12)">
+    <path d="M-92 0 A92 72 0 0 1 92 0 Q61 -18 30 0 Q0 -18 -30 0 Q-61 -18 -92 0 Z" fill="#4ecdc4"/>
+    <path d="M0 -72 L0 80 Q0 96 -16 96 Q-28 96 -28 84" fill="none" stroke="#fff7e6" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(225 460) rotate(-8)">
+    <path d="M-66 0 A66 52 0 0 1 66 0 Q44 -14 22 0 Q0 -14 -22 0 Q-44 -14 -66 0 Z" fill="#ffd166"/>
+    <path d="M0 -52 L0 58 Q0 70 12 70 Q20 70 20 62" fill="none" stroke="#fff7e6" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(455 510) rotate(18)">
+    <path d="M-54 0 A54 42 0 0 1 54 0 Q36 -11 18 0 Q0 -11 -18 0 Q-36 -11 -54 0 Z" fill="#f78c6b"/>
+    <path d="M0 -42 L0 48 Q0 58 -10 58" fill="none" stroke="#fff7e6" stroke-width="2.8" stroke-linecap="round"/>
+  </g>
+  <!-- Soft skyline silhouette -->
+  <path d="M0 745 L45 745 L45 685 L95 660 L145 685 L145 730 L195 730 L195 645 L255 645 L255 715 L310 715 L310 668 L355 635 L400 668 L400 725 L465 725 L465 655 L535 655 L535 710 L600 710 L600 900 L0 900 Z" fill="#231942"/>
+  <!-- Warm lit windows -->
+  <g fill="#ffe599" opacity="0.9">
+    <rect x="68" y="705" width="12" height="18" rx="2"/>
+    <rect x="94" y="705" width="12" height="18" rx="2"/>
+    <rect x="212" y="670" width="12" height="18" rx="2"/>
+    <rect x="234" y="670" width="12" height="18" rx="2"/>
+    <rect x="212" y="706" width="12" height="18" rx="2"/>
+    <rect x="345" y="685" width="14" height="22" rx="2"/>
+    <rect x="485" y="680" width="14" height="20" rx="2"/>
+    <rect x="508" y="680" width="14" height="20" rx="2"/>
+  </g>
+  <rect x="26" y="26" width="548" height="848" fill="none" stroke="#fff7e6" stroke-width="2" opacity="0.35"/>
+</svg>

@@ -1,3 +1,4 @@
+import { useState } from "react";
 import { BookOpen, Trash2 } from "lucide-react";
 import { Link } from "react-router-dom";
 import { Button } from "../common/index.js";
@@ -20,12 +21,22 @@ export default function CartItem({
   removeFromCart,
   onNavigate,
 }) {
+  const [imageUnavailable, setImageUnavailable] = useState(!book.cover);
   const formatLabel = FORMAT_LABELS[format] ?? null;
 
   return (
     <li className="cart-item">
-      <div className="cart-item__cover" aria-hidden="true">
-        <BookOpen size={19} strokeWidth={1.5} />
+      <div className="cart-item__cover">
+        {imageUnavailable ? (
+          <BookOpen size={19} strokeWidth={1.5} aria-hidden="true" />
+        ) : (
+          <img
+            src={book.cover}
+            alt={`Portada de ${book.title}`}
+            loading="lazy"
+            onError={() => setImageUnavailable(true)}
+          />
+        )}
       </div>
       <div className="cart-item__info">
         <h3>

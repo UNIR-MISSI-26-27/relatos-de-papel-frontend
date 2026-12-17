@@ -1,5 +1,5 @@
 // Catálogo sintético de Relatos de Papel (150 libros).
-// Portadas PNG: rutas de ejemplo; imágenes no incluidas.
+// Portadas originales (2:3) almacenadas en public/images/books/.
 // ISBN ficticios con dígito de control válido.
 
 export const books = [
@@ -10,11 +10,11 @@ export const books = [
     description:
       "En una isla remota, una historia de novela contemporánea sigue a sus protagonistas ante un secreto guardado durante generaciones. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 10.57,
-    cover: "/images/books/book-001.png",
+    cover: "/images/books/novela-01.jpg",
     category: "Novela contemporánea",
     ISBN: "978-84-0007-919-2",
     format: ["physical", "digital"],
-    rating: 3.0,
+    rating: 3,
     stock: 65,
     num_reviews: 1325,
     release_date: "2008-06-12",
@@ -26,7 +26,7 @@ export const books = [
     description:
       "En una ciudad bajo tierra, una historia de fantasía sigue a sus protagonistas ante una búsqueda de identidad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 26.87,
-    cover: "/images/books/book-002.png",
+    cover: "/images/books/fantasia-01.jpg",
     category: "Fantasía",
     ISBN: "978-84-0015-838-5",
     format: ["physical"],
@@ -42,7 +42,7 @@ export const books = [
     description:
       "En un reino dividido, una historia de ciencia ficción sigue a sus protagonistas ante un desafío contra el tiempo. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 21.62,
-    cover: "/images/books/book-003.png",
+    cover: "/images/books/scifi-01.jpg",
     category: "Ciencia ficción",
     ISBN: "978-84-0023-757-8",
     format: ["digital"],
@@ -57,8 +57,8 @@ export const books = [
     author: "Irene Campos",
     description:
       "En una universidad, una historia de misterio sigue a sus protagonistas ante una alianza improbable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
-    price: 20.0,
-    cover: "/images/books/book-004.png",
+    price: 20,
+    cover: "/images/books/misterio-01.jpg",
     category: "Misterio",
     ISBN: "978-84-0031-676-1",
     format: ["physical", "digital"],
@@ -74,11 +74,11 @@ export const books = [
     description:
       "En una metrópolis futurista, una historia de romance sigue a sus protagonistas ante una desaparición inexplicable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 17.65,
-    cover: "/images/books/book-005.png",
+    cover: "/images/books/romance-01.jpg",
     category: "Romance",
     ISBN: "978-84-0039-595-7",
     format: ["physical"],
-    rating: 1.0,
+    rating: 1,
     stock: 10,
     num_reviews: 226,
     release_date: "2010-02-28",
@@ -90,7 +90,7 @@ export const books = [
     description:
       "En un barrio antiguo, una historia de terror sigue a sus protagonistas ante un reencuentro inesperado. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 14.27,
-    cover: "/images/books/book-006.png",
+    cover: "/images/books/terror-01.jpg",
     category: "Terror",
     ISBN: "978-84-0047-514-7",
     format: ["digital"],
@@ -106,7 +106,7 @@ export const books = [
     description:
       "En un archivo familiar, una historia de histórica sigue a sus protagonistas ante una carta que nunca debió llegar. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 25.87,
-    cover: "/images/books/book-007.png",
+    cover: "/images/books/historica-01.jpg",
     category: "Histórica",
     ISBN: "978-84-0055-433-0",
     format: ["physical", "digital"],
@@ -122,7 +122,7 @@ export const books = [
     description:
       "En una estación de tren, una historia de aventura sigue a sus protagonistas ante una decisión que pone a prueba su lealtad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 16.69,
-    cover: "/images/books/book-008.png",
+    cover: "/images/books/aventura-01.svg",
     category: "Aventura",
     ISBN: "978-84-0063-352-3",
     format: ["physical"],
@@ -138,7 +138,7 @@ export const books = [
     description:
       "En un valle entre montañas, una historia de juvenil sigue a sus protagonistas ante un descubrimiento que desafía lo conocido. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 29.94,
-    cover: "/images/books/book-009.png",
+    cover: "/images/books/juvenil-01.svg",
     category: "Juvenil",
     ISBN: "978-84-0071-271-6",
     format: ["digital"],
@@ -154,7 +154,7 @@ export const books = [
     description:
       "En una biblioteca abandonada, una historia de ensayo sigue a sus protagonistas ante un hallazgo que cambia su destino. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 23.86,
-    cover: "/images/books/book-010.png",
+    cover: "/images/books/ensayo-01.svg",
     category: "Ensayo",
     ISBN: "978-84-0079-190-2",
     format: ["physical", "digital"],
@@ -170,7 +170,7 @@ export const books = [
     description:
       "En una expedición científica, una historia de biografía sigue a sus protagonistas ante un secreto guardado durante generaciones. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 14.28,
-    cover: "/images/books/book-011.png",
+    cover: "/images/books/biografia-01.svg",
     category: "Biografía",
     ISBN: "978-84-0087-109-3",
     format: ["physical"],
@@ -186,7 +186,7 @@ export const books = [
     description:
       "En un pueblo costero, una historia de poesía sigue a sus protagonistas ante una búsqueda de identidad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 14.75,
-    cover: "/images/books/book-012.png",
+    cover: "/images/books/poesia-01.svg",
     category: "Poesía",
     ISBN: "978-84-0095-028-6",
     format: ["digital"],
@@ -202,7 +202,7 @@ export const books = [
     description:
       "En una isla remota, una historia de novela contemporánea sigue a sus protagonistas ante un desafío contra el tiempo. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 15.95,
-    cover: "/images/books/book-013.png",
+    cover: "/images/books/novela-02.jpg",
     category: "Novela contemporánea",
     ISBN: "978-84-0102-947-9",
     format: ["physical", "digital"],
@@ -218,7 +218,7 @@ export const books = [
     description:
       "En una ciudad bajo tierra, una historia de fantasía sigue a sus protagonistas ante una alianza improbable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 20.15,
-    cover: "/images/books/book-014.png",
+    cover: "/images/books/fantasia-02.jpg",
     category: "Fantasía",
     ISBN: "978-84-0110-866-2",
     format: ["physical"],
@@ -234,7 +234,7 @@ export const books = [
     description:
       "En un reino dividido, una historia de ciencia ficción sigue a sus protagonistas ante una desaparición inexplicable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 25.61,
-    cover: "/images/books/book-015.png",
+    cover: "/images/books/scifi-02.jpg",
     category: "Ciencia ficción",
     ISBN: "978-84-0118-785-8",
     format: ["digital"],
@@ -250,7 +250,7 @@ export const books = [
     description:
       "En una universidad, una historia de misterio sigue a sus protagonistas ante un reencuentro inesperado. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 16.71,
-    cover: "/images/books/book-016.png",
+    cover: "/images/books/misterio-02.jpg",
     category: "Misterio",
     ISBN: "978-84-0126-704-8",
     format: ["physical", "digital"],
@@ -266,7 +266,7 @@ export const books = [
     description:
       "En una metrópolis futurista, una historia de romance sigue a sus protagonistas ante una carta que nunca debió llegar. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 28.33,
-    cover: "/images/books/book-017.png",
+    cover: "/images/books/romance-02.jpg",
     category: "Romance",
     ISBN: "978-84-0134-623-1",
     format: ["physical"],
@@ -282,7 +282,7 @@ export const books = [
     description:
       "En un barrio antiguo, una historia de terror sigue a sus protagonistas ante una decisión que pone a prueba su lealtad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 20.61,
-    cover: "/images/books/book-018.png",
+    cover: "/images/books/misterio-02.jpg",
     category: "Terror",
     ISBN: "978-84-0142-542-4",
     format: ["digital"],
@@ -298,7 +298,7 @@ export const books = [
     description:
       "En un archivo familiar, una historia de histórica sigue a sus protagonistas ante un descubrimiento que desafía lo conocido. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 29.13,
-    cover: "/images/books/book-019.png",
+    cover: "/images/books/historica-02.jpg",
     category: "Histórica",
     ISBN: "978-84-0150-461-7",
     format: ["physical", "digital"],
@@ -314,7 +314,7 @@ export const books = [
     description:
       "En una estación de tren, una historia de aventura sigue a sus protagonistas ante un hallazgo que cambia su destino. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 23.73,
-    cover: "/images/books/book-020.png",
+    cover: "/images/books/historica-01.jpg",
     category: "Aventura",
     ISBN: "978-84-0158-380-3",
     format: ["physical"],
@@ -330,7 +330,7 @@ export const books = [
     description:
       "En un valle entre montañas, una historia de juvenil sigue a sus protagonistas ante un secreto guardado durante generaciones. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 27.4,
-    cover: "/images/books/book-021.png",
+    cover: "/images/books/fantasia-01.jpg",
     category: "Juvenil",
     ISBN: "978-84-0166-299-7",
     format: ["digital"],
@@ -346,7 +346,7 @@ export const books = [
     description:
       "En una biblioteca abandonada, una historia de ensayo sigue a sus protagonistas ante una búsqueda de identidad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 21.74,
-    cover: "/images/books/book-022.png",
+    cover: "/images/books/biografia-01.svg",
     category: "Ensayo",
     ISBN: "978-84-0174-218-7",
     format: ["physical", "digital"],
@@ -362,7 +362,7 @@ export const books = [
     description:
       "En una expedición científica, una historia de biografía sigue a sus protagonistas ante un desafío contra el tiempo. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 13.47,
-    cover: "/images/books/book-023.png",
+    cover: "/images/books/historica-02.jpg",
     category: "Biografía",
     ISBN: "978-84-0182-137-0",
     format: ["physical"],
@@ -378,11 +378,11 @@ export const books = [
     description:
       "En un pueblo costero, una historia de poesía sigue a sus protagonistas ante una alianza improbable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 25.55,
-    cover: "/images/books/book-024.png",
+    cover: "/images/books/romance-01.jpg",
     category: "Poesía",
     ISBN: "978-84-0190-056-3",
     format: ["digital"],
-    rating: 3.0,
+    rating: 3,
     stock: 0,
     num_reviews: 980,
     release_date: "2013-01-13",
@@ -394,7 +394,7 @@ export const books = [
     description:
       "En una isla remota, una historia de novela contemporánea sigue a sus protagonistas ante una desaparición inexplicable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 25.66,
-    cover: "/images/books/book-025.png",
+    cover: "/images/books/poesia-01.svg",
     category: "Novela contemporánea",
     ISBN: "978-84-0197-975-0",
     format: ["physical", "digital"],
@@ -410,11 +410,11 @@ export const books = [
     description:
       "En una ciudad bajo tierra, una historia de fantasía sigue a sus protagonistas ante un reencuentro inesperado. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 26.25,
-    cover: "/images/books/book-026.png",
+    cover: "/images/books/aventura-01.svg",
     category: "Fantasía",
     ISBN: "978-84-0205-894-2",
     format: ["physical"],
-    rating: 1.0,
+    rating: 1,
     stock: 19,
     num_reviews: 1342,
     release_date: "2001-11-07",
@@ -426,7 +426,7 @@ export const books = [
     description:
       "En un reino dividido, una historia de ciencia ficción sigue a sus protagonistas ante una carta que nunca debió llegar. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 27.35,
-    cover: "/images/books/book-027.png",
+    cover: "/images/books/ensayo-01.svg",
     category: "Ciencia ficción",
     ISBN: "978-84-0213-813-2",
     format: ["digital"],
@@ -442,7 +442,7 @@ export const books = [
     description:
       "En una universidad, una historia de misterio sigue a sus protagonistas ante una decisión que pone a prueba su lealtad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 28.34,
-    cover: "/images/books/book-028.png",
+    cover: "/images/books/terror-01.jpg",
     category: "Misterio",
     ISBN: "978-84-0221-732-5",
     format: ["physical", "digital"],
@@ -458,7 +458,7 @@ export const books = [
     description:
       "En una metrópolis futurista, una historia de romance sigue a sus protagonistas ante un descubrimiento que desafía lo conocido. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 23.19,
-    cover: "/images/books/book-029.png",
+    cover: "/images/books/novela-02.jpg",
     category: "Romance",
     ISBN: "978-84-0229-651-1",
     format: ["physical"],
@@ -474,7 +474,7 @@ export const books = [
     description:
       "En un barrio antiguo, una historia de terror sigue a sus protagonistas ante un hallazgo que cambia su destino. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 20.22,
-    cover: "/images/books/book-030.png",
+    cover: "/images/books/misterio-01.jpg",
     category: "Terror",
     ISBN: "978-84-0237-570-4",
     format: ["digital"],
@@ -490,7 +490,7 @@ export const books = [
     description:
       "En un archivo familiar, una historia de histórica sigue a sus protagonistas ante un secreto guardado durante generaciones. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 14.92,
-    cover: "/images/books/book-031.png",
+    cover: "/images/books/biografia-01.svg",
     category: "Histórica",
     ISBN: "978-84-0245-489-8",
     format: ["physical", "digital"],
@@ -506,7 +506,7 @@ export const books = [
     description:
       "En una estación de tren, una historia de aventura sigue a sus protagonistas ante una búsqueda de identidad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 23.12,
-    cover: "/images/books/book-032.png",
+    cover: "/images/books/fantasia-02.jpg",
     category: "Aventura",
     ISBN: "978-84-0253-408-8",
     format: ["physical"],
@@ -522,7 +522,7 @@ export const books = [
     description:
       "En un valle entre montañas, una historia de juvenil sigue a sus protagonistas ante un desafío contra el tiempo. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 17.91,
-    cover: "/images/books/book-033.png",
+    cover: "/images/books/romance-02.jpg",
     category: "Juvenil",
     ISBN: "978-84-0261-327-1",
     format: ["digital"],
@@ -538,7 +538,7 @@ export const books = [
     description:
       "En una biblioteca abandonada, una historia de ensayo sigue a sus protagonistas ante una alianza improbable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 26.48,
-    cover: "/images/books/book-034.png",
+    cover: "/images/books/novela-01.jpg",
     category: "Ensayo",
     ISBN: "978-84-0269-246-7",
     format: ["physical", "digital"],
@@ -554,11 +554,11 @@ export const books = [
     description:
       "En una expedición científica, una historia de biografía sigue a sus protagonistas ante una desaparición inexplicable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 13.81,
-    cover: "/images/books/book-035.png",
+    cover: "/images/books/novela-02.jpg",
     category: "Biografía",
     ISBN: "978-84-0277-165-0",
     format: ["physical"],
-    rating: 3.0,
+    rating: 3,
     stock: 12,
     num_reviews: 398,
     release_date: "2012-08-22",
@@ -570,7 +570,7 @@ export const books = [
     description:
       "En un pueblo costero, una historia de poesía sigue a sus protagonistas ante un reencuentro inesperado. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 24.4,
-    cover: "/images/books/book-036.png",
+    cover: "/images/books/novela-01.jpg",
     category: "Poesía",
     ISBN: "978-84-0285-084-3",
     format: ["digital"],
@@ -586,7 +586,7 @@ export const books = [
     description:
       "En una isla remota, una historia de novela contemporánea sigue a sus protagonistas ante una carta que nunca debió llegar. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 28.11,
-    cover: "/images/books/book-037.png",
+    cover: "/images/books/novela-01.jpg",
     category: "Novela contemporánea",
     ISBN: "978-84-0293-003-3",
     format: ["physical", "digital"],
@@ -602,7 +602,7 @@ export const books = [
     description:
       "En una ciudad bajo tierra, una historia de fantasía sigue a sus protagonistas ante una decisión que pone a prueba su lealtad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 19.97,
-    cover: "/images/books/book-038.png",
+    cover: "/images/books/fantasia-01.jpg",
     category: "Fantasía",
     ISBN: "978-84-0300-922-6",
     format: ["physical"],
@@ -618,7 +618,7 @@ export const books = [
     description:
       "En un reino dividido, una historia de ciencia ficción sigue a sus protagonistas ante un descubrimiento que desafía lo conocido. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 13.4,
-    cover: "/images/books/book-039.png",
+    cover: "/images/books/scifi-01.jpg",
     category: "Ciencia ficción",
     ISBN: "978-84-0308-841-2",
     format: ["digital"],
@@ -634,7 +634,7 @@ export const books = [
     description:
       "En una universidad, una historia de misterio sigue a sus protagonistas ante un hallazgo que cambia su destino. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 28.99,
-    cover: "/images/books/book-040.png",
+    cover: "/images/books/misterio-01.jpg",
     category: "Misterio",
     ISBN: "978-84-0316-760-5",
     format: ["physical", "digital"],
@@ -650,7 +650,7 @@ export const books = [
     description:
       "En una metrópolis futurista, una historia de romance sigue a sus protagonistas ante un secreto guardado durante generaciones. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 11.35,
-    cover: "/images/books/book-041.png",
+    cover: "/images/books/romance-01.jpg",
     category: "Romance",
     ISBN: "978-84-0324-679-9",
     format: ["physical"],
@@ -666,7 +666,7 @@ export const books = [
     description:
       "En un barrio antiguo, una historia de terror sigue a sus protagonistas ante una búsqueda de identidad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 24.88,
-    cover: "/images/books/book-042.png",
+    cover: "/images/books/terror-01.jpg",
     category: "Terror",
     ISBN: "978-84-0332-598-2",
     format: ["digital"],
@@ -682,7 +682,7 @@ export const books = [
     description:
       "En un archivo familiar, una historia de histórica sigue a sus protagonistas ante un desafío contra el tiempo. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 23.12,
-    cover: "/images/books/book-043.png",
+    cover: "/images/books/historica-01.jpg",
     category: "Histórica",
     ISBN: "978-84-0340-517-2",
     format: ["physical", "digital"],
@@ -698,7 +698,7 @@ export const books = [
     description:
       "En una estación de tren, una historia de aventura sigue a sus protagonistas ante una alianza improbable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 18.36,
-    cover: "/images/books/book-044.png",
+    cover: "/images/books/aventura-01.svg",
     category: "Aventura",
     ISBN: "978-84-0348-436-8",
     format: ["physical"],
@@ -714,7 +714,7 @@ export const books = [
     description:
       "En un valle entre montañas, una historia de juvenil sigue a sus protagonistas ante una desaparición inexplicable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 14.34,
-    cover: "/images/books/book-045.png",
+    cover: "/images/books/juvenil-01.svg",
     category: "Juvenil",
     ISBN: "978-84-0356-355-1",
     format: ["digital"],
@@ -730,7 +730,7 @@ export const books = [
     description:
       "En una biblioteca abandonada, una historia de ensayo sigue a sus protagonistas ante un reencuentro inesperado. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 28.52,
-    cover: "/images/books/book-046.png",
+    cover: "/images/books/ensayo-01.svg",
     category: "Ensayo",
     ISBN: "978-84-0364-274-4",
     format: ["physical", "digital"],
@@ -746,7 +746,7 @@ export const books = [
     description:
       "En una expedición científica, una historia de biografía sigue a sus protagonistas ante una carta que nunca debió llegar. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 19.12,
-    cover: "/images/books/book-047.png",
+    cover: "/images/books/biografia-01.svg",
     category: "Biografía",
     ISBN: "978-84-0372-193-7",
     format: ["physical"],
@@ -762,7 +762,7 @@ export const books = [
     description:
       "En un pueblo costero, una historia de poesía sigue a sus protagonistas ante una decisión que pone a prueba su lealtad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 25.7,
-    cover: "/images/books/book-048.png",
+    cover: "/images/books/poesia-01.svg",
     category: "Poesía",
     ISBN: "978-84-0380-112-7",
     format: ["digital"],
@@ -778,7 +778,7 @@ export const books = [
     description:
       "En una isla remota, una historia de novela contemporánea sigue a sus protagonistas ante un descubrimiento que desafía lo conocido. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 16.52,
-    cover: "/images/books/book-049.png",
+    cover: "/images/books/novela-02.jpg",
     category: "Novela contemporánea",
     ISBN: "978-84-0388-031-3",
     format: ["physical", "digital"],
@@ -794,7 +794,7 @@ export const books = [
     description:
       "En una ciudad bajo tierra, una historia de fantasía sigue a sus protagonistas ante un hallazgo que cambia su destino. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 15.72,
-    cover: "/images/books/book-050.png",
+    cover: "/images/books/fantasia-02.jpg",
     category: "Fantasía",
     ISBN: "978-84-0395-950-7",
     format: ["physical"],
@@ -810,7 +810,7 @@ export const books = [
     description:
       "En un reino dividido, una historia de ciencia ficción sigue a sus protagonistas ante un secreto guardado durante generaciones. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 19.18,
-    cover: "/images/books/book-051.png",
+    cover: "/images/books/scifi-02.jpg",
     category: "Ciencia ficción",
     ISBN: "978-84-0403-869-0",
     format: ["digital"],
@@ -826,7 +826,7 @@ export const books = [
     description:
       "En una universidad, una historia de misterio sigue a sus protagonistas ante una búsqueda de identidad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 17.85,
-    cover: "/images/books/book-052.png",
+    cover: "/images/books/misterio-02.jpg",
     category: "Misterio",
     ISBN: "978-84-0411-788-3",
     format: ["physical", "digital"],
@@ -842,7 +842,7 @@ export const books = [
     description:
       "En una metrópolis futurista, una historia de romance sigue a sus protagonistas ante un desafío contra el tiempo. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 20.53,
-    cover: "/images/books/book-053.png",
+    cover: "/images/books/romance-02.jpg",
     category: "Romance",
     ISBN: "978-84-0419-707-6",
     format: ["physical"],
@@ -858,7 +858,7 @@ export const books = [
     description:
       "En un barrio antiguo, una historia de terror sigue a sus protagonistas ante una alianza improbable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 19.38,
-    cover: "/images/books/book-054.png",
+    cover: "/images/books/misterio-02.jpg",
     category: "Terror",
     ISBN: "978-84-0427-626-9",
     format: ["digital"],
@@ -874,7 +874,7 @@ export const books = [
     description:
       "En un archivo familiar, una historia de histórica sigue a sus protagonistas ante una desaparición inexplicable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 18.04,
-    cover: "/images/books/book-055.png",
+    cover: "/images/books/historica-02.jpg",
     category: "Histórica",
     ISBN: "978-84-0435-545-2",
     format: ["physical", "digital"],
@@ -890,7 +890,7 @@ export const books = [
     description:
       "En una estación de tren, una historia de aventura sigue a sus protagonistas ante un reencuentro inesperado. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 16.73,
-    cover: "/images/books/book-056.png",
+    cover: "/images/books/historica-01.jpg",
     category: "Aventura",
     ISBN: "978-84-0443-464-5",
     format: ["physical"],
@@ -906,7 +906,7 @@ export const books = [
     description:
       "En un valle entre montañas, una historia de juvenil sigue a sus protagonistas ante una carta que nunca debió llegar. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 22.21,
-    cover: "/images/books/book-057.png",
+    cover: "/images/books/fantasia-01.jpg",
     category: "Juvenil",
     ISBN: "978-84-0451-383-8",
     format: ["digital"],
@@ -922,11 +922,11 @@ export const books = [
     description:
       "En una biblioteca abandonada, una historia de ensayo sigue a sus protagonistas ante una decisión que pone a prueba su lealtad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 17.89,
-    cover: "/images/books/book-058.png",
+    cover: "/images/books/biografia-01.svg",
     category: "Ensayo",
     ISBN: "978-84-0459-302-1",
     format: ["physical", "digital"],
-    rating: 4.0,
+    rating: 4,
     stock: 24,
     num_reviews: 990,
     release_date: "2017-03-23",
@@ -938,7 +938,7 @@ export const books = [
     description:
       "En una expedición científica, una historia de biografía sigue a sus protagonistas ante un descubrimiento que desafía lo conocido. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 23.59,
-    cover: "/images/books/book-059.png",
+    cover: "/images/books/historica-02.jpg",
     category: "Biografía",
     ISBN: "978-84-0467-221-4",
     format: ["physical"],
@@ -954,7 +954,7 @@ export const books = [
     description:
       "En un pueblo costero, una historia de poesía sigue a sus protagonistas ante un hallazgo que cambia su destino. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 19.61,
-    cover: "/images/books/book-060.png",
+    cover: "/images/books/romance-01.jpg",
     category: "Poesía",
     ISBN: "978-84-0475-140-7",
     format: ["digital"],
@@ -970,7 +970,7 @@ export const books = [
     description:
       "En una isla remota, una historia de novela contemporánea sigue a sus protagonistas ante un secreto guardado durante generaciones. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 27.63,
-    cover: "/images/books/book-061.png",
+    cover: "/images/books/poesia-01.svg",
     category: "Novela contemporánea",
     ISBN: "978-84-0483-059-1",
     format: ["physical", "digital"],
@@ -986,7 +986,7 @@ export const books = [
     description:
       "En una ciudad bajo tierra, una historia de fantasía sigue a sus protagonistas ante una búsqueda de identidad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 16.53,
-    cover: "/images/books/book-062.png",
+    cover: "/images/books/aventura-01.svg",
     category: "Fantasía",
     ISBN: "978-84-0490-978-5",
     format: ["physical"],
@@ -1002,7 +1002,7 @@ export const books = [
     description:
       "En un reino dividido, una historia de ciencia ficción sigue a sus protagonistas ante un desafío contra el tiempo. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 16.38,
-    cover: "/images/books/book-063.png",
+    cover: "/images/books/ensayo-01.svg",
     category: "Ciencia ficción",
     ISBN: "978-84-0498-897-1",
     format: ["digital"],
@@ -1018,11 +1018,11 @@ export const books = [
     description:
       "En una universidad, una historia de misterio sigue a sus protagonistas ante una alianza improbable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 13.75,
-    cover: "/images/books/book-064.png",
+    cover: "/images/books/terror-01.jpg",
     category: "Misterio",
     ISBN: "978-84-0506-816-0",
     format: ["physical", "digital"],
-    rating: 3.0,
+    rating: 3,
     stock: 53,
     num_reviews: 589,
     release_date: "2007-09-05",
@@ -1034,7 +1034,7 @@ export const books = [
     description:
       "En una metrópolis futurista, una historia de romance sigue a sus protagonistas ante una desaparición inexplicable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 18.24,
-    cover: "/images/books/book-065.png",
+    cover: "/images/books/novela-02.jpg",
     category: "Romance",
     ISBN: "978-84-0514-735-3",
     format: ["physical"],
@@ -1050,7 +1050,7 @@ export const books = [
     description:
       "En un barrio antiguo, una historia de terror sigue a sus protagonistas ante un reencuentro inesperado. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 10.59,
-    cover: "/images/books/book-066.png",
+    cover: "/images/books/misterio-01.jpg",
     category: "Terror",
     ISBN: "978-84-0522-654-6",
     format: ["digital"],
@@ -1066,7 +1066,7 @@ export const books = [
     description:
       "En un archivo familiar, una historia de histórica sigue a sus protagonistas ante una carta que nunca debió llegar. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 25.91,
-    cover: "/images/books/book-067.png",
+    cover: "/images/books/biografia-01.svg",
     category: "Histórica",
     ISBN: "978-84-0530-573-9",
     format: ["physical", "digital"],
@@ -1082,7 +1082,7 @@ export const books = [
     description:
       "En una estación de tren, una historia de aventura sigue a sus protagonistas ante una decisión que pone a prueba su lealtad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 28.93,
-    cover: "/images/books/book-068.png",
+    cover: "/images/books/fantasia-02.jpg",
     category: "Aventura",
     ISBN: "978-84-0538-492-5",
     format: ["physical"],
@@ -1098,7 +1098,7 @@ export const books = [
     description:
       "En un valle entre montañas, una historia de juvenil sigue a sus protagonistas ante un descubrimiento que desafía lo conocido. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 16.93,
-    cover: "/images/books/book-069.png",
+    cover: "/images/books/romance-02.jpg",
     category: "Juvenil",
     ISBN: "978-84-0546-411-5",
     format: ["digital"],
@@ -1114,7 +1114,7 @@ export const books = [
     description:
       "En una biblioteca abandonada, una historia de ensayo sigue a sus protagonistas ante un hallazgo que cambia su destino. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 11.96,
-    cover: "/images/books/book-070.png",
+    cover: "/images/books/novela-01.jpg",
     category: "Ensayo",
     ISBN: "978-84-0554-330-8",
     format: ["physical", "digital"],
@@ -1130,7 +1130,7 @@ export const books = [
     description:
       "En una expedición científica, una historia de biografía sigue a sus protagonistas ante un secreto guardado durante generaciones. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 20.31,
-    cover: "/images/books/book-071.png",
+    cover: "/images/books/novela-02.jpg",
     category: "Biografía",
     ISBN: "978-84-0562-249-2",
     format: ["physical"],
@@ -1146,7 +1146,7 @@ export const books = [
     description:
       "En un pueblo costero, una historia de poesía sigue a sus protagonistas ante una búsqueda de identidad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 10.36,
-    cover: "/images/books/book-072.png",
+    cover: "/images/books/novela-01.jpg",
     category: "Poesía",
     ISBN: "978-84-0570-168-5",
     format: ["digital"],
@@ -1162,7 +1162,7 @@ export const books = [
     description:
       "En una isla remota, una historia de novela contemporánea sigue a sus protagonistas ante un desafío contra el tiempo. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 24.48,
-    cover: "/images/books/book-073.png",
+    cover: "/images/books/novela-01.jpg",
     category: "Novela contemporánea",
     ISBN: "978-84-0578-087-1",
     format: ["physical", "digital"],
@@ -1178,7 +1178,7 @@ export const books = [
     description:
       "En una ciudad bajo tierra, una historia de fantasía sigue a sus protagonistas ante una alianza improbable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 20.33,
-    cover: "/images/books/book-074.png",
+    cover: "/images/books/fantasia-01.jpg",
     category: "Fantasía",
     ISBN: "978-84-0586-006-1",
     format: ["physical"],
@@ -1194,7 +1194,7 @@ export const books = [
     description:
       "En un reino dividido, una historia de ciencia ficción sigue a sus protagonistas ante una desaparición inexplicable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 25.14,
-    cover: "/images/books/book-075.png",
+    cover: "/images/books/scifi-01.jpg",
     category: "Ciencia ficción",
     ISBN: "978-84-0593-925-5",
     format: ["digital"],
@@ -1210,7 +1210,7 @@ export const books = [
     description:
       "En una universidad, una historia de misterio sigue a sus protagonistas ante un reencuentro inesperado. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 11.72,
-    cover: "/images/books/book-076.png",
+    cover: "/images/books/misterio-01.jpg",
     category: "Misterio",
     ISBN: "978-84-0601-844-7",
     format: ["physical", "digital"],
@@ -1226,7 +1226,7 @@ export const books = [
     description:
       "En una metrópolis futurista, una historia de romance sigue a sus protagonistas ante una carta que nunca debió llegar. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 22.16,
-    cover: "/images/books/book-077.png",
+    cover: "/images/books/romance-01.jpg",
     category: "Romance",
     ISBN: "978-84-0609-763-3",
     format: ["physical"],
@@ -1242,7 +1242,7 @@ export const books = [
     description:
       "En un barrio antiguo, una historia de terror sigue a sus protagonistas ante una decisión que pone a prueba su lealtad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 20.89,
-    cover: "/images/books/book-078.png",
+    cover: "/images/books/terror-01.jpg",
     category: "Terror",
     ISBN: "978-84-0617-682-6",
     format: ["digital"],
@@ -1258,11 +1258,11 @@ export const books = [
     description:
       "En un archivo familiar, una historia de histórica sigue a sus protagonistas ante un descubrimiento que desafía lo conocido. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 11.5,
-    cover: "/images/books/book-079.png",
+    cover: "/images/books/historica-01.jpg",
     category: "Histórica",
     ISBN: "978-84-0625-601-6",
     format: ["physical", "digital"],
-    rating: 2.0,
+    rating: 2,
     stock: 1,
     num_reviews: 843,
     release_date: "2008-12-02",
@@ -1274,7 +1274,7 @@ export const books = [
     description:
       "En una estación de tren, una historia de aventura sigue a sus protagonistas ante un hallazgo que cambia su destino. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 27.01,
-    cover: "/images/books/book-080.png",
+    cover: "/images/books/aventura-01.svg",
     category: "Aventura",
     ISBN: "978-84-0633-520-9",
     format: ["physical"],
@@ -1290,7 +1290,7 @@ export const books = [
     description:
       "En un valle entre montañas, una historia de juvenil sigue a sus protagonistas ante un secreto guardado durante generaciones. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 29.19,
-    cover: "/images/books/book-081.png",
+    cover: "/images/books/juvenil-01.svg",
     category: "Juvenil",
     ISBN: "978-84-0641-439-3",
     format: ["digital"],
@@ -1306,7 +1306,7 @@ export const books = [
     description:
       "En una biblioteca abandonada, una historia de ensayo sigue a sus protagonistas ante una búsqueda de identidad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 8.46,
-    cover: "/images/books/book-082.png",
+    cover: "/images/books/ensayo-01.svg",
     category: "Ensayo",
     ISBN: "978-84-0649-358-9",
     format: ["physical", "digital"],
@@ -1322,7 +1322,7 @@ export const books = [
     description:
       "En una expedición científica, una historia de biografía sigue a sus protagonistas ante un desafío contra el tiempo. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 29.69,
-    cover: "/images/books/book-083.png",
+    cover: "/images/books/biografia-01.svg",
     category: "Biografía",
     ISBN: "978-84-0657-277-2",
     format: ["physical"],
@@ -1338,7 +1338,7 @@ export const books = [
     description:
       "En un pueblo costero, una historia de poesía sigue a sus protagonistas ante una alianza improbable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 21.31,
-    cover: "/images/books/book-084.png",
+    cover: "/images/books/poesia-01.svg",
     category: "Poesía",
     ISBN: "978-84-0665-196-5",
     format: ["digital"],
@@ -1354,7 +1354,7 @@ export const books = [
     description:
       "En una isla remota, una historia de novela contemporánea sigue a sus protagonistas ante una desaparición inexplicable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 8.79,
-    cover: "/images/books/book-085.png",
+    cover: "/images/books/novela-02.jpg",
     category: "Novela contemporánea",
     ISBN: "978-84-0673-115-5",
     format: ["physical", "digital"],
@@ -1370,7 +1370,7 @@ export const books = [
     description:
       "En una ciudad bajo tierra, una historia de fantasía sigue a sus protagonistas ante un reencuentro inesperado. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 21.02,
-    cover: "/images/books/book-086.png",
+    cover: "/images/books/fantasia-02.jpg",
     category: "Fantasía",
     ISBN: "978-84-0681-034-8",
     format: ["physical"],
@@ -1386,7 +1386,7 @@ export const books = [
     description:
       "En un reino dividido, una historia de ciencia ficción sigue a sus protagonistas ante una carta que nunca debió llegar. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 26.9,
-    cover: "/images/books/book-087.png",
+    cover: "/images/books/scifi-02.jpg",
     category: "Ciencia ficción",
     ISBN: "978-84-0688-953-5",
     format: ["digital"],
@@ -1402,7 +1402,7 @@ export const books = [
     description:
       "En una universidad, una historia de misterio sigue a sus protagonistas ante una decisión que pone a prueba su lealtad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 16.51,
-    cover: "/images/books/book-088.png",
+    cover: "/images/books/misterio-02.jpg",
     category: "Misterio",
     ISBN: "978-84-0696-872-8",
     format: ["physical", "digital"],
@@ -1418,7 +1418,7 @@ export const books = [
     description:
       "En una metrópolis futurista, una historia de romance sigue a sus protagonistas ante un descubrimiento que desafía lo conocido. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 24.13,
-    cover: "/images/books/book-089.png",
+    cover: "/images/books/romance-02.jpg",
     category: "Romance",
     ISBN: "978-84-0704-791-0",
     format: ["physical"],
@@ -1434,7 +1434,7 @@ export const books = [
     description:
       "En un barrio antiguo, una historia de terror sigue a sus protagonistas ante un hallazgo que cambia su destino. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 23.25,
-    cover: "/images/books/book-090.png",
+    cover: "/images/books/misterio-02.jpg",
     category: "Terror",
     ISBN: "978-84-0712-710-0",
     format: ["digital"],
@@ -1450,7 +1450,7 @@ export const books = [
     description:
       "En un archivo familiar, una historia de histórica sigue a sus protagonistas ante un secreto guardado durante generaciones. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 14.48,
-    cover: "/images/books/book-091.png",
+    cover: "/images/books/historica-02.jpg",
     category: "Histórica",
     ISBN: "978-84-0720-629-4",
     format: ["physical", "digital"],
@@ -1466,7 +1466,7 @@ export const books = [
     description:
       "En una estación de tren, una historia de aventura sigue a sus protagonistas ante una búsqueda de identidad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 19.88,
-    cover: "/images/books/book-092.png",
+    cover: "/images/books/historica-01.jpg",
     category: "Aventura",
     ISBN: "978-84-0728-548-0",
     format: ["physical"],
@@ -1482,7 +1482,7 @@ export const books = [
     description:
       "En un valle entre montañas, una historia de juvenil sigue a sus protagonistas ante un desafío contra el tiempo. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 23.83,
-    cover: "/images/books/book-093.png",
+    cover: "/images/books/fantasia-01.jpg",
     category: "Juvenil",
     ISBN: "978-84-0736-467-3",
     format: ["digital"],
@@ -1498,7 +1498,7 @@ export const books = [
     description:
       "En una biblioteca abandonada, una historia de ensayo sigue a sus protagonistas ante una alianza improbable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 10.65,
-    cover: "/images/books/book-094.png",
+    cover: "/images/books/biografia-01.svg",
     category: "Ensayo",
     ISBN: "978-84-0744-386-6",
     format: ["physical", "digital"],
@@ -1514,7 +1514,7 @@ export const books = [
     description:
       "En una expedición científica, una historia de biografía sigue a sus protagonistas ante una desaparición inexplicable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 21.08,
-    cover: "/images/books/book-095.png",
+    cover: "/images/books/historica-02.jpg",
     category: "Biografía",
     ISBN: "978-84-0752-305-6",
     format: ["physical"],
@@ -1530,7 +1530,7 @@ export const books = [
     description:
       "En un pueblo costero, una historia de poesía sigue a sus protagonistas ante un reencuentro inesperado. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 17.29,
-    cover: "/images/books/book-096.png",
+    cover: "/images/books/romance-01.jpg",
     category: "Poesía",
     ISBN: "978-84-0760-224-9",
     format: ["digital"],
@@ -1546,11 +1546,11 @@ export const books = [
     description:
       "En una isla remota, una historia de novela contemporánea sigue a sus protagonistas ante una carta que nunca debió llegar. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 16.4,
-    cover: "/images/books/book-097.png",
+    cover: "/images/books/poesia-01.svg",
     category: "Novela contemporánea",
     ISBN: "978-84-0768-143-5",
     format: ["physical", "digital"],
-    rating: 2.0,
+    rating: 2,
     stock: 53,
     num_reviews: 1356,
     release_date: "2004-06-04",
@@ -1562,7 +1562,7 @@ export const books = [
     description:
       "En una ciudad bajo tierra, una historia de fantasía sigue a sus protagonistas ante una decisión que pone a prueba su lealtad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 12.78,
-    cover: "/images/books/book-098.png",
+    cover: "/images/books/aventura-01.svg",
     category: "Fantasía",
     ISBN: "978-84-0776-062-8",
     format: ["physical"],
@@ -1578,7 +1578,7 @@ export const books = [
     description:
       "En un reino dividido, una historia de ciencia ficción sigue a sus protagonistas ante un descubrimiento que desafía lo conocido. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 22.5,
-    cover: "/images/books/book-099.png",
+    cover: "/images/books/ensayo-01.svg",
     category: "Ciencia ficción",
     ISBN: "978-84-0783-981-2",
     format: ["digital"],
@@ -1594,7 +1594,7 @@ export const books = [
     description:
       "En una universidad, una historia de misterio sigue a sus protagonistas ante un hallazgo que cambia su destino. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 20.16,
-    cover: "/images/books/book-100.png",
+    cover: "/images/books/terror-01.jpg",
     category: "Misterio",
     ISBN: "978-84-0791-900-2",
     format: ["physical", "digital"],
@@ -1610,7 +1610,7 @@ export const books = [
     description:
       "En una metrópolis futurista, una historia de romance sigue a sus protagonistas ante un secreto guardado durante generaciones. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 8.46,
-    cover: "/images/books/book-101.png",
+    cover: "/images/books/novela-02.jpg",
     category: "Romance",
     ISBN: "978-84-0799-819-9",
     format: ["physical"],
@@ -1626,7 +1626,7 @@ export const books = [
     description:
       "En un barrio antiguo, una historia de terror sigue a sus protagonistas ante una búsqueda de identidad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 13.75,
-    cover: "/images/books/book-102.png",
+    cover: "/images/books/misterio-01.jpg",
     category: "Terror",
     ISBN: "978-84-0807-738-1",
     format: ["digital"],
@@ -1642,7 +1642,7 @@ export const books = [
     description:
       "En un archivo familiar, una historia de histórica sigue a sus protagonistas ante un desafío contra el tiempo. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 21.01,
-    cover: "/images/books/book-103.png",
+    cover: "/images/books/biografia-01.svg",
     category: "Histórica",
     ISBN: "978-84-0815-657-4",
     format: ["physical", "digital"],
@@ -1658,7 +1658,7 @@ export const books = [
     description:
       "En una estación de tren, una historia de aventura sigue a sus protagonistas ante una alianza improbable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 22.25,
-    cover: "/images/books/book-104.png",
+    cover: "/images/books/fantasia-02.jpg",
     category: "Aventura",
     ISBN: "978-84-0823-576-7",
     format: ["physical"],
@@ -1674,7 +1674,7 @@ export const books = [
     description:
       "En un valle entre montañas, una historia de juvenil sigue a sus protagonistas ante una desaparición inexplicable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 15.45,
-    cover: "/images/books/book-105.png",
+    cover: "/images/books/romance-02.jpg",
     category: "Juvenil",
     ISBN: "978-84-0831-495-0",
     format: ["digital"],
@@ -1690,7 +1690,7 @@ export const books = [
     description:
       "En una biblioteca abandonada, una historia de ensayo sigue a sus protagonistas ante un reencuentro inesperado. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 9.19,
-    cover: "/images/books/book-106.png",
+    cover: "/images/books/novela-01.jpg",
     category: "Ensayo",
     ISBN: "978-84-0839-414-3",
     format: ["physical", "digital"],
@@ -1706,7 +1706,7 @@ export const books = [
     description:
       "En una expedición científica, una historia de biografía sigue a sus protagonistas ante una carta que nunca debió llegar. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 18.3,
-    cover: "/images/books/book-107.png",
+    cover: "/images/books/novela-02.jpg",
     category: "Biografía",
     ISBN: "978-84-0847-333-6",
     format: ["physical"],
@@ -1722,7 +1722,7 @@ export const books = [
     description:
       "En un pueblo costero, una historia de poesía sigue a sus protagonistas ante una decisión que pone a prueba su lealtad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 28.35,
-    cover: "/images/books/book-108.png",
+    cover: "/images/books/novela-01.jpg",
     category: "Poesía",
     ISBN: "978-84-0855-252-9",
     format: ["digital"],
@@ -1738,7 +1738,7 @@ export const books = [
     description:
       "En una isla remota, una historia de novela contemporánea sigue a sus protagonistas ante un descubrimiento que desafía lo conocido. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 23.51,
-    cover: "/images/books/book-109.png",
+    cover: "/images/books/novela-01.jpg",
     category: "Novela contemporánea",
     ISBN: "978-84-0863-171-2",
     format: ["physical", "digital"],
@@ -1754,7 +1754,7 @@ export const books = [
     description:
       "En una ciudad bajo tierra, una historia de fantasía sigue a sus protagonistas ante un hallazgo que cambia su destino. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 26.19,
-    cover: "/images/books/book-110.png",
+    cover: "/images/books/fantasia-01.jpg",
     category: "Fantasía",
     ISBN: "978-84-0871-090-5",
     format: ["physical"],
@@ -1770,7 +1770,7 @@ export const books = [
     description:
       "En un reino dividido, una historia de ciencia ficción sigue a sus protagonistas ante un secreto guardado durante generaciones. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 15.85,
-    cover: "/images/books/book-111.png",
+    cover: "/images/books/scifi-01.jpg",
     category: "Ciencia ficción",
     ISBN: "978-84-0879-009-9",
     format: ["digital"],
@@ -1786,7 +1786,7 @@ export const books = [
     description:
       "En una universidad, una historia de misterio sigue a sus protagonistas ante una búsqueda de identidad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 25.8,
-    cover: "/images/books/book-112.png",
+    cover: "/images/books/misterio-01.jpg",
     category: "Misterio",
     ISBN: "978-84-0886-928-3",
     format: ["physical", "digital"],
@@ -1802,7 +1802,7 @@ export const books = [
     description:
       "En una metrópolis futurista, una historia de romance sigue a sus protagonistas ante un desafío contra el tiempo. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 12.08,
-    cover: "/images/books/book-113.png",
+    cover: "/images/books/romance-01.jpg",
     category: "Romance",
     ISBN: "978-84-0894-847-6",
     format: ["physical"],
@@ -1818,7 +1818,7 @@ export const books = [
     description:
       "En un barrio antiguo, una historia de terror sigue a sus protagonistas ante una alianza improbable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 27.61,
-    cover: "/images/books/book-114.png",
+    cover: "/images/books/terror-01.jpg",
     category: "Terror",
     ISBN: "978-84-0902-766-8",
     format: ["digital"],
@@ -1834,7 +1834,7 @@ export const books = [
     description:
       "En un archivo familiar, una historia de histórica sigue a sus protagonistas ante una desaparición inexplicable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 23.4,
-    cover: "/images/books/book-115.png",
+    cover: "/images/books/historica-01.jpg",
     category: "Histórica",
     ISBN: "978-84-0910-685-1",
     format: ["physical", "digital"],
@@ -1850,7 +1850,7 @@ export const books = [
     description:
       "En una estación de tren, una historia de aventura sigue a sus protagonistas ante un reencuentro inesperado. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 9.8,
-    cover: "/images/books/book-116.png",
+    cover: "/images/books/aventura-01.svg",
     category: "Aventura",
     ISBN: "978-84-0918-604-4",
     format: ["physical"],
@@ -1866,7 +1866,7 @@ export const books = [
     description:
       "En un valle entre montañas, una historia de juvenil sigue a sus protagonistas ante una carta que nunca debió llegar. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 23.67,
-    cover: "/images/books/book-117.png",
+    cover: "/images/books/juvenil-01.svg",
     category: "Juvenil",
     ISBN: "978-84-0926-523-7",
     format: ["digital"],
@@ -1882,7 +1882,7 @@ export const books = [
     description:
       "En una biblioteca abandonada, una historia de ensayo sigue a sus protagonistas ante una decisión que pone a prueba su lealtad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 19.69,
-    cover: "/images/books/book-118.png",
+    cover: "/images/books/ensayo-01.svg",
     category: "Ensayo",
     ISBN: "978-84-0934-442-0",
     format: ["physical", "digital"],
@@ -1898,7 +1898,7 @@ export const books = [
     description:
       "En una expedición científica, una historia de biografía sigue a sus protagonistas ante un descubrimiento que desafía lo conocido. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 20.55,
-    cover: "/images/books/book-119.png",
+    cover: "/images/books/biografia-01.svg",
     category: "Biografía",
     ISBN: "978-84-0942-361-3",
     format: ["physical"],
@@ -1914,7 +1914,7 @@ export const books = [
     description:
       "En un pueblo costero, una historia de poesía sigue a sus protagonistas ante un hallazgo que cambia su destino. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 29.14,
-    cover: "/images/books/book-120.png",
+    cover: "/images/books/poesia-01.svg",
     category: "Poesía",
     ISBN: "978-84-0950-280-6",
     format: ["digital"],
@@ -1930,7 +1930,7 @@ export const books = [
     description:
       "En una isla remota, una historia de novela contemporánea sigue a sus protagonistas ante un secreto guardado durante generaciones. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 22.51,
-    cover: "/images/books/book-121.png",
+    cover: "/images/books/novela-02.jpg",
     category: "Novela contemporánea",
     ISBN: "978-84-0958-199-3",
     format: ["physical", "digital"],
@@ -1946,7 +1946,7 @@ export const books = [
     description:
       "En una ciudad bajo tierra, una historia de fantasía sigue a sus protagonistas ante una búsqueda de identidad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 11.07,
-    cover: "/images/books/book-122.png",
+    cover: "/images/books/fantasia-02.jpg",
     category: "Fantasía",
     ISBN: "978-84-0966-118-3",
     format: ["physical"],
@@ -1962,7 +1962,7 @@ export const books = [
     description:
       "En un reino dividido, una historia de ciencia ficción sigue a sus protagonistas ante un desafío contra el tiempo. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 14.78,
-    cover: "/images/books/book-123.png",
+    cover: "/images/books/scifi-02.jpg",
     category: "Ciencia ficción",
     ISBN: "978-84-0974-037-6",
     format: ["digital"],
@@ -1978,7 +1978,7 @@ export const books = [
     description:
       "En una universidad, una historia de misterio sigue a sus protagonistas ante una alianza improbable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 25.27,
-    cover: "/images/books/book-124.png",
+    cover: "/images/books/misterio-02.jpg",
     category: "Misterio",
     ISBN: "978-84-0981-956-0",
     format: ["physical", "digital"],
@@ -1994,7 +1994,7 @@ export const books = [
     description:
       "En una metrópolis futurista, una historia de romance sigue a sus protagonistas ante una desaparición inexplicable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 19.86,
-    cover: "/images/books/book-125.png",
+    cover: "/images/books/romance-02.jpg",
     category: "Romance",
     ISBN: "978-84-0989-875-6",
     format: ["physical"],
@@ -2010,7 +2010,7 @@ export const books = [
     description:
       "En un barrio antiguo, una historia de terror sigue a sus protagonistas ante un reencuentro inesperado. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 29.42,
-    cover: "/images/books/book-126.png",
+    cover: "/images/books/misterio-02.jpg",
     category: "Terror",
     ISBN: "978-84-0997-794-9",
     format: ["digital"],
@@ -2026,7 +2026,7 @@ export const books = [
     description:
       "En un archivo familiar, una historia de histórica sigue a sus protagonistas ante una carta que nunca debió llegar. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 22.2,
-    cover: "/images/books/book-127.png",
+    cover: "/images/books/historica-02.jpg",
     category: "Histórica",
     ISBN: "978-84-1005-713-5",
     format: ["physical", "digital"],
@@ -2042,7 +2042,7 @@ export const books = [
     description:
       "En una estación de tren, una historia de aventura sigue a sus protagonistas ante una decisión que pone a prueba su lealtad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 11.71,
-    cover: "/images/books/book-128.png",
+    cover: "/images/books/historica-01.jpg",
     category: "Aventura",
     ISBN: "978-84-1013-632-8",
     format: ["physical"],
@@ -2058,7 +2058,7 @@ export const books = [
     description:
       "En un valle entre montañas, una historia de juvenil sigue a sus protagonistas ante un descubrimiento que desafía lo conocido. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 19.81,
-    cover: "/images/books/book-129.png",
+    cover: "/images/books/fantasia-01.jpg",
     category: "Juvenil",
     ISBN: "978-84-1021-551-1",
     format: ["digital"],
@@ -2074,7 +2074,7 @@ export const books = [
     description:
       "En una biblioteca abandonada, una historia de ensayo sigue a sus protagonistas ante un hallazgo que cambia su destino. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 19.28,
-    cover: "/images/books/book-130.png",
+    cover: "/images/books/biografia-01.svg",
     category: "Ensayo",
     ISBN: "978-84-1029-470-7",
     format: ["physical", "digital"],
@@ -2090,7 +2090,7 @@ export const books = [
     description:
       "En una expedición científica, una historia de biografía sigue a sus protagonistas ante un secreto guardado durante generaciones. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 26.47,
-    cover: "/images/books/book-131.png",
+    cover: "/images/books/historica-02.jpg",
     category: "Biografía",
     ISBN: "978-84-1037-389-1",
     format: ["physical"],
@@ -2106,7 +2106,7 @@ export const books = [
     description:
       "En un pueblo costero, una historia de poesía sigue a sus protagonistas ante una búsqueda de identidad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 19.66,
-    cover: "/images/books/book-132.png",
+    cover: "/images/books/romance-01.jpg",
     category: "Poesía",
     ISBN: "978-84-1045-308-1",
     format: ["digital"],
@@ -2122,7 +2122,7 @@ export const books = [
     description:
       "En una isla remota, una historia de novela contemporánea sigue a sus protagonistas ante un desafío contra el tiempo. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 10.73,
-    cover: "/images/books/book-133.png",
+    cover: "/images/books/poesia-01.svg",
     category: "Novela contemporánea",
     ISBN: "978-84-1053-227-4",
     format: ["physical", "digital"],
@@ -2138,7 +2138,7 @@ export const books = [
     description:
       "En una ciudad bajo tierra, una historia de fantasía sigue a sus protagonistas ante una alianza improbable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 27.18,
-    cover: "/images/books/book-134.png",
+    cover: "/images/books/aventura-01.svg",
     category: "Fantasía",
     ISBN: "978-84-1061-146-7",
     format: ["physical"],
@@ -2154,7 +2154,7 @@ export const books = [
     description:
       "En un reino dividido, una historia de ciencia ficción sigue a sus protagonistas ante una desaparición inexplicable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 21.52,
-    cover: "/images/books/book-135.png",
+    cover: "/images/books/ensayo-01.svg",
     category: "Ciencia ficción",
     ISBN: "978-84-1069-065-3",
     format: ["digital"],
@@ -2170,11 +2170,11 @@ export const books = [
     description:
       "En una universidad, una historia de misterio sigue a sus protagonistas ante un reencuentro inesperado. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 18.39,
-    cover: "/images/books/book-136.png",
+    cover: "/images/books/terror-01.jpg",
     category: "Misterio",
     ISBN: "978-84-1076-984-7",
     format: ["physical", "digital"],
-    rating: 3.0,
+    rating: 3,
     stock: 71,
     num_reviews: 1062,
     release_date: "2017-09-13",
@@ -2186,7 +2186,7 @@ export const books = [
     description:
       "En una metrópolis futurista, una historia de romance sigue a sus protagonistas ante una carta que nunca debió llegar. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 13.38,
-    cover: "/images/books/book-137.png",
+    cover: "/images/books/novela-02.jpg",
     category: "Romance",
     ISBN: "978-84-1084-903-7",
     format: ["physical"],
@@ -2202,7 +2202,7 @@ export const books = [
     description:
       "En un barrio antiguo, una historia de terror sigue a sus protagonistas ante una decisión que pone a prueba su lealtad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 15.54,
-    cover: "/images/books/book-138.png",
+    cover: "/images/books/misterio-01.jpg",
     category: "Terror",
     ISBN: "978-84-1092-822-0",
     format: ["digital"],
@@ -2218,7 +2218,7 @@ export const books = [
     description:
       "En un archivo familiar, una historia de histórica sigue a sus protagonistas ante un descubrimiento que desafía lo conocido. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 25.74,
-    cover: "/images/books/book-139.png",
+    cover: "/images/books/biografia-01.svg",
     category: "Histórica",
     ISBN: "978-84-1100-741-2",
     format: ["physical", "digital"],
@@ -2234,7 +2234,7 @@ export const books = [
     description:
       "En una estación de tren, una historia de aventura sigue a sus protagonistas ante un hallazgo que cambia su destino. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 12.92,
-    cover: "/images/books/book-140.png",
+    cover: "/images/books/fantasia-02.jpg",
     category: "Aventura",
     ISBN: "978-84-1108-660-8",
     format: ["physical"],
@@ -2250,7 +2250,7 @@ export const books = [
     description:
       "En un valle entre montañas, una historia de juvenil sigue a sus protagonistas ante un secreto guardado durante generaciones. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 15.25,
-    cover: "/images/books/book-141.png",
+    cover: "/images/books/romance-02.jpg",
     category: "Juvenil",
     ISBN: "978-84-1116-579-2",
     format: ["digital"],
@@ -2266,7 +2266,7 @@ export const books = [
     description:
       "En una biblioteca abandonada, una historia de ensayo sigue a sus protagonistas ante una búsqueda de identidad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 26.81,
-    cover: "/images/books/book-142.png",
+    cover: "/images/books/novela-01.jpg",
     category: "Ensayo",
     ISBN: "978-84-1124-498-5",
     format: ["physical", "digital"],
@@ -2282,7 +2282,7 @@ export const books = [
     description:
       "En una expedición científica, una historia de biografía sigue a sus protagonistas ante un desafío contra el tiempo. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 25.69,
-    cover: "/images/books/book-143.png",
+    cover: "/images/books/novela-02.jpg",
     category: "Biografía",
     ISBN: "978-84-1132-417-5",
     format: ["physical"],
@@ -2298,7 +2298,7 @@ export const books = [
     description:
       "En un pueblo costero, una historia de poesía sigue a sus protagonistas ante una alianza improbable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 16.96,
-    cover: "/images/books/book-144.png",
+    cover: "/images/books/novela-01.jpg",
     category: "Poesía",
     ISBN: "978-84-1140-336-8",
     format: ["digital"],
@@ -2314,7 +2314,7 @@ export const books = [
     description:
       "En una isla remota, una historia de novela contemporánea sigue a sus protagonistas ante una desaparición inexplicable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 12.63,
-    cover: "/images/books/book-145.png",
+    cover: "/images/books/novela-01.jpg",
     category: "Novela contemporánea",
     ISBN: "978-84-1148-255-4",
     format: ["physical", "digital"],
@@ -2330,7 +2330,7 @@ export const books = [
     description:
       "En una ciudad bajo tierra, una historia de fantasía sigue a sus protagonistas ante un reencuentro inesperado. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 24.14,
-    cover: "/images/books/book-146.png",
+    cover: "/images/books/fantasia-01.jpg",
     category: "Fantasía",
     ISBN: "978-84-1156-174-7",
     format: ["physical"],
@@ -2346,7 +2346,7 @@ export const books = [
     description:
       "En un reino dividido, una historia de ciencia ficción sigue a sus protagonistas ante una carta que nunca debió llegar. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 14.99,
-    cover: "/images/books/book-147.png",
+    cover: "/images/books/scifi-01.jpg",
     category: "Ciencia ficción",
     ISBN: "978-84-1164-093-0",
     format: ["digital"],
@@ -2362,7 +2362,7 @@ export const books = [
     description:
       "En una universidad, una historia de misterio sigue a sus protagonistas ante una decisión que pone a prueba su lealtad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 13.75,
-    cover: "/images/books/book-148.png",
+    cover: "/images/books/misterio-01.jpg",
     category: "Misterio",
     ISBN: "978-84-1172-012-0",
     format: ["physical", "digital"],
@@ -2378,7 +2378,7 @@ export const books = [
     description:
       "En una metrópolis futurista, una historia de romance sigue a sus protagonistas ante un descubrimiento que desafía lo conocido. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 15.25,
-    cover: "/images/books/book-149.png",
+    cover: "/images/books/romance-01.jpg",
     category: "Romance",
     ISBN: "978-84-1179-931-7",
     format: ["physical"],
@@ -2394,7 +2394,7 @@ export const books = [
     description:
       "En un barrio antiguo, una historia de terror sigue a sus protagonistas ante un hallazgo que cambia su destino. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 14.41,
-    cover: "/images/books/book-150.png",
+    cover: "/images/books/terror-01.jpg",
     category: "Terror",
     ISBN: "978-84-1187-850-0",
     format: ["digital"],
@@ -2404,5 +2404,3 @@ export const books = [
     release_date: "2011-07-27",
   },
 ];
-
-export default books;

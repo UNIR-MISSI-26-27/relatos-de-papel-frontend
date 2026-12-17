@@ -1,6 +1,29 @@
 import { useState } from "react";
 import { BookOpen, CircleCheck, CircleX, Eye, Truck } from "lucide-react";
 import { Button, Modal } from "../common/index.js";
+import { books } from "../../data/books.js";
+
+const coversByBookId = new Map(books.map((book) => [book.id, book.cover]));
+
+function OrderBookThumb({ bookId, title }) {
+  const cover = coversByBookId.get(bookId);
+  const [imageUnavailable, setImageUnavailable] = useState(!cover);
+
+  return (
+    <span className="order-card__book-icon">
+      {imageUnavailable ? (
+        <BookOpen size={18} aria-hidden="true" />
+      ) : (
+        <img
+          src={cover}
+          alt={`Portada de ${title}`}
+          loading="lazy"
+          onError={() => setImageUnavailable(true)}
+        />
+      )}
+    </span>
+  );
+}
 
 const formatDate = new Intl.DateTimeFormat("es-ES", {
   dateStyle: "medium",
@@ -74,9 +97,7 @@ export default function OrderItem({ order }) {
       <ul className="order-card__books" aria-label="Libros del pedido">
         {order.items.map((item) => (
           <li key={`${item.bookId}-${item.format ?? "default"}`}>
-            <span className="order-card__book-icon" aria-hidden="true">
-              <BookOpen size={18} />
-            </span>
+            <OrderBookThumb bookId={item.bookId} title={item.title} />
             <span>{formatOrderItemLabel(item)}</span>
           </li>
         ))}
