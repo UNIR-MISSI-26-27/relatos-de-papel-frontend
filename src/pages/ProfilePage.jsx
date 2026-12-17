@@ -2,7 +2,6 @@ import { useEffect, useState } from "react";
 import { useAuth } from "../hooks/useAuth.js";
 import { orderService } from "../services/orderService.js";
 import OrderItem from "../components/profile/OrderItem.jsx";
-import "../styles/profile.css";
 
 export default function ProfilePage() {
   const { user } = useAuth();

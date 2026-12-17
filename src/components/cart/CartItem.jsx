@@ -6,12 +6,20 @@ const currency = new Intl.NumberFormat("es-ES", {
   currency: "EUR",
 });
 
+const FORMAT_LABELS = {
+  physical: "Libro físico",
+  digital: "Libro digital",
+};
+
 export default function CartItem({
   book,
+  format,
   quantity,
   updateQuantity,
   removeFromCart,
 }) {
+  const formatLabel = FORMAT_LABELS[format] ?? null;
+
   return (
     <li className="cart-item">
       <div className="cart-item__cover" aria-hidden="true">
@@ -19,7 +27,10 @@ export default function CartItem({
       </div>
       <div className="cart-item__info">
         <h3>{book.title}</h3>
-        <p>{book.author}</p>
+        <p>
+          {book.author}
+          {formatLabel ? ` · ${formatLabel}` : ""}
+        </p>
       </div>
       <strong className="cart-item__total">
         {currency.format(book.price * quantity)}
@@ -29,7 +40,7 @@ export default function CartItem({
           size="sm"
           variant="ghost"
           aria-label={`Reducir cantidad de ${book.title}`}
-          onClick={() => updateQuantity(book.id, quantity - 1)}
+          onClick={() => updateQuantity(book.id, quantity - 1, format)}
         >
           −
         </Button>
@@ -38,7 +49,7 @@ export default function CartItem({
           size="sm"
           variant="ghost"
           aria-label={`Aumentar cantidad de ${book.title}`}
-          onClick={() => updateQuantity(book.id, quantity + 1)}
+          onClick={() => updateQuantity(book.id, quantity + 1, format)}
         >
           +
         </Button>
@@ -49,7 +60,7 @@ export default function CartItem({
         variant="ghost"
         aria-label={`Quitar ${book.title} del carrito`}
         title="Quitar"
-        onClick={() => removeFromCart(book.id)}
+        onClick={() => removeFromCart(book.id, format)}
       >
         <Trash2 size={16} aria-hidden="true" />
       </Button>

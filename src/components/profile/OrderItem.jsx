@@ -12,6 +12,18 @@ const formatPrice = new Intl.NumberFormat("es-ES", {
   currency: "EUR",
 });
 
+const FORMAT_LABELS = {
+  physical: "Físico",
+  digital: "Digital",
+};
+
+function formatOrderItemLabel(item) {
+  const formatLabel = FORMAT_LABELS[item.format];
+  return formatLabel
+    ? `${item.title} (${formatLabel}) × ${item.quantity}`
+    : `${item.title} × ${item.quantity}`;
+}
+
 export default function OrderItem({ order }) {
   const [detailOpen, setDetailOpen] = useState(false);
   const number = order.id.replace(/^order-/, "");
@@ -48,11 +60,11 @@ export default function OrderItem({ order }) {
 
       <ul className="order-card__books" aria-label="Libros del pedido">
         {order.items.map((item) => (
-          <li key={item.bookId}>
+          <li key={`${item.bookId}-${item.format ?? "default"}`}>
             <span className="order-card__book-icon" aria-hidden="true">
               <BookOpen size={18} />
             </span>
-            <span>{item.title} × {item.quantity}</span>
+            <span>{formatOrderItemLabel(item)}</span>
           </li>
         ))}
       </ul>
@@ -81,8 +93,8 @@ export default function OrderItem({ order }) {
         <p className="order-detail__meta">{date} · {status}</p>
         <ul className="order-detail__items" aria-label="Libros del pedido">
           {order.items.map((item) => (
-            <li key={item.bookId}>
-              <span>{item.title} × {item.quantity}</span>
+            <li key={`${item.bookId}-${item.format ?? "default"}`}>
+              <span>{formatOrderItemLabel(item)}</span>
               <strong>{formatPrice.format(item.price * item.quantity)}</strong>
             </li>
           ))}

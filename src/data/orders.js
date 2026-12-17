@@ -13,13 +13,14 @@ export const orders = [
     date: "2026-12-01",
     items: [
       {
-        bookId: "book-001",
-        title: "La casa de los días",
-        price: 18.5,
+        bookId: 8,
+        title: "Nadie recuerda a Valeria",
+        price: 16.69,
         quantity: 1,
+        format: "physical",
       },
     ],
-    total: 18.5,
+    total: 16.69,
     status: "completed",
   },
   {

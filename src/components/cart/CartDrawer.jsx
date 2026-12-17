@@ -24,7 +24,7 @@ export default function CartDrawer({ open, onClose }) {
     books
       .filter((book) => book.stock > 0 && !existingIds.has(book.id))
       .slice(0, missing)
-      .forEach(addToCart);
+      .forEach((book) => addToCart(book, book.format?.[0]));
   }
   // FIN DEMO_CARRITO
 
@@ -71,10 +71,11 @@ export default function CartDrawer({ open, onClose }) {
         ) : (
           <>
             <ul className="cart-drawer-items">
-              {items.map(({ book, quantity }) => (
+              {items.map(({ book, format, quantity }) => (
               <CartItem
-                key={book.id}
+                key={`${book.id}-${format ?? "default"}`}
                 book={book}
+                format={format}
                 quantity={quantity}
                 updateQuantity={updateQuantity}
                 removeFromCart={removeFromCart}

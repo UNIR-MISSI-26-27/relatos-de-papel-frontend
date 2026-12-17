@@ -130,11 +130,12 @@ export default function CheckoutPage() {
         id: "RP-" + reference,
         userId: user.id,
         date: new Date().toISOString(),
-        items: items.map(({ book, quantity }) => ({
+        items: items.map(({ book, format, quantity }) => ({
           bookId: book.id,
           title: book.title,
           price: book.price,
           quantity,
+          ...(format ? { format } : {}),
         })),
         delivery: Object.fromEntries(
           DELIVERY_FIELDS.map(({ name }) => [name, delivery[name].trim()]),
@@ -144,6 +145,7 @@ export default function CheckoutPage() {
         status: "completed",
       });
 
+      clearCart();
       setPurchaseResult({
         type: "confirmed",
         reference: order.id,
@@ -167,7 +169,6 @@ export default function CheckoutPage() {
   }
 
   function finishPurchase() {
-    clearCart();
     navigate("/books", { replace: true });
   }
 
@@ -182,10 +183,12 @@ export default function CheckoutPage() {
         {title}
       </h1>
       {items.length === 0 ? (
-        <p>
-          Tu carrito est&aacute; vac&iacute;o.{" "}
-          <Link to="/books">Explora el cat&aacute;logo.</Link>
-        </p>
+        purchaseResult?.type !== "confirmed" && (
+          <p>
+            Tu carrito est&aacute; vac&iacute;o.{" "}
+            <Link to="/books">Explora el cat&aacute;logo.</Link>
+          </p>
+        )
       ) : (
         <div
           className={[
@@ -197,10 +200,11 @@ export default function CheckoutPage() {
         >
           {isCart ? (
             <ul className="checkout-items" aria-label="Libros del carrito">
-              {items.map(({ book, quantity }) => (
+              {items.map(({ book, format, quantity }) => (
                 <CartItem
-                  key={book.id}
+                  key={`${book.id}-${format ?? "default"}`}
                   book={book}
+                  format={format}
                   quantity={quantity}
                   updateQuantity={updateQuantity}
                   removeFromCart={removeFromCart}

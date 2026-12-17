@@ -2,6 +2,18 @@ import { useCallback, useMemo, useState } from "react";
 import { CartContext } from "./CartContext.js";
 
 const STORAGE_KEY = "relatos-de-papel.cart";
+
+function resolveFormat(book, format) {
+  if (format === "physical" || format === "digital") return format;
+  return book?.format?.[0] ?? null;
+}
+
+function matchesCartItem(item, bookId, format) {
+  if (item.book.id !== bookId) return false;
+  if (format === undefined) return true;
+  return (item.format ?? null) === (format ?? null);
+}
+
 function readCart() {
   try {
     return JSON.parse(localStorage.getItem(STORAGE_KEY)) ?? [];
@@ -20,33 +32,39 @@ export function CartProvider({ children }) {
     });
   }, []);
   const addToCart = useCallback(
-    (book) =>
+    (book, format) => {
+      const normalizedFormat = resolveFormat(book, format);
       updateItems((current) => {
-        const existing = current.find((item) => item.book.id === book.id);
+        const existing = current.find((item) =>
+          matchesCartItem(item, book.id, normalizedFormat),
+        );
         return existing
           ? current.map((item) =>
-              item.book.id === book.id
+              matchesCartItem(item, book.id, normalizedFormat)
                 ? { ...item, quantity: item.quantity + 1 }
                 : item,
             )
-          : [...current, { book, quantity: 1 }];
-      }),
+          : [...current, { book, format: normalizedFormat, quantity: 1 }];
+      });
+    },
     [updateItems],
   );
   const removeFromCart = useCallback(
-    (bookId) =>
+    (bookId, format) =>
       updateItems((current) =>
-        current.filter((item) => item.book.id !== bookId),
+        current.filter((item) => !matchesCartItem(item, bookId, format)),
       ),
     [updateItems],
   );
   const updateQuantity = useCallback(
-    (bookId, quantity) => {
+    (bookId, quantity, format) => {
       const normalized = Math.floor(Number(quantity));
-      if (normalized <= 0) return removeFromCart(bookId);
+      if (normalized <= 0) return removeFromCart(bookId, format);
       updateItems((current) =>
         current.map((item) =>
-          item.book.id === bookId ? { ...item, quantity: normalized } : item,
+          matchesCartItem(item, bookId, format)
+            ? { ...item, quantity: normalized }
+            : item,
         ),
       );
     },
