@@ -2,9 +2,7 @@ import { useState } from "react";
 import { Link, NavLink } from "react-router-dom";
 import { BookOpen, LogOut, ShoppingCart, User } from "lucide-react";
 import CartDrawer from "../cart/CartDrawer.jsx";
-import Badge from "../common/Badge.jsx";
-import Button from "../common/Button.jsx";
-import SearchBar from "../common/SearchBar.jsx";
+import { Badge, Button, SearchBar } from "../common/index.js";
 import { useAuth } from "../../hooks/useAuth.js";
 import { useCart } from "../../hooks/useCart.js";
 

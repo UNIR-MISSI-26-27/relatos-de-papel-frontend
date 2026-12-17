@@ -844,11 +844,17 @@
   border-bottom: var(--border-width) solid var(--color-outline-variant);
 }
 
-.cart-drawer-header h2,
-.cart-drawer-item h3 {
+.cart-drawer-header h2 {
   margin: 0;
   font-family: var(--font-headline);
 }
+
+/* INICIO DEMO_CARRITO */
+.cart-drawer-demo {
+  align-self: flex-start;
+  margin-top: var(--space-3);
+}
+/* FIN DEMO_CARRITO */
 
 .cart-drawer-empty {
   margin-block: var(--space-8);
@@ -863,32 +869,100 @@
   list-style: none;
 }
 
-.cart-drawer-item {
-  display: flex;
-  justify-content: space-between;
-  gap: var(--space-4);
-  padding-bottom: var(--space-4);
+.cart-item {
+  display: grid;
+  grid-template-areas:
+    "cover info total"
+    "cover quantity remove";
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: start;
+  gap: var(--space-2) var(--space-3);
+  padding-block: 0 var(--space-4);
   border-bottom: var(--border-width) solid var(--color-outline-variant);
 }
 
-.cart-drawer-item-info p {
+.cart-item__cover {
+  grid-area: cover;
+  display: grid;
+  place-items: center;
+  width: 2.5rem;
+  aspect-ratio: 4 / 5;
+  color: var(--color-secondary);
+  background: var(--color-surface-container-low);
+  border-radius: var(--radius-default);
+}
+
+.cart-item__info {
+  grid-area: info;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.cart-item__info h3 {
+  margin: 0;
+  font: 700 var(--text-title-md) / var(--lh-title-md) var(--font-headline);
+}
+
+.cart-item__info h3 a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.cart-item__info h3 a:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.cart-item__info p {
   margin: var(--space-1) 0 0;
   color: var(--color-on-surface-variant);
+  font-size: var(--text-label-md);
+}
+
+.cart-item__total {
+  grid-area: total;
+  justify-self: end;
+  font-size: var(--text-body-md);
   font-variant-numeric: tabular-nums;
+  white-space: nowrap;
 }
 
-.cart-drawer-item-actions {
-  display: grid;
-  justify-items: end;
-  align-content: start;
-  gap: var(--space-2);
-}
-
-.cart-quantity-control {
+.cart-item__quantity {
+  grid-area: quantity;
+  justify-self: start;
   display: flex;
   align-items: center;
-  gap: var(--space-3);
+  border: var(--border-width) solid var(--color-outline-variant);
+  border-radius: var(--radius-default);
+  font-size: var(--text-label-md);
   font-variant-numeric: tabular-nums;
+}
+
+.cart-item__quantity span {
+  min-width: 1.25rem;
+  text-align: center;
+}
+
+.cart-item__quantity .button {
+  min-height: 1.75rem;
+  min-width: 1.75rem;
+  padding: 0;
+}
+
+.cart-item__remove {
+  grid-area: remove;
+  justify-self: end;
+  color: var(--color-on-surface-variant);
+  min-height: 1.75rem;
+  padding: 0 var(--space-1);
+}
+
+@media (max-width: 25rem) {
+  .cart-item {
+    grid-template-areas:
+      "cover info total"
+      "quantity quantity remove";
+  }
 }
 
 .cart-drawer-footer {

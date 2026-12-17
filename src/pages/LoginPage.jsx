@@ -1,9 +1,7 @@
 import { useState } from "react";
 import { Link, Navigate, useLocation, useNavigate } from "react-router-dom";
 import { Eye, EyeOff } from "lucide-react";
-import Alert from "../components/common/Alert.jsx";
-import Button from "../components/common/Button.jsx";
-import Input from "../components/common/Input.jsx";
+import { Alert, Button, Input } from "../components/common/index.js";
 import { useAuth } from "../hooks/useAuth.js";
 import "../styles/auth.css";
 

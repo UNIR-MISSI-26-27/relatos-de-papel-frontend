@@ -8,7 +8,7 @@ La aplicación usa React, JavaScript con JSX, Vite y React Router DOM. Los datos
 - `components/layout`: Navbar, Footer y MainLayout.
 - `components/books`, `components/cart`, `components/orders`: componentes por dominio (directorios disponibles para el desarrollo).
 - `contexts` y `hooks`: estado compartido accesible mediante `useAuth()` y `useCart()`.
-- `pages`: composición de LandingPage, LoginPage, HomePage, BookPage, CheckoutPage, ProfilePage y NotFoundPage.
+- `pages`: composición de LandingPage, LoginPage, CatalogPage, BookPage, CheckoutPage, ProfilePage y NotFoundPage.
 - `routes`: tabla de rutas y protección de páginas privadas.
 - `services`: acceso a datos de autenticación, libros y pedidos.
 - `data`: fixtures pequeños para libros, usuarios y pedidos.
@@ -81,7 +81,7 @@ El carrito se consulta desde el boton de Navbar en el componente compartido `src
 
 `CartDrawer` usa exclusivamente `useCart()` (`CartContext`) para leer `items` y `totalPrice`, y para llamar `updateQuantity`, `removeFromCart` y `clearCart`. El estado y la persistencia siguen siendo responsabilidad de `CartContext`; no anadas un contexto ni almacenamiento alternativo.
 
-Los libros solo se anaden desde `BookPage.jsx`, usando `useCart().addToCart(book)`. `HomePage.jsx` muestra el catalogo y enlaza cada libro a su ficha, sin accion para anadir.
+Los libros solo se anaden desde `BookPage.jsx`, usando `useCart().addToCart(book)`. `CatalogPage.jsx` muestra el catalogo y enlaza cada libro a su ficha, sin accion para anadir.
 
 El boton "Continuar con la compra" del panel navega a `/checkout`. Esta ruta permanece protegida por `ProtectedRoute`: un visitante se redirige a `/login` y, tras iniciar sesion, `LoginPage` recupera `location.state.from.pathname`. El carrito persiste en `localStorage` durante la navegacion y el login. `CheckoutPage` muestra el resumen protegido; el pago y la creacion de pedidos siguen pendientes.
 
@@ -118,7 +118,7 @@ const [query, setQuery] = useState("");
 | ------------ | ------------ | --------- |
 | `/`          | LandingPage  | Público   |
 | `/login`     | LoginPage    | Público   |
-| `/books`     | HomePage     | Público   |
+| `/books`     | CatalogPage     | Público   |
 | `/books/:id` | BookPage     | Público   |
 | `/checkout`  | CheckoutPage | Protegido |
 | `/profile`   | ProfilePage  | Protegido |
@@ -129,7 +129,7 @@ Una ruta protegida redirige al login y guarda el destino en `location.state.from
 ## Trabajo en paralelo y archivos compartidos
 
 1. **Autenticación/layout:** `contexts/AuthContext.jsx`, `services/authService.js`, `pages/LoginPage.jsx`, `components/layout/*`.
-2. **Catálogo:** `data/books.js`, `services/bookService.js`, `components/books/*`, `pages/HomePage.jsx`, `pages/BookPage.jsx`.
+2. **Catálogo:** `data/books.js`, `services/bookService.js`, `components/books/*`, `pages/CatalogPage.jsx`, `pages/BookPage.jsx`.
 3. **Carrito/checkout:** `contexts/CartContext.jsx`, `components/cart/*`, `pages/CheckoutPage.jsx`, `services/orderService.js` al integrar la creación de pedidos.
 4. **Perfil/historial:** `data/orders.js`, `components/orders/*`, `pages/ProfilePage.jsx`, `services/orderService.js` al integrar consultas.
 

@@ -7,6 +7,7 @@ export default function Modal({
   onClose,
   children,
   footer = null,
+  className = "",
 }) {
   const titleId = useId();
 
@@ -39,7 +40,7 @@ export default function Modal({
       }}
     >
       <section
-        className="modal"
+        className={["modal", className].filter(Boolean).join(" ")}
         role="dialog"
         aria-modal="true"
         aria-labelledby={title ? titleId : undefined}
