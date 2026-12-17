@@ -41,7 +41,11 @@ export default function CartItem({
       <strong className="cart-item__total">
         {currency.format(book.price * quantity)}
       </strong>
-      <div className="cart-item__quantity" role="group" aria-label={`Cantidad de ${book.title}`}>
+      <div
+        className="cart-item__quantity"
+        role="group"
+        aria-label={`Cantidad de ${book.title}`}
+      >
         <Button
           size="sm"
           variant="ghost"

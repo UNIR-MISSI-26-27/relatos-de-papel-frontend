@@ -118,7 +118,7 @@ const [query, setQuery] = useState("");
 | ------------ | ------------ | --------- |
 | `/`          | LandingPage  | Público   |
 | `/login`     | LoginPage    | Público   |
-| `/books`     | CatalogPage     | Público   |
+| `/books`     | CatalogPage  | Público   |
 | `/books/:id` | BookPage     | Público   |
 | `/checkout`  | CheckoutPage | Protegido |
 | `/profile`   | ProfilePage  | Protegido |

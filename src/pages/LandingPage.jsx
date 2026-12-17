@@ -111,7 +111,7 @@ export default function LandingPage() {
           aria-label="Resumen del servicio de librería"
         >
           <div className="landing-metric">
-            <span className="landing-metric__value">1.240+</span>
+            <span className="landing-metric__value">150</span>
             <span className="text-body-md text-muted">Títulos en catálogo</span>
           </div>
           <div className="landing-metric">

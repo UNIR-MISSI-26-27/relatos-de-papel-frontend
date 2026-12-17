@@ -72,15 +72,15 @@ export default function CartDrawer({ open, onClose }) {
           <>
             <ul className="cart-drawer-items">
               {items.map(({ book, format, quantity }) => (
-              <CartItem
-                key={`${book.id}-${format ?? "default"}`}
-                book={book}
-                format={format}
-                quantity={quantity}
-                updateQuantity={updateQuantity}
-                removeFromCart={removeFromCart}
-                onNavigate={onClose}
-              />
+                <CartItem
+                  key={`${book.id}-${format ?? "default"}`}
+                  book={book}
+                  format={format}
+                  quantity={quantity}
+                  updateQuantity={updateQuantity}
+                  removeFromCart={removeFromCart}
+                  onNavigate={onClose}
+                />
               ))}
             </ul>
 

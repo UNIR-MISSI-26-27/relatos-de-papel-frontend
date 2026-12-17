@@ -43,8 +43,14 @@ const currency = new Intl.NumberFormat("es-ES", {
 });
 
 export default function CheckoutPage() {
-  const { items, totalItems, totalPrice, updateQuantity, removeFromCart, clearCart } =
-    useCart();
+  const {
+    items,
+    totalItems,
+    totalPrice,
+    updateQuantity,
+    removeFromCart,
+    clearCart,
+  } = useCart();
   const { user } = useAuth();
   const [isSavingOrder, setIsSavingOrder] = useState(false);
   const [orderError, setOrderError] = useState("");
@@ -66,7 +72,11 @@ export default function CheckoutPage() {
   }, [step]);
   const isCart = step === "cart";
   const isDelivery = step === "delivery";
-  const title = isCart ? "Proceso de compra" : isDelivery ? "Datos de entrega" : "Pago";
+  const title = isCart
+    ? "Proceso de compra"
+    : isDelivery
+      ? "Datos de entrega"
+      : "Pago";
   const previousStep = isDelivery ? "cart" : "delivery";
   const navigate = useNavigate();
 
@@ -124,7 +134,9 @@ export default function CheckoutPage() {
       const reference = Array.from(
         crypto.getRandomValues(new Uint8Array(5)),
         (byte) => byte.toString(16).padStart(2, "0"),
-      ).join("").toUpperCase();
+      )
+        .join("")
+        .toUpperCase();
 
       const order = await orderService.create({
         id: "RP-" + reference,
@@ -152,7 +164,9 @@ export default function CheckoutPage() {
         total: order.total,
       });
     } catch {
-      setOrderError("No se pudo guardar el pedido en este navegador. Tu carrito sigue intacto.");
+      setOrderError(
+        "No se pudo guardar el pedido en este navegador. Tu carrito sigue intacto.",
+      );
     } finally {
       setIsSavingOrder(false);
     }
@@ -191,10 +205,7 @@ export default function CheckoutPage() {
         )
       ) : (
         <div
-          className={[
-            "checkout-layout",
-            !isCart && "checkout-layout--steps",
-          ]
+          className={["checkout-layout", !isCart && "checkout-layout--steps"]
             .filter(Boolean)
             .join(" ")}
         >
@@ -243,8 +254,13 @@ export default function CheckoutPage() {
                   <CreditCard size={22} />
                 </span>
                 <div className="checkout-payment-details">
-                  <strong>Tarjeta de prueba <span>•••• 4242</span></strong>
-                  <p>Pago simulado. No se realizará ningún cargo. Usa datos de envío ficticios.</p>
+                  <strong>
+                    Tarjeta de prueba <span>•••• 4242</span>
+                  </strong>
+                  <p>
+                    Pago simulado. No se realizará ningún cargo. Usa datos de
+                    envío ficticios.
+                  </p>
                 </div>
               </div>
               <div className="checkout-payment-block">
@@ -255,7 +271,9 @@ export default function CheckoutPage() {
                   <strong>Envío a</strong>
                   <span>{delivery.name}</span>
                   <span>{delivery.address}</span>
-                  <span>{delivery.postalCode} {delivery.city}</span>
+                  <span>
+                    {delivery.postalCode} {delivery.city}
+                  </span>
                 </div>
               </div>
             </section>
@@ -322,7 +340,9 @@ export default function CheckoutPage() {
               <strong>{currency.format(totalWithDiscount)}</strong>
             </p>
             {isCart ? (
-              <Button onClick={() => setStep("delivery")}>Continuar a entrega</Button>
+              <Button onClick={() => setStep("delivery")}>
+                Continuar a entrega
+              </Button>
             ) : (
               <div className="checkout-step-actions">
                 {isDelivery ? (
@@ -346,9 +366,7 @@ export default function CheckoutPage() {
                 >
                   {isDelivery ? "Volver al carrito" : "Volver a entrega"}
                 </Button>
-                {!isDelivery && orderError && (
-                  <p role="alert">{orderError}</p>
-                )}
+                {!isDelivery && orderError && <p role="alert">{orderError}</p>}
                 {!isDelivery && (
                   <div className="checkout-payment-options">
                     <Button
@@ -398,7 +416,9 @@ export default function CheckoutPage() {
           </div>
           <div>
             <dt>Total</dt>
-            <dd>{purchaseResult ? currency.format(purchaseResult.total) : null}</dd>
+            <dd>
+              {purchaseResult ? currency.format(purchaseResult.total) : null}
+            </dd>
           </div>
         </dl>
         <p className="purchase-confirmation__message">
@@ -407,19 +427,36 @@ export default function CheckoutPage() {
       </Modal>
 
       <Modal
-        open={purchaseResult?.type === "rejected" || purchaseResult?.type === "cancelled"}
-        title={purchaseResult?.type === "rejected" ? "No se ha podido cobrar" : "Compra cancelada"}
+        open={
+          purchaseResult?.type === "rejected" ||
+          purchaseResult?.type === "cancelled"
+        }
+        title={
+          purchaseResult?.type === "rejected"
+            ? "No se ha podido cobrar"
+            : "Compra cancelada"
+        }
         className="checkout-payment-result"
-        onClose={purchaseResult?.type === "rejected" ? dismissPaymentResult : returnToCart}
+        onClose={
+          purchaseResult?.type === "rejected"
+            ? dismissPaymentResult
+            : returnToCart
+        }
         footer={
           purchaseResult?.type === "rejected" ? (
             <>
-              <Button autoFocus onClick={dismissPaymentResult}>Reintentar el pago</Button>
-              <Button variant="secondary" onClick={returnToCart}>Volver al carrito</Button>
+              <Button autoFocus onClick={dismissPaymentResult}>
+                Reintentar el pago
+              </Button>
+              <Button variant="secondary" onClick={returnToCart}>
+                Volver al carrito
+              </Button>
             </>
           ) : (
             <>
-              <Button autoFocus onClick={returnToCart}>Volver al carrito</Button>
+              <Button autoFocus onClick={returnToCart}>
+                Volver al carrito
+              </Button>
               <Button variant="secondary" onClick={() => navigate("/books")}>
                 Seguir comprando
               </Button>
@@ -427,7 +464,9 @@ export default function CheckoutPage() {
           )
         }
       >
-        <p><strong>No se ha realizado ningún cargo.</strong></p>
+        <p>
+          <strong>No se ha realizado ningún cargo.</strong>
+        </p>
         <p>
           {purchaseResult?.type === "rejected"
             ? "El pedido no está confirmado. Los libros siguen en tu carrito."

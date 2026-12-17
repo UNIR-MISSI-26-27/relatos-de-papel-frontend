@@ -7,7 +7,8 @@ export const books = [
     id: 1,
     title: "La cartógrafa del olvido",
     author: "Sofía Robles",
-    description: "En una isla remota, una historia de novela contemporánea sigue a sus protagonistas ante un secreto guardado durante generaciones. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En una isla remota, una historia de novela contemporánea sigue a sus protagonistas ante un secreto guardado durante generaciones. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 10.57,
     cover: "/images/books/book-001.png",
     category: "Novela contemporánea",
@@ -16,13 +17,14 @@ export const books = [
     rating: 3.0,
     stock: 65,
     num_reviews: 1325,
-    release_date: "2008-06-12"
+    release_date: "2008-06-12",
   },
   {
     id: 2,
     title: "Donde duermen los faros",
     author: "Bruno Paredes",
-    description: "En una ciudad bajo tierra, una historia de fantasía sigue a sus protagonistas ante una búsqueda de identidad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En una ciudad bajo tierra, una historia de fantasía sigue a sus protagonistas ante una búsqueda de identidad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 26.87,
     cover: "/images/books/book-002.png",
     category: "Fantasía",
@@ -31,13 +33,14 @@ export const books = [
     rating: 1.4,
     stock: 28,
     num_reviews: 1230,
-    release_date: "2015-11-23"
+    release_date: "2015-11-23",
   },
   {
     id: 3,
     title: "El coleccionista de tormentas",
     author: "Inés Prieto",
-    description: "En un reino dividido, una historia de ciencia ficción sigue a sus protagonistas ante un desafío contra el tiempo. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En un reino dividido, una historia de ciencia ficción sigue a sus protagonistas ante un desafío contra el tiempo. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 21.62,
     cover: "/images/books/book-003.png",
     category: "Ciencia ficción",
@@ -46,13 +49,14 @@ export const books = [
     rating: 2.7,
     stock: 0,
     num_reviews: 1172,
-    release_date: "2022-04-06"
+    release_date: "2022-04-06",
   },
   {
     id: 4,
     title: "Ceniza en los bolsillos",
     author: "Irene Campos",
-    description: "En una universidad, una historia de misterio sigue a sus protagonistas ante una alianza improbable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En una universidad, una historia de misterio sigue a sus protagonistas ante una alianza improbable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 20.0,
     cover: "/images/books/book-004.png",
     category: "Misterio",
@@ -61,13 +65,14 @@ export const books = [
     rating: 3.9,
     stock: 62,
     num_reviews: 1201,
-    release_date: "2003-09-17"
+    release_date: "2003-09-17",
   },
   {
     id: 5,
     title: "Los martes de la señora Abril",
     author: "Adrián Vega",
-    description: "En una metrópolis futurista, una historia de romance sigue a sus protagonistas ante una desaparición inexplicable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En una metrópolis futurista, una historia de romance sigue a sus protagonistas ante una desaparición inexplicable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 17.65,
     cover: "/images/books/book-005.png",
     category: "Romance",
@@ -76,13 +81,14 @@ export const books = [
     rating: 1.0,
     stock: 10,
     num_reviews: 226,
-    release_date: "2010-02-28"
+    release_date: "2010-02-28",
   },
   {
     id: 6,
     title: "Manual para perderse",
     author: "Carla Fuentes",
-    description: "En un barrio antiguo, una historia de terror sigue a sus protagonistas ante un reencuentro inesperado. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En un barrio antiguo, una historia de terror sigue a sus protagonistas ante un reencuentro inesperado. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 14.27,
     cover: "/images/books/book-006.png",
     category: "Terror",
@@ -91,13 +97,14 @@ export const books = [
     rating: 1.4,
     stock: 0,
     num_reviews: 23,
-    release_date: "2017-07-11"
+    release_date: "2017-07-11",
   },
   {
     id: 7,
     title: "El idioma de las luciérnagas",
     author: "Lucía Ferrer",
-    description: "En un archivo familiar, una historia de histórica sigue a sus protagonistas ante una carta que nunca debió llegar. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En un archivo familiar, una historia de histórica sigue a sus protagonistas ante una carta que nunca debió llegar. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 25.87,
     cover: "/images/books/book-007.png",
     category: "Histórica",
@@ -106,13 +113,14 @@ export const books = [
     rating: 3.7,
     stock: 40,
     num_reviews: 430,
-    release_date: "2024-12-22"
+    release_date: "2024-12-22",
   },
   {
     id: 8,
     title: "Nadie recuerda a Valeria",
     author: "Álvaro Medina",
-    description: "En una estación de tren, una historia de aventura sigue a sus protagonistas ante una decisión que pone a prueba su lealtad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En una estación de tren, una historia de aventura sigue a sus protagonistas ante una decisión que pone a prueba su lealtad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 16.69,
     cover: "/images/books/book-008.png",
     category: "Aventura",
@@ -121,13 +129,14 @@ export const books = [
     rating: 2.4,
     stock: 45,
     num_reviews: 770,
-    release_date: "2005-05-05"
+    release_date: "2005-05-05",
   },
   {
     id: 9,
     title: "La geometría del azar",
     author: "Alicia Romero",
-    description: "En un valle entre montañas, una historia de juvenil sigue a sus protagonistas ante un descubrimiento que desafía lo conocido. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En un valle entre montañas, una historia de juvenil sigue a sus protagonistas ante un descubrimiento que desafía lo conocido. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 29.94,
     cover: "/images/books/book-009.png",
     category: "Juvenil",
@@ -136,13 +145,14 @@ export const books = [
     rating: 3.1,
     stock: 0,
     num_reviews: 156,
-    release_date: "2012-10-16"
+    release_date: "2012-10-16",
   },
   {
     id: 10,
     title: "Invierno en la azotea",
     author: "Raúl Ortega",
-    description: "En una biblioteca abandonada, una historia de ensayo sigue a sus protagonistas ante un hallazgo que cambia su destino. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En una biblioteca abandonada, una historia de ensayo sigue a sus protagonistas ante un hallazgo que cambia su destino. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 23.86,
     cover: "/images/books/book-010.png",
     category: "Ensayo",
@@ -151,13 +161,14 @@ export const books = [
     rating: 1.4,
     stock: 68,
     num_reviews: 598,
-    release_date: "2019-03-27"
+    release_date: "2019-03-27",
   },
   {
     id: 11,
     title: "El museo de lo imposible",
     author: "Sergio Llorente",
-    description: "En una expedición científica, una historia de biografía sigue a sus protagonistas ante un secreto guardado durante generaciones. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En una expedición científica, una historia de biografía sigue a sus protagonistas ante un secreto guardado durante generaciones. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 14.28,
     cover: "/images/books/book-011.png",
     category: "Biografía",
@@ -166,13 +177,14 @@ export const books = [
     rating: 1.6,
     stock: 82,
     num_reviews: 1182,
-    release_date: "2026-08-10"
+    release_date: "2026-08-10",
   },
   {
     id: 12,
     title: "Cartas desde la otra orilla",
     author: "Marina Soler",
-    description: "En un pueblo costero, una historia de poesía sigue a sus protagonistas ante una búsqueda de identidad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En un pueblo costero, una historia de poesía sigue a sus protagonistas ante una búsqueda de identidad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 14.75,
     cover: "/images/books/book-012.png",
     category: "Poesía",
@@ -181,13 +193,14 @@ export const books = [
     rating: 4.4,
     stock: 0,
     num_reviews: 755,
-    release_date: "2007-01-21"
+    release_date: "2007-01-21",
   },
   {
     id: 13,
     title: "El peso de las mareas",
     author: "Tomás Cabrera",
-    description: "En una isla remota, una historia de novela contemporánea sigue a sus protagonistas ante un desafío contra el tiempo. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En una isla remota, una historia de novela contemporánea sigue a sus protagonistas ante un desafío contra el tiempo. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 15.95,
     cover: "/images/books/book-013.png",
     category: "Novela contemporánea",
@@ -196,13 +209,14 @@ export const books = [
     rating: 2.7,
     stock: 51,
     num_reviews: 1199,
-    release_date: "2014-06-04"
+    release_date: "2014-06-04",
   },
   {
     id: 14,
     title: "Las costuras del tiempo",
     author: "Daniel Rivas",
-    description: "En una ciudad bajo tierra, una historia de fantasía sigue a sus protagonistas ante una alianza improbable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En una ciudad bajo tierra, una historia de fantasía sigue a sus protagonistas ante una alianza improbable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 20.15,
     cover: "/images/books/book-014.png",
     category: "Fantasía",
@@ -211,13 +225,14 @@ export const books = [
     rating: 4.5,
     stock: 54,
     num_reviews: 1037,
-    release_date: "2021-11-15"
+    release_date: "2021-11-15",
   },
   {
     id: 15,
     title: "Un café antes del eclipse",
     author: "Nuria Beltrán",
-    description: "En un reino dividido, una historia de ciencia ficción sigue a sus protagonistas ante una desaparición inexplicable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En un reino dividido, una historia de ciencia ficción sigue a sus protagonistas ante una desaparición inexplicable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 25.61,
     cover: "/images/books/book-015.png",
     category: "Ciencia ficción",
@@ -226,13 +241,14 @@ export const books = [
     rating: 4.5,
     stock: 0,
     num_reviews: 1005,
-    release_date: "2002-04-26"
+    release_date: "2002-04-26",
   },
   {
     id: 16,
     title: "El ruido de las raíces",
     author: "Javier Lozano",
-    description: "En una universidad, una historia de misterio sigue a sus protagonistas ante un reencuentro inesperado. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En una universidad, una historia de misterio sigue a sus protagonistas ante un reencuentro inesperado. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 16.71,
     cover: "/images/books/book-016.png",
     category: "Misterio",
@@ -241,13 +257,14 @@ export const books = [
     rating: 3.1,
     stock: 53,
     num_reviews: 1155,
-    release_date: "2009-09-09"
+    release_date: "2009-09-09",
   },
   {
     id: 17,
     title: "La teoría de las despedidas",
     author: "Marta Galindo",
-    description: "En una metrópolis futurista, una historia de romance sigue a sus protagonistas ante una carta que nunca debió llegar. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En una metrópolis futurista, una historia de romance sigue a sus protagonistas ante una carta que nunca debió llegar. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 28.33,
     cover: "/images/books/book-017.png",
     category: "Romance",
@@ -256,13 +273,14 @@ export const books = [
     rating: 2.9,
     stock: 66,
     num_reviews: 51,
-    release_date: "2016-02-20"
+    release_date: "2016-02-20",
   },
   {
     id: 18,
     title: "El tren que no figuraba",
     author: "Elena Vidal",
-    description: "En un barrio antiguo, una historia de terror sigue a sus protagonistas ante una decisión que pone a prueba su lealtad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En un barrio antiguo, una historia de terror sigue a sus protagonistas ante una decisión que pone a prueba su lealtad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 20.61,
     cover: "/images/books/book-018.png",
     category: "Terror",
@@ -271,13 +289,14 @@ export const books = [
     rating: 4.1,
     stock: 0,
     num_reviews: 100,
-    release_date: "2023-07-03"
+    release_date: "2023-07-03",
   },
   {
     id: 19,
     title: "Bajo la piel del bosque",
     author: "Hugo Navarro",
-    description: "En un archivo familiar, una historia de histórica sigue a sus protagonistas ante un descubrimiento que desafía lo conocido. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En un archivo familiar, una historia de histórica sigue a sus protagonistas ante un descubrimiento que desafía lo conocido. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 29.13,
     cover: "/images/books/book-019.png",
     category: "Histórica",
@@ -286,13 +305,14 @@ export const books = [
     rating: 3.1,
     stock: 85,
     num_reviews: 210,
-    release_date: "2004-12-14"
+    release_date: "2004-12-14",
   },
   {
     id: 20,
     title: "Los nombres del agua",
     author: "Eva Márquez",
-    description: "En una estación de tren, una historia de aventura sigue a sus protagonistas ante un hallazgo que cambia su destino. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En una estación de tren, una historia de aventura sigue a sus protagonistas ante un hallazgo que cambia su destino. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 23.73,
     cover: "/images/books/book-020.png",
     category: "Aventura",
@@ -301,13 +321,14 @@ export const books = [
     rating: 2.7,
     stock: 18,
     num_reviews: 987,
-    release_date: "2011-05-25"
+    release_date: "2011-05-25",
   },
   {
     id: 21,
     title: "La ciudad de los paraguas",
     author: "Clara Montes",
-    description: "En un valle entre montañas, una historia de juvenil sigue a sus protagonistas ante un secreto guardado durante generaciones. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En un valle entre montañas, una historia de juvenil sigue a sus protagonistas ante un secreto guardado durante generaciones. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 27.4,
     cover: "/images/books/book-021.png",
     category: "Juvenil",
@@ -316,13 +337,14 @@ export const books = [
     rating: 4.4,
     stock: 0,
     num_reviews: 249,
-    release_date: "2018-10-08"
+    release_date: "2018-10-08",
   },
   {
     id: 22,
     title: "Una brújula para Ícaro",
     author: "Pablo Serrano",
-    description: "En una biblioteca abandonada, una historia de ensayo sigue a sus protagonistas ante una búsqueda de identidad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En una biblioteca abandonada, una historia de ensayo sigue a sus protagonistas ante una búsqueda de identidad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 21.74,
     cover: "/images/books/book-022.png",
     category: "Ensayo",
@@ -331,13 +353,14 @@ export const books = [
     rating: 2.8,
     stock: 60,
     num_reviews: 1117,
-    release_date: "2025-03-19"
+    release_date: "2025-03-19",
   },
   {
     id: 23,
     title: "Los pájaros no guardan secretos",
     author: "Paula Castillo",
-    description: "En una expedición científica, una historia de biografía sigue a sus protagonistas ante un desafío contra el tiempo. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En una expedición científica, una historia de biografía sigue a sus protagonistas ante un desafío contra el tiempo. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 13.47,
     cover: "/images/books/book-023.png",
     category: "Biografía",
@@ -346,13 +369,14 @@ export const books = [
     rating: 2.6,
     stock: 39,
     num_reviews: 1122,
-    release_date: "2006-08-02"
+    release_date: "2006-08-02",
   },
   {
     id: 24,
     title: "La última habitación del hotel",
     author: "Diego Molina",
-    description: "En un pueblo costero, una historia de poesía sigue a sus protagonistas ante una alianza improbable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En un pueblo costero, una historia de poesía sigue a sus protagonistas ante una alianza improbable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 25.55,
     cover: "/images/books/book-024.png",
     category: "Poesía",
@@ -361,13 +385,14 @@ export const books = [
     rating: 3.0,
     stock: 0,
     num_reviews: 980,
-    release_date: "2013-01-13"
+    release_date: "2013-01-13",
   },
   {
     id: 25,
     title: "La tinta de los naufragios",
     author: "Mateo Salcedo",
-    description: "En una isla remota, una historia de novela contemporánea sigue a sus protagonistas ante una desaparición inexplicable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En una isla remota, una historia de novela contemporánea sigue a sus protagonistas ante una desaparición inexplicable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 25.66,
     cover: "/images/books/book-025.png",
     category: "Novela contemporánea",
@@ -376,13 +401,14 @@ export const books = [
     rating: 2.6,
     stock: 25,
     num_reviews: 602,
-    release_date: "2020-06-24"
+    release_date: "2020-06-24",
   },
   {
     id: 26,
     title: "La música de los objetos",
     author: "Sofía Robles",
-    description: "En una ciudad bajo tierra, una historia de fantasía sigue a sus protagonistas ante un reencuentro inesperado. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En una ciudad bajo tierra, una historia de fantasía sigue a sus protagonistas ante un reencuentro inesperado. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 26.25,
     cover: "/images/books/book-026.png",
     category: "Fantasía",
@@ -391,13 +417,14 @@ export const books = [
     rating: 1.0,
     stock: 19,
     num_reviews: 1342,
-    release_date: "2001-11-07"
+    release_date: "2001-11-07",
   },
   {
     id: 27,
     title: "El verano de los impostores",
     author: "Bruno Paredes",
-    description: "En un reino dividido, una historia de ciencia ficción sigue a sus protagonistas ante una carta que nunca debió llegar. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En un reino dividido, una historia de ciencia ficción sigue a sus protagonistas ante una carta que nunca debió llegar. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 27.35,
     cover: "/images/books/book-027.png",
     category: "Ciencia ficción",
@@ -406,13 +433,14 @@ export const books = [
     rating: 4.8,
     stock: 0,
     num_reviews: 1070,
-    release_date: "2008-04-18"
+    release_date: "2008-04-18",
   },
   {
     id: 28,
     title: "El atlas de las ausencias",
     author: "Inés Prieto",
-    description: "En una universidad, una historia de misterio sigue a sus protagonistas ante una decisión que pone a prueba su lealtad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En una universidad, una historia de misterio sigue a sus protagonistas ante una decisión que pone a prueba su lealtad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 28.34,
     cover: "/images/books/book-028.png",
     category: "Misterio",
@@ -421,13 +449,14 @@ export const books = [
     rating: 2.4,
     stock: 25,
     num_reviews: 532,
-    release_date: "2015-09-01"
+    release_date: "2015-09-01",
   },
   {
     id: 29,
     title: "Las horas de cristal",
     author: "Irene Campos",
-    description: "En una metrópolis futurista, una historia de romance sigue a sus protagonistas ante un descubrimiento que desafía lo conocido. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En una metrópolis futurista, una historia de romance sigue a sus protagonistas ante un descubrimiento que desafía lo conocido. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 23.19,
     cover: "/images/books/book-029.png",
     category: "Romance",
@@ -436,13 +465,14 @@ export const books = [
     rating: 2.9,
     stock: 63,
     num_reviews: 889,
-    release_date: "2022-02-12"
+    release_date: "2022-02-12",
   },
   {
     id: 30,
     title: "Una ventana hacia el norte",
     author: "Adrián Vega",
-    description: "En un barrio antiguo, una historia de terror sigue a sus protagonistas ante un hallazgo que cambia su destino. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En un barrio antiguo, una historia de terror sigue a sus protagonistas ante un hallazgo que cambia su destino. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 20.22,
     cover: "/images/books/book-030.png",
     category: "Terror",
@@ -451,13 +481,14 @@ export const books = [
     rating: 4.6,
     stock: 0,
     num_reviews: 594,
-    release_date: "2003-07-23"
+    release_date: "2003-07-23",
   },
   {
     id: 31,
     title: "El astrónomo de los tejados",
     author: "Carla Fuentes",
-    description: "En un archivo familiar, una historia de histórica sigue a sus protagonistas ante un secreto guardado durante generaciones. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En un archivo familiar, una historia de histórica sigue a sus protagonistas ante un secreto guardado durante generaciones. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 14.92,
     cover: "/images/books/book-031.png",
     category: "Histórica",
@@ -466,13 +497,14 @@ export const books = [
     rating: 4.7,
     stock: 12,
     num_reviews: 897,
-    release_date: "2010-12-06"
+    release_date: "2010-12-06",
   },
   {
     id: 32,
     title: "Las hijas del volcán",
     author: "Lucía Ferrer",
-    description: "En una estación de tren, una historia de aventura sigue a sus protagonistas ante una búsqueda de identidad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En una estación de tren, una historia de aventura sigue a sus protagonistas ante una búsqueda de identidad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 23.12,
     cover: "/images/books/book-032.png",
     category: "Aventura",
@@ -481,13 +513,14 @@ export const books = [
     rating: 4.1,
     stock: 65,
     num_reviews: 530,
-    release_date: "2017-05-17"
+    release_date: "2017-05-17",
   },
   {
     id: 33,
     title: "La rebelión de los espejos",
     author: "Álvaro Medina",
-    description: "En un valle entre montañas, una historia de juvenil sigue a sus protagonistas ante un desafío contra el tiempo. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En un valle entre montañas, una historia de juvenil sigue a sus protagonistas ante un desafío contra el tiempo. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 17.91,
     cover: "/images/books/book-033.png",
     category: "Juvenil",
@@ -496,13 +529,14 @@ export const books = [
     rating: 4.9,
     stock: 0,
     num_reviews: 871,
-    release_date: "2024-10-28"
+    release_date: "2024-10-28",
   },
   {
     id: 34,
     title: "La mujer que contaba silencios",
     author: "Alicia Romero",
-    description: "En una biblioteca abandonada, una historia de ensayo sigue a sus protagonistas ante una alianza improbable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En una biblioteca abandonada, una historia de ensayo sigue a sus protagonistas ante una alianza improbable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 26.48,
     cover: "/images/books/book-034.png",
     category: "Ensayo",
@@ -511,13 +545,14 @@ export const books = [
     rating: 2.9,
     stock: 8,
     num_reviews: 1328,
-    release_date: "2005-03-11"
+    release_date: "2005-03-11",
   },
   {
     id: 35,
     title: "Un jardín en Marte",
     author: "Raúl Ortega",
-    description: "En una expedición científica, una historia de biografía sigue a sus protagonistas ante una desaparición inexplicable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En una expedición científica, una historia de biografía sigue a sus protagonistas ante una desaparición inexplicable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 13.81,
     cover: "/images/books/book-035.png",
     category: "Biografía",
@@ -526,13 +561,14 @@ export const books = [
     rating: 3.0,
     stock: 12,
     num_reviews: 398,
-    release_date: "2012-08-22"
+    release_date: "2012-08-22",
   },
   {
     id: 36,
     title: "Los perros de medianoche",
     author: "Sergio Llorente",
-    description: "En un pueblo costero, una historia de poesía sigue a sus protagonistas ante un reencuentro inesperado. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En un pueblo costero, una historia de poesía sigue a sus protagonistas ante un reencuentro inesperado. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 24.4,
     cover: "/images/books/book-036.png",
     category: "Poesía",
@@ -541,13 +577,14 @@ export const books = [
     rating: 2.6,
     stock: 0,
     num_reviews: 920,
-    release_date: "2019-01-05"
+    release_date: "2019-01-05",
   },
   {
     id: 37,
     title: "El vendedor de recuerdos",
     author: "Marina Soler",
-    description: "En una isla remota, una historia de novela contemporánea sigue a sus protagonistas ante una carta que nunca debió llegar. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En una isla remota, una historia de novela contemporánea sigue a sus protagonistas ante una carta que nunca debió llegar. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 28.11,
     cover: "/images/books/book-037.png",
     category: "Novela contemporánea",
@@ -556,13 +593,14 @@ export const books = [
     rating: 1.4,
     stock: 57,
     num_reviews: 1189,
-    release_date: "2026-06-16"
+    release_date: "2026-06-16",
   },
   {
     id: 38,
     title: "La sociedad del último minuto",
     author: "Tomás Cabrera",
-    description: "En una ciudad bajo tierra, una historia de fantasía sigue a sus protagonistas ante una decisión que pone a prueba su lealtad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En una ciudad bajo tierra, una historia de fantasía sigue a sus protagonistas ante una decisión que pone a prueba su lealtad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 19.97,
     cover: "/images/books/book-038.png",
     category: "Fantasía",
@@ -571,13 +609,14 @@ export const books = [
     rating: 4.3,
     stock: 78,
     num_reviews: 407,
-    release_date: "2007-11-27"
+    release_date: "2007-11-27",
   },
   {
     id: 39,
     title: "El archivo de las sombras",
     author: "Daniel Rivas",
-    description: "En un reino dividido, una historia de ciencia ficción sigue a sus protagonistas ante un descubrimiento que desafía lo conocido. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En un reino dividido, una historia de ciencia ficción sigue a sus protagonistas ante un descubrimiento que desafía lo conocido. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 13.4,
     cover: "/images/books/book-039.png",
     category: "Ciencia ficción",
@@ -586,13 +625,14 @@ export const books = [
     rating: 3.5,
     stock: 0,
     num_reviews: 1119,
-    release_date: "2014-04-10"
+    release_date: "2014-04-10",
   },
   {
     id: 40,
     title: "La niña de las constelaciones",
     author: "Nuria Beltrán",
-    description: "En una universidad, una historia de misterio sigue a sus protagonistas ante un hallazgo que cambia su destino. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En una universidad, una historia de misterio sigue a sus protagonistas ante un hallazgo que cambia su destino. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 28.99,
     cover: "/images/books/book-040.png",
     category: "Misterio",
@@ -601,13 +641,14 @@ export const books = [
     rating: 3.7,
     stock: 81,
     num_reviews: 731,
-    release_date: "2021-09-21"
+    release_date: "2021-09-21",
   },
   {
     id: 41,
     title: "La ruta de los desvelados",
     author: "Javier Lozano",
-    description: "En una metrópolis futurista, una historia de romance sigue a sus protagonistas ante un secreto guardado durante generaciones. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En una metrópolis futurista, una historia de romance sigue a sus protagonistas ante un secreto guardado durante generaciones. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 11.35,
     cover: "/images/books/book-041.png",
     category: "Romance",
@@ -616,13 +657,14 @@ export const books = [
     rating: 2.3,
     stock: 74,
     num_reviews: 1176,
-    release_date: "2002-02-04"
+    release_date: "2002-02-04",
   },
   {
     id: 42,
     title: "La ciudad sin domingos",
     author: "Marta Galindo",
-    description: "En un barrio antiguo, una historia de terror sigue a sus protagonistas ante una búsqueda de identidad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En un barrio antiguo, una historia de terror sigue a sus protagonistas ante una búsqueda de identidad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 24.88,
     cover: "/images/books/book-042.png",
     category: "Terror",
@@ -631,13 +673,14 @@ export const books = [
     rating: 4.8,
     stock: 0,
     num_reviews: 1007,
-    release_date: "2009-07-15"
+    release_date: "2009-07-15",
   },
   {
     id: 43,
     title: "Los viajeros del salitre",
     author: "Elena Vidal",
-    description: "En un archivo familiar, una historia de histórica sigue a sus protagonistas ante un desafío contra el tiempo. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En un archivo familiar, una historia de histórica sigue a sus protagonistas ante un desafío contra el tiempo. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 23.12,
     cover: "/images/books/book-043.png",
     category: "Histórica",
@@ -646,13 +689,14 @@ export const books = [
     rating: 4.8,
     stock: 69,
     num_reviews: 456,
-    release_date: "2016-12-26"
+    release_date: "2016-12-26",
   },
   {
     id: 44,
     title: "El pacto de las golondrinas",
     author: "Hugo Navarro",
-    description: "En una estación de tren, una historia de aventura sigue a sus protagonistas ante una alianza improbable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En una estación de tren, una historia de aventura sigue a sus protagonistas ante una alianza improbable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 18.36,
     cover: "/images/books/book-044.png",
     category: "Aventura",
@@ -661,13 +705,14 @@ export const books = [
     rating: 1.5,
     stock: 76,
     num_reviews: 1033,
-    release_date: "2023-05-09"
+    release_date: "2023-05-09",
   },
   {
     id: 45,
     title: "El invierno de los gigantes",
     author: "Eva Márquez",
-    description: "En un valle entre montañas, una historia de juvenil sigue a sus protagonistas ante una desaparición inexplicable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En un valle entre montañas, una historia de juvenil sigue a sus protagonistas ante una desaparición inexplicable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 14.34,
     cover: "/images/books/book-045.png",
     category: "Juvenil",
@@ -676,13 +721,14 @@ export const books = [
     rating: 2.7,
     stock: 0,
     num_reviews: 327,
-    release_date: "2004-10-20"
+    release_date: "2004-10-20",
   },
   {
     id: 46,
     title: "La máquina de las casualidades",
     author: "Clara Montes",
-    description: "En una biblioteca abandonada, una historia de ensayo sigue a sus protagonistas ante un reencuentro inesperado. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En una biblioteca abandonada, una historia de ensayo sigue a sus protagonistas ante un reencuentro inesperado. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 28.52,
     cover: "/images/books/book-046.png",
     category: "Ensayo",
@@ -691,13 +737,14 @@ export const books = [
     rating: 4.1,
     stock: 75,
     num_reviews: 626,
-    release_date: "2011-03-03"
+    release_date: "2011-03-03",
   },
   {
     id: 47,
     title: "Los fantasmas del tranvía",
     author: "Pablo Serrano",
-    description: "En una expedición científica, una historia de biografía sigue a sus protagonistas ante una carta que nunca debió llegar. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En una expedición científica, una historia de biografía sigue a sus protagonistas ante una carta que nunca debió llegar. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 19.12,
     cover: "/images/books/book-047.png",
     category: "Biografía",
@@ -706,13 +753,14 @@ export const books = [
     rating: 2.6,
     stock: 19,
     num_reviews: 1065,
-    release_date: "2018-08-14"
+    release_date: "2018-08-14",
   },
   {
     id: 48,
     title: "El retrato de la lluvia",
     author: "Paula Castillo",
-    description: "En un pueblo costero, una historia de poesía sigue a sus protagonistas ante una decisión que pone a prueba su lealtad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En un pueblo costero, una historia de poesía sigue a sus protagonistas ante una decisión que pone a prueba su lealtad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 25.7,
     cover: "/images/books/book-048.png",
     category: "Poesía",
@@ -721,13 +769,14 @@ export const books = [
     rating: 2.5,
     stock: 0,
     num_reviews: 217,
-    release_date: "2025-01-25"
+    release_date: "2025-01-25",
   },
   {
     id: 49,
     title: "La casa de las siete llaves",
     author: "Diego Molina",
-    description: "En una isla remota, una historia de novela contemporánea sigue a sus protagonistas ante un descubrimiento que desafía lo conocido. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En una isla remota, una historia de novela contemporánea sigue a sus protagonistas ante un descubrimiento que desafía lo conocido. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 16.52,
     cover: "/images/books/book-049.png",
     category: "Novela contemporánea",
@@ -736,13 +785,14 @@ export const books = [
     rating: 1.3,
     stock: 44,
     num_reviews: 1323,
-    release_date: "2006-06-08"
+    release_date: "2006-06-08",
   },
   {
     id: 50,
     title: "El secreto del cuarto azul",
     author: "Mateo Salcedo",
-    description: "En una ciudad bajo tierra, una historia de fantasía sigue a sus protagonistas ante un hallazgo que cambia su destino. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En una ciudad bajo tierra, una historia de fantasía sigue a sus protagonistas ante un hallazgo que cambia su destino. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 15.72,
     cover: "/images/books/book-050.png",
     category: "Fantasía",
@@ -751,13 +801,14 @@ export const books = [
     rating: 4.1,
     stock: 3,
     num_reviews: 52,
-    release_date: "2013-11-19"
+    release_date: "2013-11-19",
   },
   {
     id: 51,
     title: "Los días del cometa",
     author: "Sofía Robles",
-    description: "En un reino dividido, una historia de ciencia ficción sigue a sus protagonistas ante un secreto guardado durante generaciones. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En un reino dividido, una historia de ciencia ficción sigue a sus protagonistas ante un secreto guardado durante generaciones. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 19.18,
     cover: "/images/books/book-051.png",
     category: "Ciencia ficción",
@@ -766,13 +817,14 @@ export const books = [
     rating: 2.3,
     stock: 0,
     num_reviews: 621,
-    release_date: "2020-04-02"
+    release_date: "2020-04-02",
   },
   {
     id: 52,
     title: "La isla de las preguntas",
     author: "Bruno Paredes",
-    description: "En una universidad, una historia de misterio sigue a sus protagonistas ante una búsqueda de identidad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En una universidad, una historia de misterio sigue a sus protagonistas ante una búsqueda de identidad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 17.85,
     cover: "/images/books/book-052.png",
     category: "Misterio",
@@ -781,13 +833,14 @@ export const books = [
     rating: 4.7,
     stock: 63,
     num_reviews: 955,
-    release_date: "2001-09-13"
+    release_date: "2001-09-13",
   },
   {
     id: 53,
     title: "El bosque de los relojeros",
     author: "Inés Prieto",
-    description: "En una metrópolis futurista, una historia de romance sigue a sus protagonistas ante un desafío contra el tiempo. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En una metrópolis futurista, una historia de romance sigue a sus protagonistas ante un desafío contra el tiempo. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 20.53,
     cover: "/images/books/book-053.png",
     category: "Romance",
@@ -796,13 +849,14 @@ export const books = [
     rating: 4.2,
     stock: 19,
     num_reviews: 1210,
-    release_date: "2008-02-24"
+    release_date: "2008-02-24",
   },
   {
     id: 54,
     title: "La fórmula de la nostalgia",
     author: "Irene Campos",
-    description: "En un barrio antiguo, una historia de terror sigue a sus protagonistas ante una alianza improbable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En un barrio antiguo, una historia de terror sigue a sus protagonistas ante una alianza improbable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 19.38,
     cover: "/images/books/book-054.png",
     category: "Terror",
@@ -811,13 +865,14 @@ export const books = [
     rating: 2.7,
     stock: 0,
     num_reviews: 688,
-    release_date: "2015-07-07"
+    release_date: "2015-07-07",
   },
   {
     id: 55,
     title: "La estación de las despedidas",
     author: "Adrián Vega",
-    description: "En un archivo familiar, una historia de histórica sigue a sus protagonistas ante una desaparición inexplicable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En un archivo familiar, una historia de histórica sigue a sus protagonistas ante una desaparición inexplicable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 18.04,
     cover: "/images/books/book-055.png",
     category: "Histórica",
@@ -826,13 +881,14 @@ export const books = [
     rating: 1.9,
     stock: 8,
     num_reviews: 1120,
-    release_date: "2022-12-18"
+    release_date: "2022-12-18",
   },
   {
     id: 56,
     title: "El rumor de los planetas",
     author: "Carla Fuentes",
-    description: "En una estación de tren, una historia de aventura sigue a sus protagonistas ante un reencuentro inesperado. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En una estación de tren, una historia de aventura sigue a sus protagonistas ante un reencuentro inesperado. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 16.73,
     cover: "/images/books/book-056.png",
     category: "Aventura",
@@ -841,13 +897,14 @@ export const books = [
     rating: 1.8,
     stock: 22,
     num_reviews: 92,
-    release_date: "2003-05-01"
+    release_date: "2003-05-01",
   },
   {
     id: 57,
     title: "Las memorias del humo",
     author: "Lucía Ferrer",
-    description: "En un valle entre montañas, una historia de juvenil sigue a sus protagonistas ante una carta que nunca debió llegar. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En un valle entre montañas, una historia de juvenil sigue a sus protagonistas ante una carta que nunca debió llegar. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 22.21,
     cover: "/images/books/book-057.png",
     category: "Juvenil",
@@ -856,13 +913,14 @@ export const books = [
     rating: 4.7,
     stock: 0,
     num_reviews: 98,
-    release_date: "2010-10-12"
+    release_date: "2010-10-12",
   },
   {
     id: 58,
     title: "La orquesta del subsuelo",
     author: "Álvaro Medina",
-    description: "En una biblioteca abandonada, una historia de ensayo sigue a sus protagonistas ante una decisión que pone a prueba su lealtad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En una biblioteca abandonada, una historia de ensayo sigue a sus protagonistas ante una decisión que pone a prueba su lealtad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 17.89,
     cover: "/images/books/book-058.png",
     category: "Ensayo",
@@ -871,13 +929,14 @@ export const books = [
     rating: 4.0,
     stock: 24,
     num_reviews: 990,
-    release_date: "2017-03-23"
+    release_date: "2017-03-23",
   },
   {
     id: 59,
     title: "El laberinto de las amapolas",
     author: "Alicia Romero",
-    description: "En una expedición científica, una historia de biografía sigue a sus protagonistas ante un descubrimiento que desafía lo conocido. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En una expedición científica, una historia de biografía sigue a sus protagonistas ante un descubrimiento que desafía lo conocido. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 23.59,
     cover: "/images/books/book-059.png",
     category: "Biografía",
@@ -886,13 +945,14 @@ export const books = [
     rating: 4.5,
     stock: 16,
     num_reviews: 1322,
-    release_date: "2024-08-06"
+    release_date: "2024-08-06",
   },
   {
     id: 60,
     title: "La distancia entre dos luces",
     author: "Raúl Ortega",
-    description: "En un pueblo costero, una historia de poesía sigue a sus protagonistas ante un hallazgo que cambia su destino. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En un pueblo costero, una historia de poesía sigue a sus protagonistas ante un hallazgo que cambia su destino. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 19.61,
     cover: "/images/books/book-060.png",
     category: "Poesía",
@@ -901,13 +961,14 @@ export const books = [
     rating: 4.1,
     stock: 0,
     num_reviews: 1058,
-    release_date: "2005-01-17"
+    release_date: "2005-01-17",
   },
   {
     id: 61,
     title: "Anatomía de un instante azul",
     author: "Sergio Llorente",
-    description: "En una isla remota, una historia de novela contemporánea sigue a sus protagonistas ante un secreto guardado durante generaciones. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En una isla remota, una historia de novela contemporánea sigue a sus protagonistas ante un secreto guardado durante generaciones. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 27.63,
     cover: "/images/books/book-061.png",
     category: "Novela contemporánea",
@@ -916,13 +977,14 @@ export const books = [
     rating: 1.6,
     stock: 84,
     num_reviews: 380,
-    release_date: "2012-06-28"
+    release_date: "2012-06-28",
   },
   {
     id: 62,
     title: "Pequeña historia del caos",
     author: "Marina Soler",
-    description: "En una ciudad bajo tierra, una historia de fantasía sigue a sus protagonistas ante una búsqueda de identidad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En una ciudad bajo tierra, una historia de fantasía sigue a sus protagonistas ante una búsqueda de identidad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 16.53,
     cover: "/images/books/book-062.png",
     category: "Fantasía",
@@ -931,13 +993,14 @@ export const books = [
     rating: 2.7,
     stock: 53,
     num_reviews: 161,
-    release_date: "2019-11-11"
+    release_date: "2019-11-11",
   },
   {
     id: 63,
     title: "Teorema de la ternura",
     author: "Tomás Cabrera",
-    description: "En un reino dividido, una historia de ciencia ficción sigue a sus protagonistas ante un desafío contra el tiempo. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En un reino dividido, una historia de ciencia ficción sigue a sus protagonistas ante un desafío contra el tiempo. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 16.38,
     cover: "/images/books/book-063.png",
     category: "Ciencia ficción",
@@ -946,13 +1009,14 @@ export const books = [
     rating: 1.7,
     stock: 0,
     num_reviews: 357,
-    release_date: "2026-04-22"
+    release_date: "2026-04-22",
   },
   {
     id: 64,
     title: "Inventario de futuros",
     author: "Daniel Rivas",
-    description: "En una universidad, una historia de misterio sigue a sus protagonistas ante una alianza improbable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En una universidad, una historia de misterio sigue a sus protagonistas ante una alianza improbable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 13.75,
     cover: "/images/books/book-064.png",
     category: "Misterio",
@@ -961,13 +1025,14 @@ export const books = [
     rating: 3.0,
     stock: 53,
     num_reviews: 589,
-    release_date: "2007-09-05"
+    release_date: "2007-09-05",
   },
   {
     id: 65,
     title: "El arte de no volver",
     author: "Nuria Beltrán",
-    description: "En una metrópolis futurista, una historia de romance sigue a sus protagonistas ante una desaparición inexplicable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En una metrópolis futurista, una historia de romance sigue a sus protagonistas ante una desaparición inexplicable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 18.24,
     cover: "/images/books/book-065.png",
     category: "Romance",
@@ -976,13 +1041,14 @@ export const books = [
     rating: 2.3,
     stock: 61,
     num_reviews: 910,
-    release_date: "2014-02-16"
+    release_date: "2014-02-16",
   },
   {
     id: 66,
     title: "Breve tratado de la niebla",
     author: "Javier Lozano",
-    description: "En un barrio antiguo, una historia de terror sigue a sus protagonistas ante un reencuentro inesperado. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En un barrio antiguo, una historia de terror sigue a sus protagonistas ante un reencuentro inesperado. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 10.59,
     cover: "/images/books/book-066.png",
     category: "Terror",
@@ -991,13 +1057,14 @@ export const books = [
     rating: 4.2,
     stock: 0,
     num_reviews: 560,
-    release_date: "2021-07-27"
+    release_date: "2021-07-27",
   },
   {
     id: 67,
     title: "Las leyes del desorden",
     author: "Marta Galindo",
-    description: "En un archivo familiar, una historia de histórica sigue a sus protagonistas ante una carta que nunca debió llegar. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En un archivo familiar, una historia de histórica sigue a sus protagonistas ante una carta que nunca debió llegar. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 25.91,
     cover: "/images/books/book-067.png",
     category: "Histórica",
@@ -1006,13 +1073,14 @@ export const books = [
     rating: 4.4,
     stock: 29,
     num_reviews: 10,
-    release_date: "2002-12-10"
+    release_date: "2002-12-10",
   },
   {
     id: 68,
     title: "Historia de una puerta cerrada",
     author: "Elena Vidal",
-    description: "En una estación de tren, una historia de aventura sigue a sus protagonistas ante una decisión que pone a prueba su lealtad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En una estación de tren, una historia de aventura sigue a sus protagonistas ante una decisión que pone a prueba su lealtad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 28.93,
     cover: "/images/books/book-068.png",
     category: "Aventura",
@@ -1021,13 +1089,14 @@ export const books = [
     rating: 4.5,
     stock: 82,
     num_reviews: 676,
-    release_date: "2009-05-21"
+    release_date: "2009-05-21",
   },
   {
     id: 69,
     title: "Todo lo que el hielo calla",
     author: "Hugo Navarro",
-    description: "En un valle entre montañas, una historia de juvenil sigue a sus protagonistas ante un descubrimiento que desafía lo conocido. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En un valle entre montañas, una historia de juvenil sigue a sus protagonistas ante un descubrimiento que desafía lo conocido. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 16.93,
     cover: "/images/books/book-069.png",
     category: "Juvenil",
@@ -1036,13 +1105,14 @@ export const books = [
     rating: 4.1,
     stock: 0,
     num_reviews: 1372,
-    release_date: "2016-10-04"
+    release_date: "2016-10-04",
   },
   {
     id: 70,
     title: "Geografía de las grietas",
     author: "Eva Márquez",
-    description: "En una biblioteca abandonada, una historia de ensayo sigue a sus protagonistas ante un hallazgo que cambia su destino. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En una biblioteca abandonada, una historia de ensayo sigue a sus protagonistas ante un hallazgo que cambia su destino. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 11.96,
     cover: "/images/books/book-070.png",
     category: "Ensayo",
@@ -1051,13 +1121,14 @@ export const books = [
     rating: 1.1,
     stock: 20,
     num_reviews: 720,
-    release_date: "2023-03-15"
+    release_date: "2023-03-15",
   },
   {
     id: 71,
     title: "El día que faltó la gravedad",
     author: "Clara Montes",
-    description: "En una expedición científica, una historia de biografía sigue a sus protagonistas ante un secreto guardado durante generaciones. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En una expedición científica, una historia de biografía sigue a sus protagonistas ante un secreto guardado durante generaciones. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 20.31,
     cover: "/images/books/book-071.png",
     category: "Biografía",
@@ -1066,13 +1137,14 @@ export const books = [
     rating: 3.3,
     stock: 68,
     num_reviews: 443,
-    release_date: "2004-08-26"
+    release_date: "2004-08-26",
   },
   {
     id: 72,
     title: "El oficio de las despedidas",
     author: "Pablo Serrano",
-    description: "En un pueblo costero, una historia de poesía sigue a sus protagonistas ante una búsqueda de identidad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En un pueblo costero, una historia de poesía sigue a sus protagonistas ante una búsqueda de identidad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 10.36,
     cover: "/images/books/book-072.png",
     category: "Poesía",
@@ -1081,13 +1153,14 @@ export const books = [
     rating: 3.9,
     stock: 0,
     num_reviews: 1138,
-    release_date: "2011-01-09"
+    release_date: "2011-01-09",
   },
   {
     id: 73,
     title: "Fragmentos de otra vida",
     author: "Paula Castillo",
-    description: "En una isla remota, una historia de novela contemporánea sigue a sus protagonistas ante un desafío contra el tiempo. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En una isla remota, una historia de novela contemporánea sigue a sus protagonistas ante un desafío contra el tiempo. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 24.48,
     cover: "/images/books/book-073.png",
     category: "Novela contemporánea",
@@ -1096,13 +1169,14 @@ export const books = [
     rating: 3.9,
     stock: 72,
     num_reviews: 603,
-    release_date: "2018-06-20"
+    release_date: "2018-06-20",
   },
   {
     id: 74,
     title: "Las reglas del horizonte",
     author: "Diego Molina",
-    description: "En una ciudad bajo tierra, una historia de fantasía sigue a sus protagonistas ante una alianza improbable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En una ciudad bajo tierra, una historia de fantasía sigue a sus protagonistas ante una alianza improbable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 20.33,
     cover: "/images/books/book-074.png",
     category: "Fantasía",
@@ -1111,13 +1185,14 @@ export const books = [
     rating: 3.7,
     stock: 16,
     num_reviews: 207,
-    release_date: "2025-11-03"
+    release_date: "2025-11-03",
   },
   {
     id: 75,
     title: "El reverso de la primavera",
     author: "Mateo Salcedo",
-    description: "En un reino dividido, una historia de ciencia ficción sigue a sus protagonistas ante una desaparición inexplicable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En un reino dividido, una historia de ciencia ficción sigue a sus protagonistas ante una desaparición inexplicable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 25.14,
     cover: "/images/books/book-075.png",
     category: "Ciencia ficción",
@@ -1126,13 +1201,14 @@ export const books = [
     rating: 1.4,
     stock: 0,
     num_reviews: 893,
-    release_date: "2006-04-14"
+    release_date: "2006-04-14",
   },
   {
     id: 76,
     title: "Elogio de las cosas rotas",
     author: "Sofía Robles",
-    description: "En una universidad, una historia de misterio sigue a sus protagonistas ante un reencuentro inesperado. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En una universidad, una historia de misterio sigue a sus protagonistas ante un reencuentro inesperado. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 11.72,
     cover: "/images/books/book-076.png",
     category: "Misterio",
@@ -1141,13 +1217,14 @@ export const books = [
     rating: 3.7,
     stock: 45,
     num_reviews: 379,
-    release_date: "2013-09-25"
+    release_date: "2013-09-25",
   },
   {
     id: 77,
     title: "Los límites de la memoria",
     author: "Bruno Paredes",
-    description: "En una metrópolis futurista, una historia de romance sigue a sus protagonistas ante una carta que nunca debió llegar. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En una metrópolis futurista, una historia de romance sigue a sus protagonistas ante una carta que nunca debió llegar. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 22.16,
     cover: "/images/books/book-077.png",
     category: "Romance",
@@ -1156,13 +1233,14 @@ export const books = [
     rating: 1.4,
     stock: 40,
     num_reviews: 566,
-    release_date: "2020-02-08"
+    release_date: "2020-02-08",
   },
   {
     id: 78,
     title: "El método de las luciérnagas",
     author: "Inés Prieto",
-    description: "En un barrio antiguo, una historia de terror sigue a sus protagonistas ante una decisión que pone a prueba su lealtad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En un barrio antiguo, una historia de terror sigue a sus protagonistas ante una decisión que pone a prueba su lealtad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 20.89,
     cover: "/images/books/book-078.png",
     category: "Terror",
@@ -1171,13 +1249,14 @@ export const books = [
     rating: 1.3,
     stock: 0,
     num_reviews: 644,
-    release_date: "2001-07-19"
+    release_date: "2001-07-19",
   },
   {
     id: 79,
     title: "La edad de las preguntas",
     author: "Irene Campos",
-    description: "En un archivo familiar, una historia de histórica sigue a sus protagonistas ante un descubrimiento que desafía lo conocido. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En un archivo familiar, una historia de histórica sigue a sus protagonistas ante un descubrimiento que desafía lo conocido. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 11.5,
     cover: "/images/books/book-079.png",
     category: "Histórica",
@@ -1186,13 +1265,14 @@ export const books = [
     rating: 2.0,
     stock: 1,
     num_reviews: 843,
-    release_date: "2008-12-02"
+    release_date: "2008-12-02",
   },
   {
     id: 80,
     title: "Un mundo en cuatro cartas",
     author: "Adrián Vega",
-    description: "En una estación de tren, una historia de aventura sigue a sus protagonistas ante un hallazgo que cambia su destino. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En una estación de tren, una historia de aventura sigue a sus protagonistas ante un hallazgo que cambia su destino. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 27.01,
     cover: "/images/books/book-080.png",
     category: "Aventura",
@@ -1201,13 +1281,14 @@ export const books = [
     rating: 4.6,
     stock: 32,
     num_reviews: 848,
-    release_date: "2015-05-13"
+    release_date: "2015-05-13",
   },
   {
     id: 81,
     title: "La paciencia de los volcanes",
     author: "Carla Fuentes",
-    description: "En un valle entre montañas, una historia de juvenil sigue a sus protagonistas ante un secreto guardado durante generaciones. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En un valle entre montañas, una historia de juvenil sigue a sus protagonistas ante un secreto guardado durante generaciones. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 29.19,
     cover: "/images/books/book-081.png",
     category: "Juvenil",
@@ -1216,13 +1297,14 @@ export const books = [
     rating: 1.2,
     stock: 0,
     num_reviews: 481,
-    release_date: "2022-10-24"
+    release_date: "2022-10-24",
   },
   {
     id: 82,
     title: "La arquitectura del silencio",
     author: "Lucía Ferrer",
-    description: "En una biblioteca abandonada, una historia de ensayo sigue a sus protagonistas ante una búsqueda de identidad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En una biblioteca abandonada, una historia de ensayo sigue a sus protagonistas ante una búsqueda de identidad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 8.46,
     cover: "/images/books/book-082.png",
     category: "Ensayo",
@@ -1231,13 +1313,14 @@ export const books = [
     rating: 1.5,
     stock: 71,
     num_reviews: 1180,
-    release_date: "2003-03-07"
+    release_date: "2003-03-07",
   },
   {
     id: 83,
     title: "Los colores del exilio",
     author: "Álvaro Medina",
-    description: "En una expedición científica, una historia de biografía sigue a sus protagonistas ante un desafío contra el tiempo. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En una expedición científica, una historia de biografía sigue a sus protagonistas ante un desafío contra el tiempo. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 29.69,
     cover: "/images/books/book-083.png",
     category: "Biografía",
@@ -1246,13 +1329,14 @@ export const books = [
     rating: 4.4,
     stock: 40,
     num_reviews: 933,
-    release_date: "2010-08-18"
+    release_date: "2010-08-18",
   },
   {
     id: 84,
     title: "El pulso de la tierra",
     author: "Alicia Romero",
-    description: "En un pueblo costero, una historia de poesía sigue a sus protagonistas ante una alianza improbable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En un pueblo costero, una historia de poesía sigue a sus protagonistas ante una alianza improbable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 21.31,
     cover: "/images/books/book-084.png",
     category: "Poesía",
@@ -1261,13 +1345,14 @@ export const books = [
     rating: 3.6,
     stock: 0,
     num_reviews: 1259,
-    release_date: "2017-01-01"
+    release_date: "2017-01-01",
   },
   {
     id: 85,
     title: "La invención de la distancia",
     author: "Raúl Ortega",
-    description: "En una isla remota, una historia de novela contemporánea sigue a sus protagonistas ante una desaparición inexplicable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En una isla remota, una historia de novela contemporánea sigue a sus protagonistas ante una desaparición inexplicable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 8.79,
     cover: "/images/books/book-085.png",
     category: "Novela contemporánea",
@@ -1276,13 +1361,14 @@ export const books = [
     rating: 2.6,
     stock: 77,
     num_reviews: 441,
-    release_date: "2024-06-12"
+    release_date: "2024-06-12",
   },
   {
     id: 86,
     title: "La vida en los márgenes",
     author: "Sergio Llorente",
-    description: "En una ciudad bajo tierra, una historia de fantasía sigue a sus protagonistas ante un reencuentro inesperado. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En una ciudad bajo tierra, una historia de fantasía sigue a sus protagonistas ante un reencuentro inesperado. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 21.02,
     cover: "/images/books/book-086.png",
     category: "Fantasía",
@@ -1291,13 +1377,14 @@ export const books = [
     rating: 2.7,
     stock: 15,
     num_reviews: 766,
-    release_date: "2005-11-23"
+    release_date: "2005-11-23",
   },
   {
     id: 87,
     title: "El lenguaje de las mareas",
     author: "Marina Soler",
-    description: "En un reino dividido, una historia de ciencia ficción sigue a sus protagonistas ante una carta que nunca debió llegar. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En un reino dividido, una historia de ciencia ficción sigue a sus protagonistas ante una carta que nunca debió llegar. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 26.9,
     cover: "/images/books/book-087.png",
     category: "Ciencia ficción",
@@ -1306,13 +1393,14 @@ export const books = [
     rating: 3.7,
     stock: 0,
     num_reviews: 515,
-    release_date: "2012-04-06"
+    release_date: "2012-04-06",
   },
   {
     id: 88,
     title: "Un mapa de lo invisible",
     author: "Tomás Cabrera",
-    description: "En una universidad, una historia de misterio sigue a sus protagonistas ante una decisión que pone a prueba su lealtad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En una universidad, una historia de misterio sigue a sus protagonistas ante una decisión que pone a prueba su lealtad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 16.51,
     cover: "/images/books/book-088.png",
     category: "Misterio",
@@ -1321,13 +1409,14 @@ export const books = [
     rating: 4.8,
     stock: 45,
     num_reviews: 118,
-    release_date: "2019-09-17"
+    release_date: "2019-09-17",
   },
   {
     id: 89,
     title: "Las formas del vértigo",
     author: "Daniel Rivas",
-    description: "En una metrópolis futurista, una historia de romance sigue a sus protagonistas ante un descubrimiento que desafía lo conocido. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En una metrópolis futurista, una historia de romance sigue a sus protagonistas ante un descubrimiento que desafía lo conocido. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 24.13,
     cover: "/images/books/book-089.png",
     category: "Romance",
@@ -1336,13 +1425,14 @@ export const books = [
     rating: 2.7,
     stock: 3,
     num_reviews: 576,
-    release_date: "2026-02-28"
+    release_date: "2026-02-28",
   },
   {
     id: 90,
     title: "El principio de la incertidumbre",
     author: "Nuria Beltrán",
-    description: "En un barrio antiguo, una historia de terror sigue a sus protagonistas ante un hallazgo que cambia su destino. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En un barrio antiguo, una historia de terror sigue a sus protagonistas ante un hallazgo que cambia su destino. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 23.25,
     cover: "/images/books/book-090.png",
     category: "Terror",
@@ -1351,13 +1441,14 @@ export const books = [
     rating: 2.2,
     stock: 0,
     num_reviews: 250,
-    release_date: "2007-07-11"
+    release_date: "2007-07-11",
   },
   {
     id: 91,
     title: "Antes de que nieve en Lisboa",
     author: "Javier Lozano",
-    description: "En un archivo familiar, una historia de histórica sigue a sus protagonistas ante un secreto guardado durante generaciones. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En un archivo familiar, una historia de histórica sigue a sus protagonistas ante un secreto guardado durante generaciones. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 14.48,
     cover: "/images/books/book-091.png",
     category: "Histórica",
@@ -1366,13 +1457,14 @@ export const books = [
     rating: 2.7,
     stock: 74,
     num_reviews: 41,
-    release_date: "2014-12-22"
+    release_date: "2014-12-22",
   },
   {
     id: 92,
     title: "Cinco minutos para medianoche",
     author: "Marta Galindo",
-    description: "En una estación de tren, una historia de aventura sigue a sus protagonistas ante una búsqueda de identidad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En una estación de tren, una historia de aventura sigue a sus protagonistas ante una búsqueda de identidad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 19.88,
     cover: "/images/books/book-092.png",
     category: "Aventura",
@@ -1381,13 +1473,14 @@ export const books = [
     rating: 2.4,
     stock: 71,
     num_reviews: 114,
-    release_date: "2021-05-05"
+    release_date: "2021-05-05",
   },
   {
     id: 93,
     title: "Cuando las ballenas regresen",
     author: "Elena Vidal",
-    description: "En un valle entre montañas, una historia de juvenil sigue a sus protagonistas ante un desafío contra el tiempo. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En un valle entre montañas, una historia de juvenil sigue a sus protagonistas ante un desafío contra el tiempo. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 23.83,
     cover: "/images/books/book-093.png",
     category: "Juvenil",
@@ -1396,13 +1489,14 @@ export const books = [
     rating: 1.5,
     stock: 0,
     num_reviews: 1267,
-    release_date: "2002-10-16"
+    release_date: "2002-10-16",
   },
   {
     id: 94,
     title: "Mañana habrá otro cielo",
     author: "Hugo Navarro",
-    description: "En una biblioteca abandonada, una historia de ensayo sigue a sus protagonistas ante una alianza improbable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En una biblioteca abandonada, una historia de ensayo sigue a sus protagonistas ante una alianza improbable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 10.65,
     cover: "/images/books/book-094.png",
     category: "Ensayo",
@@ -1411,13 +1505,14 @@ export const books = [
     rating: 1.1,
     stock: 66,
     num_reviews: 725,
-    release_date: "2009-03-27"
+    release_date: "2009-03-27",
   },
   {
     id: 95,
     title: "Lo que dejamos en Kioto",
     author: "Eva Márquez",
-    description: "En una expedición científica, una historia de biografía sigue a sus protagonistas ante una desaparición inexplicable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En una expedición científica, una historia de biografía sigue a sus protagonistas ante una desaparición inexplicable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 21.08,
     cover: "/images/books/book-095.png",
     category: "Biografía",
@@ -1426,13 +1521,14 @@ export const books = [
     rating: 4.9,
     stock: 38,
     num_reviews: 58,
-    release_date: "2016-08-10"
+    release_date: "2016-08-10",
   },
   {
     id: 96,
     title: "Después del último verano",
     author: "Clara Montes",
-    description: "En un pueblo costero, una historia de poesía sigue a sus protagonistas ante un reencuentro inesperado. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En un pueblo costero, una historia de poesía sigue a sus protagonistas ante un reencuentro inesperado. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 17.29,
     cover: "/images/books/book-096.png",
     category: "Poesía",
@@ -1441,13 +1537,14 @@ export const books = [
     rating: 1.5,
     stock: 0,
     num_reviews: 850,
-    release_date: "2023-01-21"
+    release_date: "2023-01-21",
   },
   {
     id: 97,
     title: "Mientras arden las estaciones",
     author: "Pablo Serrano",
-    description: "En una isla remota, una historia de novela contemporánea sigue a sus protagonistas ante una carta que nunca debió llegar. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En una isla remota, una historia de novela contemporánea sigue a sus protagonistas ante una carta que nunca debió llegar. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 16.4,
     cover: "/images/books/book-097.png",
     category: "Novela contemporánea",
@@ -1456,13 +1553,14 @@ export const books = [
     rating: 2.0,
     stock: 53,
     num_reviews: 1356,
-    release_date: "2004-06-04"
+    release_date: "2004-06-04",
   },
   {
     id: 98,
     title: "Aquí termina el océano",
     author: "Paula Castillo",
-    description: "En una ciudad bajo tierra, una historia de fantasía sigue a sus protagonistas ante una decisión que pone a prueba su lealtad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En una ciudad bajo tierra, una historia de fantasía sigue a sus protagonistas ante una decisión que pone a prueba su lealtad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 12.78,
     cover: "/images/books/book-098.png",
     category: "Fantasía",
@@ -1471,13 +1569,14 @@ export const books = [
     rating: 1.5,
     stock: 69,
     num_reviews: 58,
-    release_date: "2011-11-15"
+    release_date: "2011-11-15",
   },
   {
     id: 99,
     title: "Si alguna vez vuelves",
     author: "Diego Molina",
-    description: "En un reino dividido, una historia de ciencia ficción sigue a sus protagonistas ante un descubrimiento que desafía lo conocido. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En un reino dividido, una historia de ciencia ficción sigue a sus protagonistas ante un descubrimiento que desafía lo conocido. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 22.5,
     cover: "/images/books/book-099.png",
     category: "Ciencia ficción",
@@ -1486,13 +1585,14 @@ export const books = [
     rating: 4.7,
     stock: 0,
     num_reviews: 1400,
-    release_date: "2018-04-26"
+    release_date: "2018-04-26",
   },
   {
     id: 100,
     title: "Por encima de las nubes",
     author: "Mateo Salcedo",
-    description: "En una universidad, una historia de misterio sigue a sus protagonistas ante un hallazgo que cambia su destino. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En una universidad, una historia de misterio sigue a sus protagonistas ante un hallazgo que cambia su destino. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 20.16,
     cover: "/images/books/book-100.png",
     category: "Misterio",
@@ -1501,13 +1601,14 @@ export const books = [
     rating: 4.6,
     stock: 18,
     num_reviews: 467,
-    release_date: "2025-09-09"
+    release_date: "2025-09-09",
   },
   {
     id: 101,
     title: "Al otro lado del invierno",
     author: "Sofía Robles",
-    description: "En una metrópolis futurista, una historia de romance sigue a sus protagonistas ante un secreto guardado durante generaciones. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En una metrópolis futurista, una historia de romance sigue a sus protagonistas ante un secreto guardado durante generaciones. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 8.46,
     cover: "/images/books/book-101.png",
     category: "Romance",
@@ -1516,13 +1617,14 @@ export const books = [
     rating: 2.1,
     stock: 61,
     num_reviews: 855,
-    release_date: "2006-02-20"
+    release_date: "2006-02-20",
   },
   {
     id: 102,
     title: "En el borde de septiembre",
     author: "Bruno Paredes",
-    description: "En un barrio antiguo, una historia de terror sigue a sus protagonistas ante una búsqueda de identidad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En un barrio antiguo, una historia de terror sigue a sus protagonistas ante una búsqueda de identidad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 13.75,
     cover: "/images/books/book-102.png",
     category: "Terror",
@@ -1531,13 +1633,14 @@ export const books = [
     rating: 2.3,
     stock: 0,
     num_reviews: 1283,
-    release_date: "2013-07-03"
+    release_date: "2013-07-03",
   },
   {
     id: 103,
     title: "Hasta que despierte la ciudad",
     author: "Inés Prieto",
-    description: "En un archivo familiar, una historia de histórica sigue a sus protagonistas ante un desafío contra el tiempo. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En un archivo familiar, una historia de histórica sigue a sus protagonistas ante un desafío contra el tiempo. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 21.01,
     cover: "/images/books/book-103.png",
     category: "Histórica",
@@ -1546,13 +1649,14 @@ export const books = [
     rating: 4.4,
     stock: 70,
     num_reviews: 77,
-    release_date: "2020-12-14"
+    release_date: "2020-12-14",
   },
   {
     id: 104,
     title: "Durante la noche más larga",
     author: "Irene Campos",
-    description: "En una estación de tren, una historia de aventura sigue a sus protagonistas ante una alianza improbable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En una estación de tren, una historia de aventura sigue a sus protagonistas ante una alianza improbable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 22.25,
     cover: "/images/books/book-104.png",
     category: "Aventura",
@@ -1561,13 +1665,14 @@ export const books = [
     rating: 4.8,
     stock: 65,
     num_reviews: 543,
-    release_date: "2001-05-25"
+    release_date: "2001-05-25",
   },
   {
     id: 105,
     title: "Donde empieza el desierto",
     author: "Adrián Vega",
-    description: "En un valle entre montañas, una historia de juvenil sigue a sus protagonistas ante una desaparición inexplicable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En un valle entre montañas, una historia de juvenil sigue a sus protagonistas ante una desaparición inexplicable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 15.45,
     cover: "/images/books/book-105.png",
     category: "Juvenil",
@@ -1576,13 +1681,14 @@ export const books = [
     rating: 3.1,
     stock: 0,
     num_reviews: 650,
-    release_date: "2008-10-08"
+    release_date: "2008-10-08",
   },
   {
     id: 106,
     title: "Cuando el río cambió de nombre",
     author: "Carla Fuentes",
-    description: "En una biblioteca abandonada, una historia de ensayo sigue a sus protagonistas ante un reencuentro inesperado. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En una biblioteca abandonada, una historia de ensayo sigue a sus protagonistas ante un reencuentro inesperado. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 9.19,
     cover: "/images/books/book-106.png",
     category: "Ensayo",
@@ -1591,13 +1697,14 @@ export const books = [
     rating: 4.4,
     stock: 80,
     num_reviews: 497,
-    release_date: "2015-03-19"
+    release_date: "2015-03-19",
   },
   {
     id: 107,
     title: "Antes de abrir la caja",
     author: "Lucía Ferrer",
-    description: "En una expedición científica, una historia de biografía sigue a sus protagonistas ante una carta que nunca debió llegar. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En una expedición científica, una historia de biografía sigue a sus protagonistas ante una carta que nunca debió llegar. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 18.3,
     cover: "/images/books/book-107.png",
     category: "Biografía",
@@ -1606,13 +1713,14 @@ export const books = [
     rating: 4.9,
     stock: 65,
     num_reviews: 308,
-    release_date: "2022-08-02"
+    release_date: "2022-08-02",
   },
   {
     id: 108,
     title: "Mientras la tierra respira",
     author: "Álvaro Medina",
-    description: "En un pueblo costero, una historia de poesía sigue a sus protagonistas ante una decisión que pone a prueba su lealtad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En un pueblo costero, una historia de poesía sigue a sus protagonistas ante una decisión que pone a prueba su lealtad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 28.35,
     cover: "/images/books/book-108.png",
     category: "Poesía",
@@ -1621,13 +1729,14 @@ export const books = [
     rating: 4.6,
     stock: 0,
     num_reviews: 817,
-    release_date: "2003-01-13"
+    release_date: "2003-01-13",
   },
   {
     id: 109,
     title: "Después de la tormenta roja",
     author: "Alicia Romero",
-    description: "En una isla remota, una historia de novela contemporánea sigue a sus protagonistas ante un descubrimiento que desafía lo conocido. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En una isla remota, una historia de novela contemporánea sigue a sus protagonistas ante un descubrimiento que desafía lo conocido. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 23.51,
     cover: "/images/books/book-109.png",
     category: "Novela contemporánea",
@@ -1636,13 +1745,14 @@ export const books = [
     rating: 2.4,
     stock: 29,
     num_reviews: 1150,
-    release_date: "2010-06-24"
+    release_date: "2010-06-24",
   },
   {
     id: 110,
     title: "Si el tiempo nos encuentra",
     author: "Raúl Ortega",
-    description: "En una ciudad bajo tierra, una historia de fantasía sigue a sus protagonistas ante un hallazgo que cambia su destino. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En una ciudad bajo tierra, una historia de fantasía sigue a sus protagonistas ante un hallazgo que cambia su destino. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 26.19,
     cover: "/images/books/book-110.png",
     category: "Fantasía",
@@ -1651,13 +1761,14 @@ export const books = [
     rating: 2.4,
     stock: 25,
     num_reviews: 767,
-    release_date: "2017-11-07"
+    release_date: "2017-11-07",
   },
   {
     id: 111,
     title: "Donde no llega la luz",
     author: "Sergio Llorente",
-    description: "En un reino dividido, una historia de ciencia ficción sigue a sus protagonistas ante un secreto guardado durante generaciones. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En un reino dividido, una historia de ciencia ficción sigue a sus protagonistas ante un secreto guardado durante generaciones. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 15.85,
     cover: "/images/books/book-111.png",
     category: "Ciencia ficción",
@@ -1666,13 +1777,14 @@ export const books = [
     rating: 3.5,
     stock: 0,
     num_reviews: 1123,
-    release_date: "2024-04-18"
+    release_date: "2024-04-18",
   },
   {
     id: 112,
     title: "En la víspera del silencio",
     author: "Marina Soler",
-    description: "En una universidad, una historia de misterio sigue a sus protagonistas ante una búsqueda de identidad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En una universidad, una historia de misterio sigue a sus protagonistas ante una búsqueda de identidad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 25.8,
     cover: "/images/books/book-112.png",
     category: "Misterio",
@@ -1681,13 +1793,14 @@ export const books = [
     rating: 4.6,
     stock: 74,
     num_reviews: 639,
-    release_date: "2005-09-01"
+    release_date: "2005-09-01",
   },
   {
     id: 113,
     title: "Hasta el último latido",
     author: "Tomás Cabrera",
-    description: "En una metrópolis futurista, una historia de romance sigue a sus protagonistas ante un desafío contra el tiempo. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En una metrópolis futurista, una historia de romance sigue a sus protagonistas ante un desafío contra el tiempo. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 12.08,
     cover: "/images/books/book-113.png",
     category: "Romance",
@@ -1696,13 +1809,14 @@ export const books = [
     rating: 3.5,
     stock: 19,
     num_reviews: 992,
-    release_date: "2012-02-12"
+    release_date: "2012-02-12",
   },
   {
     id: 114,
     title: "Cuando desaparezca la niebla",
     author: "Daniel Rivas",
-    description: "En un barrio antiguo, una historia de terror sigue a sus protagonistas ante una alianza improbable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En un barrio antiguo, una historia de terror sigue a sus protagonistas ante una alianza improbable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 27.61,
     cover: "/images/books/book-114.png",
     category: "Terror",
@@ -1711,13 +1825,14 @@ export const books = [
     rating: 4.8,
     stock: 0,
     num_reviews: 1071,
-    release_date: "2019-07-23"
+    release_date: "2019-07-23",
   },
   {
     id: 115,
     title: "Al final de la avenida",
     author: "Nuria Beltrán",
-    description: "En un archivo familiar, una historia de histórica sigue a sus protagonistas ante una desaparición inexplicable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En un archivo familiar, una historia de histórica sigue a sus protagonistas ante una desaparición inexplicable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 23.4,
     cover: "/images/books/book-115.png",
     category: "Histórica",
@@ -1726,13 +1841,14 @@ export const books = [
     rating: 4.2,
     stock: 81,
     num_reviews: 353,
-    release_date: "2026-12-06"
+    release_date: "2026-12-06",
   },
   {
     id: 116,
     title: "Mientras caen las estrellas",
     author: "Javier Lozano",
-    description: "En una estación de tren, una historia de aventura sigue a sus protagonistas ante un reencuentro inesperado. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En una estación de tren, una historia de aventura sigue a sus protagonistas ante un reencuentro inesperado. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 9.8,
     cover: "/images/books/book-116.png",
     category: "Aventura",
@@ -1741,13 +1857,14 @@ export const books = [
     rating: 2.5,
     stock: 33,
     num_reviews: 282,
-    release_date: "2007-05-17"
+    release_date: "2007-05-17",
   },
   {
     id: 117,
     title: "Después de cerrar los ojos",
     author: "Marta Galindo",
-    description: "En un valle entre montañas, una historia de juvenil sigue a sus protagonistas ante una carta que nunca debió llegar. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En un valle entre montañas, una historia de juvenil sigue a sus protagonistas ante una carta que nunca debió llegar. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 23.67,
     cover: "/images/books/book-117.png",
     category: "Juvenil",
@@ -1756,13 +1873,14 @@ export const books = [
     rating: 1.4,
     stock: 0,
     num_reviews: 37,
-    release_date: "2014-10-28"
+    release_date: "2014-10-28",
   },
   {
     id: 118,
     title: "Antes del primer deshielo",
     author: "Elena Vidal",
-    description: "En una biblioteca abandonada, una historia de ensayo sigue a sus protagonistas ante una decisión que pone a prueba su lealtad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En una biblioteca abandonada, una historia de ensayo sigue a sus protagonistas ante una decisión que pone a prueba su lealtad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 19.69,
     cover: "/images/books/book-118.png",
     category: "Ensayo",
@@ -1771,13 +1889,14 @@ export const books = [
     rating: 4.4,
     stock: 74,
     num_reviews: 628,
-    release_date: "2021-03-11"
+    release_date: "2021-03-11",
   },
   {
     id: 119,
     title: "Donde crecen los relojes",
     author: "Hugo Navarro",
-    description: "En una expedición científica, una historia de biografía sigue a sus protagonistas ante un descubrimiento que desafía lo conocido. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En una expedición científica, una historia de biografía sigue a sus protagonistas ante un descubrimiento que desafía lo conocido. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 20.55,
     cover: "/images/books/book-119.png",
     category: "Biografía",
@@ -1786,13 +1905,14 @@ export const books = [
     rating: 4.8,
     stock: 48,
     num_reviews: 1103,
-    release_date: "2002-08-22"
+    release_date: "2002-08-22",
   },
   {
     id: 120,
     title: "Si mañana no amanece",
     author: "Eva Márquez",
-    description: "En un pueblo costero, una historia de poesía sigue a sus protagonistas ante un hallazgo que cambia su destino. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En un pueblo costero, una historia de poesía sigue a sus protagonistas ante un hallazgo que cambia su destino. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 29.14,
     cover: "/images/books/book-120.png",
     category: "Poesía",
@@ -1801,13 +1921,14 @@ export const books = [
     rating: 3.1,
     stock: 0,
     num_reviews: 1319,
-    release_date: "2009-01-05"
+    release_date: "2009-01-05",
   },
   {
     id: 121,
     title: "Amapolas de hierro",
     author: "Clara Montes",
-    description: "En una isla remota, una historia de novela contemporánea sigue a sus protagonistas ante un secreto guardado durante generaciones. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En una isla remota, una historia de novela contemporánea sigue a sus protagonistas ante un secreto guardado durante generaciones. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 22.51,
     cover: "/images/books/book-121.png",
     category: "Novela contemporánea",
@@ -1816,13 +1937,14 @@ export const books = [
     rating: 4.9,
     stock: 13,
     num_reviews: 175,
-    release_date: "2016-06-16"
+    release_date: "2016-06-16",
   },
   {
     id: 122,
     title: "Noviembre sin testigos",
     author: "Pablo Serrano",
-    description: "En una ciudad bajo tierra, una historia de fantasía sigue a sus protagonistas ante una búsqueda de identidad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En una ciudad bajo tierra, una historia de fantasía sigue a sus protagonistas ante una búsqueda de identidad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 11.07,
     cover: "/images/books/book-122.png",
     category: "Fantasía",
@@ -1831,13 +1953,14 @@ export const books = [
     rating: 2.6,
     stock: 70,
     num_reviews: 535,
-    release_date: "2023-11-27"
+    release_date: "2023-11-27",
   },
   {
     id: 123,
     title: "Satélites de papel",
     author: "Paula Castillo",
-    description: "En un reino dividido, una historia de ciencia ficción sigue a sus protagonistas ante un desafío contra el tiempo. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En un reino dividido, una historia de ciencia ficción sigue a sus protagonistas ante un desafío contra el tiempo. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 14.78,
     cover: "/images/books/book-123.png",
     category: "Ciencia ficción",
@@ -1846,13 +1969,14 @@ export const books = [
     rating: 3.9,
     stock: 0,
     num_reviews: 1356,
-    release_date: "2004-04-10"
+    release_date: "2004-04-10",
   },
   {
     id: 124,
     title: "El expediente Boreal",
     author: "Diego Molina",
-    description: "En una universidad, una historia de misterio sigue a sus protagonistas ante una alianza improbable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En una universidad, una historia de misterio sigue a sus protagonistas ante una alianza improbable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 25.27,
     cover: "/images/books/book-124.png",
     category: "Misterio",
@@ -1861,13 +1985,14 @@ export const books = [
     rating: 1.6,
     stock: 37,
     num_reviews: 604,
-    release_date: "2011-09-21"
+    release_date: "2011-09-21",
   },
   {
     id: 125,
     title: "La noche número trece",
     author: "Mateo Salcedo",
-    description: "En una metrópolis futurista, una historia de romance sigue a sus protagonistas ante una desaparición inexplicable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En una metrópolis futurista, una historia de romance sigue a sus protagonistas ante una desaparición inexplicable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 19.86,
     cover: "/images/books/book-125.png",
     category: "Romance",
@@ -1876,13 +2001,14 @@ export const books = [
     rating: 2.4,
     stock: 49,
     num_reviews: 386,
-    release_date: "2018-02-04"
+    release_date: "2018-02-04",
   },
   {
     id: 126,
     title: "Tinta y mercurio",
     author: "Sofía Robles",
-    description: "En un barrio antiguo, una historia de terror sigue a sus protagonistas ante un reencuentro inesperado. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En un barrio antiguo, una historia de terror sigue a sus protagonistas ante un reencuentro inesperado. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 29.42,
     cover: "/images/books/book-126.png",
     category: "Terror",
@@ -1891,13 +2017,14 @@ export const books = [
     rating: 3.5,
     stock: 0,
     num_reviews: 1240,
-    release_date: "2025-07-15"
+    release_date: "2025-07-15",
   },
   {
     id: 127,
     title: "Una habitación para nadie",
     author: "Bruno Paredes",
-    description: "En un archivo familiar, una historia de histórica sigue a sus protagonistas ante una carta que nunca debió llegar. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En un archivo familiar, una historia de histórica sigue a sus protagonistas ante una carta que nunca debió llegar. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 22.2,
     cover: "/images/books/book-127.png",
     category: "Histórica",
@@ -1906,13 +2033,14 @@ export const books = [
     rating: 4.8,
     stock: 45,
     num_reviews: 1100,
-    release_date: "2006-12-26"
+    release_date: "2006-12-26",
   },
   {
     id: 128,
     title: "Horizonte de cobre",
     author: "Inés Prieto",
-    description: "En una estación de tren, una historia de aventura sigue a sus protagonistas ante una decisión que pone a prueba su lealtad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En una estación de tren, una historia de aventura sigue a sus protagonistas ante una decisión que pone a prueba su lealtad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 11.71,
     cover: "/images/books/book-128.png",
     category: "Aventura",
@@ -1921,13 +2049,14 @@ export const books = [
     rating: 3.1,
     stock: 22,
     num_reviews: 644,
-    release_date: "2013-05-09"
+    release_date: "2013-05-09",
   },
   {
     id: 129,
     title: "El club de las sombras largas",
     author: "Irene Campos",
-    description: "En un valle entre montañas, una historia de juvenil sigue a sus protagonistas ante un descubrimiento que desafía lo conocido. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En un valle entre montañas, una historia de juvenil sigue a sus protagonistas ante un descubrimiento que desafía lo conocido. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 19.81,
     cover: "/images/books/book-129.png",
     category: "Juvenil",
@@ -1936,13 +2065,14 @@ export const books = [
     rating: 1.7,
     stock: 0,
     num_reviews: 238,
-    release_date: "2020-10-20"
+    release_date: "2020-10-20",
   },
   {
     id: 130,
     title: "Peces en el desván",
     author: "Adrián Vega",
-    description: "En una biblioteca abandonada, una historia de ensayo sigue a sus protagonistas ante un hallazgo que cambia su destino. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En una biblioteca abandonada, una historia de ensayo sigue a sus protagonistas ante un hallazgo que cambia su destino. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 19.28,
     cover: "/images/books/book-130.png",
     category: "Ensayo",
@@ -1951,13 +2081,14 @@ export const books = [
     rating: 4.5,
     stock: 82,
     num_reviews: 4,
-    release_date: "2001-03-03"
+    release_date: "2001-03-03",
   },
   {
     id: 131,
     title: "El cuaderno de Ámbar",
     author: "Carla Fuentes",
-    description: "En una expedición científica, una historia de biografía sigue a sus protagonistas ante un secreto guardado durante generaciones. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En una expedición científica, una historia de biografía sigue a sus protagonistas ante un secreto guardado durante generaciones. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 26.47,
     cover: "/images/books/book-131.png",
     category: "Biografía",
@@ -1966,13 +2097,14 @@ export const books = [
     rating: 1.3,
     stock: 38,
     num_reviews: 442,
-    release_date: "2008-08-14"
+    release_date: "2008-08-14",
   },
   {
     id: 132,
     title: "Una mentira diminuta",
     author: "Lucía Ferrer",
-    description: "En un pueblo costero, una historia de poesía sigue a sus protagonistas ante una búsqueda de identidad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En un pueblo costero, una historia de poesía sigue a sus protagonistas ante una búsqueda de identidad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 19.66,
     cover: "/images/books/book-132.png",
     category: "Poesía",
@@ -1981,13 +2113,14 @@ export const books = [
     rating: 3.4,
     stock: 0,
     num_reviews: 508,
-    release_date: "2015-01-25"
+    release_date: "2015-01-25",
   },
   {
     id: 133,
     title: "La segunda luna",
     author: "Álvaro Medina",
-    description: "En una isla remota, una historia de novela contemporánea sigue a sus protagonistas ante un desafío contra el tiempo. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En una isla remota, una historia de novela contemporánea sigue a sus protagonistas ante un desafío contra el tiempo. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 10.73,
     cover: "/images/books/book-133.png",
     category: "Novela contemporánea",
@@ -1996,13 +2129,14 @@ export const books = [
     rating: 4.9,
     stock: 62,
     num_reviews: 219,
-    release_date: "2022-06-08"
+    release_date: "2022-06-08",
   },
   {
     id: 134,
     title: "Náufragos de la memoria",
     author: "Alicia Romero",
-    description: "En una ciudad bajo tierra, una historia de fantasía sigue a sus protagonistas ante una alianza improbable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En una ciudad bajo tierra, una historia de fantasía sigue a sus protagonistas ante una alianza improbable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 27.18,
     cover: "/images/books/book-134.png",
     category: "Fantasía",
@@ -2011,13 +2145,14 @@ export const books = [
     rating: 3.9,
     stock: 48,
     num_reviews: 537,
-    release_date: "2003-11-19"
+    release_date: "2003-11-19",
   },
   {
     id: 135,
     title: "Los zapatos de Saturno",
     author: "Raúl Ortega",
-    description: "En un reino dividido, una historia de ciencia ficción sigue a sus protagonistas ante una desaparición inexplicable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En un reino dividido, una historia de ciencia ficción sigue a sus protagonistas ante una desaparición inexplicable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 21.52,
     cover: "/images/books/book-135.png",
     category: "Ciencia ficción",
@@ -2026,13 +2161,14 @@ export const books = [
     rating: 3.6,
     stock: 0,
     num_reviews: 712,
-    release_date: "2010-04-02"
+    release_date: "2010-04-02",
   },
   {
     id: 136,
     title: "Cuarenta inviernos",
     author: "Sergio Llorente",
-    description: "En una universidad, una historia de misterio sigue a sus protagonistas ante un reencuentro inesperado. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En una universidad, una historia de misterio sigue a sus protagonistas ante un reencuentro inesperado. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 18.39,
     cover: "/images/books/book-136.png",
     category: "Misterio",
@@ -2041,13 +2177,14 @@ export const books = [
     rating: 3.0,
     stock: 71,
     num_reviews: 1062,
-    release_date: "2017-09-13"
+    release_date: "2017-09-13",
   },
   {
     id: 137,
     title: "El faro de los imposibles",
     author: "Marina Soler",
-    description: "En una metrópolis futurista, una historia de romance sigue a sus protagonistas ante una carta que nunca debió llegar. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En una metrópolis futurista, una historia de romance sigue a sus protagonistas ante una carta que nunca debió llegar. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 13.38,
     cover: "/images/books/book-137.png",
     category: "Romance",
@@ -2056,13 +2193,14 @@ export const books = [
     rating: 2.4,
     stock: 58,
     num_reviews: 1198,
-    release_date: "2024-02-24"
+    release_date: "2024-02-24",
   },
   {
     id: 138,
     title: "La llave de Mercurio",
     author: "Tomás Cabrera",
-    description: "En un barrio antiguo, una historia de terror sigue a sus protagonistas ante una decisión que pone a prueba su lealtad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En un barrio antiguo, una historia de terror sigue a sus protagonistas ante una decisión que pone a prueba su lealtad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 15.54,
     cover: "/images/books/book-138.png",
     category: "Terror",
@@ -2071,13 +2209,14 @@ export const books = [
     rating: 1.3,
     stock: 0,
     num_reviews: 179,
-    release_date: "2005-07-07"
+    release_date: "2005-07-07",
   },
   {
     id: 139,
     title: "Una voz en la escalera",
     author: "Daniel Rivas",
-    description: "En un archivo familiar, una historia de histórica sigue a sus protagonistas ante un descubrimiento que desafía lo conocido. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En un archivo familiar, una historia de histórica sigue a sus protagonistas ante un descubrimiento que desafía lo conocido. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 25.74,
     cover: "/images/books/book-139.png",
     category: "Histórica",
@@ -2086,13 +2225,14 @@ export const books = [
     rating: 4.1,
     stock: 33,
     num_reviews: 1355,
-    release_date: "2012-12-18"
+    release_date: "2012-12-18",
   },
   {
     id: 140,
     title: "Las cenizas de Orión",
     author: "Nuria Beltrán",
-    description: "En una estación de tren, una historia de aventura sigue a sus protagonistas ante un hallazgo que cambia su destino. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En una estación de tren, una historia de aventura sigue a sus protagonistas ante un hallazgo que cambia su destino. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 12.92,
     cover: "/images/books/book-140.png",
     category: "Aventura",
@@ -2101,13 +2241,14 @@ export const books = [
     rating: 2.3,
     stock: 64,
     num_reviews: 1150,
-    release_date: "2019-05-01"
+    release_date: "2019-05-01",
   },
   {
     id: 141,
     title: "El reloj de las mariposas",
     author: "Javier Lozano",
-    description: "En un valle entre montañas, una historia de juvenil sigue a sus protagonistas ante un secreto guardado durante generaciones. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En un valle entre montañas, una historia de juvenil sigue a sus protagonistas ante un secreto guardado durante generaciones. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 15.25,
     cover: "/images/books/book-141.png",
     category: "Juvenil",
@@ -2116,13 +2257,14 @@ export const books = [
     rating: 4.6,
     stock: 0,
     num_reviews: 1345,
-    release_date: "2026-10-12"
+    release_date: "2026-10-12",
   },
   {
     id: 142,
     title: "El valle de las campanas",
     author: "Marta Galindo",
-    description: "En una biblioteca abandonada, una historia de ensayo sigue a sus protagonistas ante una búsqueda de identidad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En una biblioteca abandonada, una historia de ensayo sigue a sus protagonistas ante una búsqueda de identidad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 26.81,
     cover: "/images/books/book-142.png",
     category: "Ensayo",
@@ -2131,13 +2273,14 @@ export const books = [
     rating: 2.6,
     stock: 22,
     num_reviews: 402,
-    release_date: "2007-03-23"
+    release_date: "2007-03-23",
   },
   {
     id: 143,
     title: "Las huellas del viento",
     author: "Elena Vidal",
-    description: "En una expedición científica, una historia de biografía sigue a sus protagonistas ante un desafío contra el tiempo. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En una expedición científica, una historia de biografía sigue a sus protagonistas ante un desafío contra el tiempo. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 25.69,
     cover: "/images/books/book-143.png",
     category: "Biografía",
@@ -2146,13 +2289,14 @@ export const books = [
     rating: 1.9,
     stock: 44,
     num_reviews: 717,
-    release_date: "2014-08-06"
+    release_date: "2014-08-06",
   },
   {
     id: 144,
     title: "El mapa de las mareas negras",
     author: "Hugo Navarro",
-    description: "En un pueblo costero, una historia de poesía sigue a sus protagonistas ante una alianza improbable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En un pueblo costero, una historia de poesía sigue a sus protagonistas ante una alianza improbable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 16.96,
     cover: "/images/books/book-144.png",
     category: "Poesía",
@@ -2161,13 +2305,14 @@ export const books = [
     rating: 4.2,
     stock: 0,
     num_reviews: 781,
-    release_date: "2021-01-17"
+    release_date: "2021-01-17",
   },
   {
     id: 145,
     title: "La fórmula de Alba",
     author: "Eva Márquez",
-    description: "En una isla remota, una historia de novela contemporánea sigue a sus protagonistas ante una desaparición inexplicable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En una isla remota, una historia de novela contemporánea sigue a sus protagonistas ante una desaparición inexplicable. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 12.63,
     cover: "/images/books/book-145.png",
     category: "Novela contemporánea",
@@ -2176,13 +2321,14 @@ export const books = [
     rating: 2.8,
     stock: 72,
     num_reviews: 1345,
-    release_date: "2002-06-28"
+    release_date: "2002-06-28",
   },
   {
     id: 146,
     title: "El último observatorio",
     author: "Clara Montes",
-    description: "En una ciudad bajo tierra, una historia de fantasía sigue a sus protagonistas ante un reencuentro inesperado. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En una ciudad bajo tierra, una historia de fantasía sigue a sus protagonistas ante un reencuentro inesperado. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 24.14,
     cover: "/images/books/book-146.png",
     category: "Fantasía",
@@ -2191,13 +2337,14 @@ export const books = [
     rating: 2.7,
     stock: 42,
     num_reviews: 241,
-    release_date: "2009-11-11"
+    release_date: "2009-11-11",
   },
   {
     id: 147,
     title: "La sombra del violín",
     author: "Pablo Serrano",
-    description: "En un reino dividido, una historia de ciencia ficción sigue a sus protagonistas ante una carta que nunca debió llegar. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En un reino dividido, una historia de ciencia ficción sigue a sus protagonistas ante una carta que nunca debió llegar. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 14.99,
     cover: "/images/books/book-147.png",
     category: "Ciencia ficción",
@@ -2206,13 +2353,14 @@ export const books = [
     rating: 4.4,
     stock: 0,
     num_reviews: 910,
-    release_date: "2016-04-22"
+    release_date: "2016-04-22",
   },
   {
     id: 148,
     title: "El jardín de los eclipses",
     author: "Paula Castillo",
-    description: "En una universidad, una historia de misterio sigue a sus protagonistas ante una decisión que pone a prueba su lealtad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En una universidad, una historia de misterio sigue a sus protagonistas ante una decisión que pone a prueba su lealtad. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 13.75,
     cover: "/images/books/book-148.png",
     category: "Misterio",
@@ -2221,13 +2369,14 @@ export const books = [
     rating: 3.2,
     stock: 34,
     num_reviews: 479,
-    release_date: "2023-09-05"
+    release_date: "2023-09-05",
   },
   {
     id: 149,
     title: "El caso de la calle Olmo",
     author: "Diego Molina",
-    description: "En una metrópolis futurista, una historia de romance sigue a sus protagonistas ante un descubrimiento que desafía lo conocido. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En una metrópolis futurista, una historia de romance sigue a sus protagonistas ante un descubrimiento que desafía lo conocido. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 15.25,
     cover: "/images/books/book-149.png",
     category: "Romance",
@@ -2236,13 +2385,14 @@ export const books = [
     rating: 1.6,
     stock: 15,
     num_reviews: 548,
-    release_date: "2004-02-16"
+    release_date: "2004-02-16",
   },
   {
     id: 150,
     title: "La habitación del horizonte",
     author: "Mateo Salcedo",
-    description: "En un barrio antiguo, una historia de terror sigue a sus protagonistas ante un hallazgo que cambia su destino. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
+    description:
+      "En un barrio antiguo, una historia de terror sigue a sus protagonistas ante un hallazgo que cambia su destino. Una narración sobre las elecciones personales, los vínculos y sus consecuencias.",
     price: 14.41,
     cover: "/images/books/book-150.png",
     category: "Terror",
@@ -2251,8 +2401,8 @@ export const books = [
     rating: 2.8,
     stock: 0,
     num_reviews: 821,
-    release_date: "2011-07-27"
-  }
+    release_date: "2011-07-27",
+  },
 ];
 
 export default books;
