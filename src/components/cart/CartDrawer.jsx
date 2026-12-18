@@ -89,13 +89,9 @@ export default function CartDrawer({ open, onClose }) {
                 <span>Total</span>
                 <strong>{totalPrice.toFixed(2)} &#8364;</strong>
               </p>
-              <button
-                className="button button--secondary"
-                type="button"
-                onClick={clearCart}
-              >
+              <Button variant="secondary" onClick={clearCart}>
                 Vaciar carrito
-              </button>
+              </Button>
               <Link className="button" to="/checkout" onClick={onClose}>
                 Continuar con la compra
               </Link>

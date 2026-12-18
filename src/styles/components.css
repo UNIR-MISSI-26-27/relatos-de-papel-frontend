@@ -1081,11 +1081,22 @@
   padding: 0 var(--space-1);
 }
 
+.cart-item__stock-note {
+  grid-column: 2 / -1;
+  margin: 0;
+  color: var(--color-warning);
+  font-size: var(--text-label-md);
+}
+
 @media (max-width: 25rem) {
   .cart-item {
     grid-template-areas:
       "cover info total"
       "quantity quantity remove";
+  }
+
+  .cart-item__stock-note {
+    grid-column: 1 / -1;
   }
 }
 

@@ -4,7 +4,7 @@ import { useCart } from "../hooks/useCart.js";
 import { useAuth } from "../hooks/useAuth.js";
 import { orderService } from "../services/orderService.js";
 import { useEffect, useRef, useState } from "react";
-import { Button, Input, Modal } from "../components/common/index.js";
+import { Alert, Button, Input, Modal } from "../components/common/index.js";
 import CartItem from "../components/cart/CartItem.jsx";
 
 const DEMO_COUPON_CODE = "PAPEL10";
@@ -366,7 +366,9 @@ export default function CheckoutPage() {
                 >
                   {isDelivery ? "Volver al carrito" : "Volver a entrega"}
                 </Button>
-                {!isDelivery && orderError && <p role="alert">{orderError}</p>}
+                {!isDelivery && orderError && (
+                  <Alert variant="error">{orderError}</Alert>
+                )}
                 {!isDelivery && (
                   <div className="checkout-payment-options">
                     <Button
