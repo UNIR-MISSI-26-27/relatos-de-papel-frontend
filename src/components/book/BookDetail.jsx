@@ -8,6 +8,7 @@ import {
 import { Link } from "react-router-dom";
 import { Button } from "../common/index.js";
 import { useCart } from "../../hooks/useCart.js";
+import { getMaxQuantity } from "../../utils/cartRules.js";
 
 const formats = [
   {
@@ -54,7 +55,7 @@ function BookCover({ book }) {
 }
 
 export default function BookDetail({ book }) {
-  const { addToCart } = useCart();
+  const { addToCart, items } = useCart();
   const bookId = String(book.id);
   const [selection, setSelection] = useState({
     bookId,
@@ -64,13 +65,23 @@ export default function BookDetail({ book }) {
   const selectedFormat = selection.bookId === bookId ? selection.format : "";
   const addedToCart = selection.bookId === bookId && selection.added;
   const physicalOutOfStock = selectedFormat === "physical" && book.stock <= 0;
+  // Valores derivados del carrito: el botón se actualiza en cuanto cambia `items`.
+  const maxQuantity = getMaxQuantity(book, selectedFormat);
+  const quantityInCart =
+    items.find(
+      (item) => item.book.id === book.id && item.format === selectedFormat,
+    )?.quantity ?? 0;
+  const reachedCartLimit =
+    Boolean(selectedFormat) &&
+    !physicalOutOfStock &&
+    quantityInCart >= maxQuantity;
   const rating = book.rating.toLocaleString("es-ES", {
     minimumFractionDigits: 1,
     maximumFractionDigits: 1,
   });
 
   const handleAddToCart = () => {
-    if (!selectedFormat || physicalOutOfStock) return;
+    if (!selectedFormat || physicalOutOfStock || reachedCartLimit) return;
     addToCart(book, selectedFormat);
     setSelection({ bookId, format: selectedFormat, added: true });
   };
@@ -170,13 +181,17 @@ export default function BookDetail({ book }) {
               <Button
                 type="button"
                 className="book-page__add-button"
-                disabled={!selectedFormat || physicalOutOfStock}
+                disabled={
+                  !selectedFormat || physicalOutOfStock || reachedCartLimit
+                }
                 onClick={handleAddToCart}
               >
                 <ShoppingCart size={18} aria-hidden="true" />
                 {physicalOutOfStock
                   ? "Sin stock disponible"
-                  : "Añadir al carrito"}
+                  : reachedCartLimit
+                    ? "Máximo en el carrito"
+                    : "Añadir al carrito"}
               </Button>
               <Link
                 className="button button--secondary book-page__cart-link"
@@ -203,15 +218,29 @@ export default function BookDetail({ book }) {
             </div>
           )}
 
-          {addedToCart && (
+          {reachedCartLimit ? (
             <div
-              className="book-page__alert book-page__alert--success"
+              className="book-page__alert book-page__alert--warning"
               role="status"
             >
-              <CheckCircle2 size={20} aria-hidden="true" />
-              <p>Libro añadido correctamente al carrito de compra.</p>
+              <AlertCircle size={20} aria-hidden="true" />
+              <p>
+                Todas las unidades disponibles (
+                {quantityInCart}).
+              </p>
               <Link to="/checkout">Continuar con la compra</Link>
             </div>
+          ) : (
+            addedToCart && (
+              <div
+                className="book-page__alert book-page__alert--success"
+                role="status"
+              >
+                <CheckCircle2 size={20} aria-hidden="true" />
+                <p>Libro añadido correctamente al carrito.</p>
+                <Link to="/checkout">Continuar con la compra</Link>
+              </div>
+            )
           )}
         </div>
       </section>

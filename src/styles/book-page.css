@@ -286,6 +286,13 @@
   color: var(--color-on-success-container);
 }
 
+.book-page__alert--warning {
+  align-items: center;
+  border-color: var(--color-warning);
+  background-color: var(--color-warning-container);
+  color: var(--color-on-warning-container);
+}
+
 .book-page__alert p {
   margin: 0;
   font-size: var(--text-body-md);

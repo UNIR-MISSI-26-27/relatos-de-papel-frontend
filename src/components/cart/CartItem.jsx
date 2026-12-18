@@ -2,6 +2,7 @@ import { useState } from "react";
 import { BookOpen, Trash2 } from "lucide-react";
 import { Link } from "react-router-dom";
 import { Button } from "../common/index.js";
+import { getMaxQuantity } from "../../utils/cartRules.js";
 
 const currency = new Intl.NumberFormat("es-ES", {
   style: "currency",
@@ -23,6 +24,8 @@ export default function CartItem({
 }) {
   const [imageUnavailable, setImageUnavailable] = useState(!book.cover);
   const formatLabel = FORMAT_LABELS[format] ?? null;
+  const maxQuantity = getMaxQuantity(book, format);
+  const isAtMax = quantity >= maxQuantity;
 
   return (
     <li className="cart-item">
@@ -70,11 +73,21 @@ export default function CartItem({
           size="sm"
           variant="ghost"
           aria-label={`Aumentar cantidad de ${book.title}`}
+          title={isAtMax ? `Máximo disponible: ${maxQuantity}` : undefined}
+          disabled={isAtMax}
           onClick={() => updateQuantity(book.id, quantity + 1, format)}
         >
           +
         </Button>
       </div>
+      {isAtMax && (
+        <p className="cart-item__stock-note">
+          Solo{" "}
+          {maxQuantity === 1
+            ? "queda 1 unidad"
+            : `quedan ${maxQuantity} unidades`}
+        </p>
+      )}
       <Button
         className="cart-item__remove"
         size="sm"
