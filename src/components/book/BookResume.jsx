@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { BookOpen } from "lucide-react";
 import { Link } from "react-router-dom";
+import { Badge } from "../common/index.js";
 
 const formatPrice = (price) =>
   new Intl.NumberFormat("es-ES", {
@@ -30,14 +31,10 @@ export default function BookResume({ book }) {
         )}
       </Link>
       <div className="catalog-book__meta">
-        <span className="badge badge--neutral">{book.category}</span>
-        <span
-          className={`badge ${
-            book.stock > 0 ? "badge--success" : "badge--error"
-          }`}
-        >
+        <Badge variant="neutral">{book.category}</Badge>
+        <Badge variant={book.stock > 0 ? "success" : "error"}>
           {book.stock > 0 ? "Disponible" : "Agotado"}
-        </span>
+        </Badge>
       </div>
       <div className="catalog-book__details">
         <h2 className="text-title-lg">

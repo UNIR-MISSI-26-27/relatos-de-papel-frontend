@@ -1,12 +1,7 @@
 import { useState } from "react";
-import {
-  AlertCircle,
-  BookOpen,
-  CheckCircle2,
-  ShoppingCart,
-} from "lucide-react";
+import { BookOpen, ShoppingCart } from "lucide-react";
 import { Link } from "react-router-dom";
-import { Button } from "../common/index.js";
+import { Alert, Badge, Button } from "../common/index.js";
 import { useCart } from "../../hooks/useCart.js";
 
 const formats = [
@@ -93,18 +88,14 @@ export default function BookDetail({ book }) {
 
         <div className="book-page__details">
           <div className="book-page__meta">
-            <span className="badge badge--neutral">{book.category}</span>
-            <span
-              className={`badge ${
-                book.stock > 0 ? "badge--success" : "badge--error"
-              }`}
-            >
+            <Badge variant="neutral">{book.category}</Badge>
+            <Badge variant={book.stock > 0 ? "success" : "error"}>
               {book.stock > 0
                 ? `En stock (${book.stock} ${
                     book.stock === 1 ? "unidad" : "unidades"
                   })`
                 : "Agotado (0 unidades)"}
-            </span>
+            </Badge>
           </div>
 
           <header className="book-page__heading">
@@ -188,30 +179,19 @@ export default function BookDetail({ book }) {
           </div>
 
           {physicalOutOfStock && (
-            <div
-              className="book-page__alert book-page__alert--error"
-              role="alert"
-            >
-              <AlertCircle size={20} aria-hidden="true" />
-              <div>
-                <strong>Producto temporalmente agotado</strong>
-                <p>
-                  No es posible añadir este ejemplar físico al carrito en este
-                  momento. Selecciona la edición digital si está disponible.
-                </p>
-              </div>
-            </div>
+            <Alert variant="error" title="Producto temporalmente agotado">
+              No es posible añadir este ejemplar físico al carrito en este
+              momento. Selecciona la edición digital si está disponible.
+            </Alert>
           )}
 
           {addedToCart && (
-            <div
-              className="book-page__alert book-page__alert--success"
-              role="status"
-            >
-              <CheckCircle2 size={20} aria-hidden="true" />
-              <p>Libro añadido correctamente al carrito de compra.</p>
-              <Link to="/checkout">Continuar con la compra</Link>
-            </div>
+            <Alert variant="success">
+              <div className="book-page__alert-row">
+                <span>Libro añadido correctamente al carrito de compra.</span>
+                <Link to="/checkout">Continuar con la compra</Link>
+              </div>
+            </Alert>
           )}
         </div>
       </section>
